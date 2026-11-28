@@ -148,6 +148,7 @@ Look at each photo. Report every item that you can see.
 - photo: the number of the photo, starting at 1.
 
 Report only what you can see. Do not guess. Do not report an item that is not in a photo.
+Use only photo numbers from 1 to ${photos.length}. Count only items that you can see.
 Return JSON only.`;
 
   const content: Array<Record<string, unknown>> = [{ type: "text", text: prompt }];
@@ -214,4 +215,79 @@ ${JSON.stringify(risks)}`;
     }
   }
   throw new Error("Counter clauses failed");
+}
+
+/** A move-out item: the item, the status and one short sentence. */
+export type MoveOutItem = { item: string; status: "Already there" | "New damage" | "No change"; detail: string };
+
+const MOVE_OUT_SCHEMA = {
+  type: "object",
+  properties: {
+    items: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          item: { type: "string" },
+          status: { type: "string", enum: ["Already there", "New damage", "No change"] },
+          detail: { type: "string" },
+        },
+        required: ["item", "status", "detail"],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["items"],
+  additionalProperties: false,
+};
+
+/** Compare the move-in photos with the move-out photos. */
+export async function compareMoveOut(
+  moveIn: { item: string; photo: string }[],
+  moveOut: string[]
+): Promise<MoveOutItem[]> {
+  const prompt = `You compare photos of the same rented flat on move-in day and on move-out day.
+The move-in photos are first, then the move-out photos.
+For each item below, look at its move-in photo and its move-out photo.
+- item: use the exact item name.
+- status: "Already there" if the damage is also in the move-in photo, "New damage" if the damage is new in the move-out photo, "No change" if there is no damage in either photo.
+- detail: one short sentence about the difference. Say "the same tear" or "a new broken door".
+Report only what you can see. Use only photo numbers from 1 to ${moveOut.length} for the move-out photos.
+Items and their move-in photos:
+${moveIn.map(entry => `${entry.item} (move-in photo ${entry.photo})`).join("\n")}
+Return JSON only.`;
+  const content: Array<Record<string, unknown>> = [{ type: "text", text: prompt }];
+  moveIn.forEach((entry, index) => {
+    content.push({ type: "text", text: `Move-in photo ${index + 1} (${entry.item}):` });
+    content.push({ type: "image_url", image_url: { url: entry.photo, detail: "high" } });
+  });
+  moveOut.forEach((url, index) => {
+    content.push({ type: "text", text: `Move-out photo ${index + 1}:` });
+    content.push({ type: "image_url", image_url: { url, detail: "high" } });
+  });
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const result = await invokeLLM({
+        model: MODEL,
+        messages: [
+          { role: "system", content: "You compare flat inspection photos. Return JSON only." },
+          { role: "user", content: content as never },
+        ],
+        reasoning: { effort: "low" },
+        max_completion_tokens: 3000,
+        response_format: { type: "json_schema", json_schema: { name: "move_out", strict: true, schema: MOVE_OUT_SCHEMA } },
+      } as Parameters<typeof invokeLLM>[0]);
+      const data = parseJson(messageText(result)) as { items?: MoveOutItem[] };
+      if (!Array.isArray(data.items)) throw new Error("Invalid move-out check");
+      return data.items.map(item => ({
+        item: String(item.item ?? "").trim(),
+        status:
+          item.status === "New damage" ? "New damage" : item.status === "Already there" ? "Already there" : "No change",
+        detail: String(item.detail ?? "").trim(),
+      }));
+    } catch (error) {
+      console.warn(`[Furniture] Move-out attempt ${attempt + 1} failed:`, (error as Error).message);
+    }
+  }
+  throw new Error("Move-out check failed");
 }

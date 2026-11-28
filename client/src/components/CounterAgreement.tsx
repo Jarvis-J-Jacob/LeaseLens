@@ -2,10 +2,10 @@ import { useState } from "react";
 import { Download, MessageCircle } from "lucide-react";
 import {
   DRAFT_LINE,
+  dateTimeText,
   downloadCounterPdf,
   PROTECTION_TEXT,
   summaryLine,
-  todayText,
   whatsappText,
   type CounterClause,
   type Row,
@@ -15,16 +15,18 @@ type Props = {
   rows: Row[];
   changes: CounterClause[];
   photos: string[];
+  reportId: string;
+  createdAt: number;
+  photoTimes: number[];
   onBack: () => void;
 };
 
-export default function CounterAgreement({ rows, changes, photos, onBack }: Props) {
+export default function CounterAgreement({ rows, changes, photos, reportId, createdAt, photoTimes, onBack }: Props) {
   const [busy, setBusy] = useState(false);
   const damaged = rows.filter(row => row.status === "Damaged" && row.photo > 0);
 
   function share() {
-    const url = window.location.origin;
-    const text = whatsappText(rows, changes, url);
+    const text = whatsappText(rows, changes, reportId);
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   }
 
@@ -38,7 +40,8 @@ export default function CounterAgreement({ rows, changes, photos, onBack }: Prop
         <h1 className="font-display text-[1.35rem] leading-tight font-semibold text-ink">
           Counter agreement and move-in report
         </h1>
-        <p className="mt-2 text-[13px] text-ink-soft">Date: {todayText()}</p>
+        <p className="mt-2 text-[13px] text-ink-soft">Date and time: {dateTimeText(createdAt)}</p>
+        <p className="text-[13px] font-semibold text-ink">Report ID: {reportId}</p>
         <p className="text-[13px] text-ink-soft">Landlord: ____________________</p>
 
         <h2 className="font-display mt-5 text-base font-semibold text-ink">Part 1: Proposed changes</h2>
@@ -111,7 +114,7 @@ export default function CounterAgreement({ rows, changes, photos, onBack }: Prop
         onClick={async () => {
           setBusy(true);
           try {
-            await downloadCounterPdf({ rows, changes, photos });
+            await downloadCounterPdf({ rows, changes, photos, reportId, createdAt, photoTimes });
           } finally {
             setBusy(false);
           }

@@ -19,7 +19,7 @@ export type Row = {
   status: "Missing" | "Damaged" | "OK";
 };
 export type CounterClause = { clause: string; risk: string; fairer: string };
-export type Photo = { preview: string; dataUrl?: string };
+export type Photo = { preview: string; dataUrl?: string; takenAt?: number };
 
 export const SAMPLE_PHOTOS = [
   "/sample-photos/1-living-room.jpg",
@@ -118,6 +118,54 @@ const PROTECTION_CLAUSE =
 export const PROTECTION_TEXT = PROTECTION_CLAUSE;
 export const DRAFT_LINE = "This is a draft for discussion. It is not legal advice.";
 
+/** A report ID for the move-in proof: LL-2026-4F7K. */
+export function makeReportId(): string {
+  const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
+  let code = "";
+  for (let i = 0; i < 4; i++) code += alphabet[Math.floor(Math.random() * alphabet.length)];
+  return `LL-${new Date().getFullYear()}-${code}`;
+}
+
+export function dateTimeText(time: number): string {
+  return new Date(time).toLocaleString("en-IN", {
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+/** Save the move-in result in this browser only. */
+const MOVE_IN_KEY = "leaselens.moveIn";
+
+export type MoveInReport = {
+  reportId: string;
+  createdAt: number;
+  rows: Row[];
+  photos: string[];
+  photoTimes: number[];
+};
+
+export function saveMoveIn(report: MoveInReport) {
+  try {
+    window.localStorage.setItem(MOVE_IN_KEY, JSON.stringify(report));
+  } catch {
+    /* storage may be full or blocked */
+  }
+}
+
+export function loadMoveIn(): MoveInReport | null {
+  try {
+    const raw = window.localStorage.getItem(MOVE_IN_KEY);
+    if (!raw) return null;
+    const data = JSON.parse(raw) as MoveInReport;
+    return data && Array.isArray(data.rows) ? data : null;
+  } catch {
+    return null;
+  }
+}
+
 export function todayText(): string {
   return new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "long", year: "numeric" });
 }
@@ -126,10 +174,13 @@ type DocInput = {
   rows: Row[];
   changes: CounterClause[];
   photos: string[];
+  reportId: string;
+  createdAt: number;
+  photoTimes: number[];
 };
 
 /** Build the counter agreement as a PDF and start the download. */
-export async function downloadCounterPdf({ rows, changes, photos }: DocInput) {
+export async function downloadCounterPdf({ rows, changes, photos, reportId, createdAt, photoTimes }: DocInput) {
   const doc = new jsPDF({ unit: "pt", format: "a4" });
   const margin = 48;
   const width = 595 - margin * 2;
@@ -153,7 +204,8 @@ export async function downloadCounterPdf({ rows, changes, photos }: DocInput) {
   doc.setFontSize(18);
   doc.text("Counter agreement and move-in report", margin, y);
   y += 26;
-  line(`Date: ${todayText()}`, 10);
+  line(`Date and time: ${dateTimeText(createdAt)}`, 10);
+  line(`Report ID: ${reportId}`, 10, "bold");
   line("Flat: ______________________________     Landlord: ______________________________", 10, "normal", 18);
 
   line("Part 1: Proposed changes", 13, "bold", 18);
@@ -187,6 +239,13 @@ export async function downloadCounterPdf({ rows, changes, photos }: DocInput) {
     doc.text(`Photo ${index + 1}`, margin, y);
     try {
       doc.addImage(url, "JPEG", margin, y + 4, 220, 150);
+      doc.setFontSize(7);
+      doc.setTextColor(255, 255, 255);
+      doc.setFillColor(20, 20, 20);
+      const stamp = dateTimeText(photoTimes[index] ?? createdAt);
+      doc.rect(margin + 4, y + 140, doc.getTextWidth(stamp) + 8, 11, "F");
+      doc.text(stamp, margin + 8, y + 148);
+      doc.setTextColor(0, 0, 0);
     } catch {
       /* skip a photo that the PDF cannot read */
     }
@@ -209,7 +268,7 @@ export async function downloadCounterPdf({ rows, changes, photos }: DocInput) {
 }
 
 /** The WhatsApp message: a short summary and the list of proposed changes. */
-export function whatsappText(rows: Row[], changes: CounterClause[], url: string): string {
+export function whatsappText(rows: Row[], changes: CounterClause[], reportId: string): string {
   const lines = [
     "Hi, before I move in I want to agree the flat condition and a few changes to the rental agreement.",
     "",
@@ -218,7 +277,7 @@ export function whatsappText(rows: Row[], changes: CounterClause[], url: string)
     "Proposed changes:",
     ...changes.map((change, index) => `${index + 1}. [${change.risk}] ${change.fairer}`),
     "",
-    `Full report: ${url}`,
+    `Please reply 'Agreed' to confirm this move-in condition report. Report ID: ${reportId}.`,
   ];
   return lines.join("\n");
 }

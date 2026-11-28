@@ -3,6 +3,7 @@ import { Camera, Check, Copy, Loader2, Upload } from "lucide-react";
 import CounterAgreement from "@/components/CounterAgreement";
 import FurnitureResult from "@/components/FurnitureResult";
 import FurnitureScan from "@/components/FurnitureScan";
+import MoveOut from "@/components/MoveOut";
 import RiskCard from "@/components/RiskCard";
 import ScoreSeal from "@/components/ScoreSeal";
 import {
@@ -19,18 +20,30 @@ import {
 } from "@/lib/lease";
 import {
   compareList,
+  loadMoveIn,
+  makeReportId,
   photoToDataUrl,
+  saveMoveIn,
   SAMPLE_PHOTOS,
   type CounterClause,
+  type MoveInReport,
   type FurnitureItem,
   type Photo,
   type Row,
 } from "@/lib/furniture";
 import { trpc } from "@/lib/trpc";
 
-type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter";
+type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter" | "moveOut";
 
 const AI_ERROR = "Something went wrong. Please try again.";
+const SLOW_ERROR_MS = 40_000;
+
+/** Show the right message for a failed AI call. */
+function errorText(error: unknown): string {
+  const code = (error as { data?: { code?: string } } | null)?.data?.code;
+  if (code === "TOO_MANY_REQUESTS") return "Too many checks. Wait one minute.";
+  return AI_ERROR;
+}
 
 export default function Home() {
   const utils = trpc.useUtils();
@@ -60,6 +73,9 @@ export default function Home() {
   const [samplePhotos, setSamplePhotos] = useState(false);
   const [rows, setRows] = useState<Row[]>([]);
   const [changes, setChanges] = useState<CounterClause[]>([]);
+  const [reportId, setReportId] = useState("");
+  const [moveInReport, setMoveInReport] = useState<MoveInReport | null>(() => loadMoveIn());
+  const [reportAt, setReportAt] = useState(0);
   const [furnitureError, setFurnitureError] = useState("");
   const [busyPhotos, setBusyPhotos] = useState(false);
   const [counterBusy, setCounterBusy] = useState(false);
@@ -79,10 +95,15 @@ export default function Home() {
     }
     setError("");
     setView("loading");
+    const timer = window.setTimeout(() => {
+      setView("input");
+      setError(AI_ERROR);
+    }, SLOW_ERROR_MS);
     analyze.mutate(
       { text: clean },
       {
         onSuccess: data => {
+          window.clearTimeout(timer);
           setResult({ ...data.analysis, risks: sortRisks(data.analysis.risks) });
           setSource(data.source);
           setTranslations(data.analysis.translations ?? {});
@@ -92,9 +113,10 @@ export default function Home() {
           setView("result");
           window.setTimeout(() => resultTop.current?.scrollIntoView({ block: "start" }), 60);
         },
-        onError: () => {
+        onError: error => {
+          window.clearTimeout(timer);
           setView("input");
-          setError(AI_ERROR);
+          setError(errorText(error));
         },
       }
     );
@@ -151,28 +173,27 @@ export default function Home() {
   useEffect(() => {
     if (!result || language === "en" || translations[language]) return;
     if (requested.current.has(language)) return;
-    requested.current.add(language);
+    const target = language;
+    requested.current.add(target);
     setTranslateError("");
-    translate.mutate(
-      {
-        analysis: {
-          lease_score: result.lease_score,
-          summary: result.summary,
-          risks: result.risks,
-        },
-        language,
-      },
-      {
-        onSuccess: data => setTranslations(prev => ({ ...prev, [language]: data })),
-        onError: () => {
-          requested.current.delete(language);
-          setTranslateError("Could not translate. Please try again.");
-        },
+    void (async () => {
+      try {
+        const data = await translate.mutateAsync({
+          analysis: {
+            lease_score: result.lease_score,
+            summary: result.summary,
+            risks: result.risks,
+          },
+          language: target,
+        });
+        setTranslations(prev => ({ ...prev, [target]: data }));
+      } catch {
+        requested.current.delete(target);
+        setTranslateError("Could not translate. Please try again.");
       }
-    );
+    })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [language, result, translations]);
-
   function reset() {
     setView("input");
     setResult(null);
@@ -229,7 +250,7 @@ export default function Home() {
     for (const file of Array.from(files).slice(0, room)) {
       try {
         const dataUrl = await photoToDataUrl(file);
-        next.push({ preview: dataUrl, dataUrl });
+        next.push({ preview: dataUrl, dataUrl, takenAt: Date.now() });
       } catch {
         setFurnitureError("We could not read this photo. Try a clearer photo.");
       }
@@ -251,17 +272,65 @@ export default function Home() {
       },
       {
         onSuccess: data => {
-          setRows(compareList(furnitureList, data.items));
+          const nextRows = compareList(furnitureList, data.items);
+          const id = reportId || makeReportId();
+          const at = reportAt || Date.now();
+          const times = photos.map(photo => photo.takenAt ?? at);
+          setRows(nextRows);
+          setReportId(id);
+          setReportAt(at);
+          const saved = {
+            reportId: id,
+            createdAt: at,
+            rows: nextRows,
+            photos: photos.map(photo => photo.preview),
+            photoTimes: times,
+          };
+          saveMoveIn(saved);
+          setMoveInReport(saved);
           setView("furnitureResult");
           window.scrollTo({ top: 0 });
         },
-        onError: () => {
-          setFurnitureError("We could not read this photo. Try a clearer photo.");
+        onError: error => {
+          const code = (error as { data?: { code?: string } } | null)?.data?.code;
+          setFurnitureError(
+            code === "TOO_MANY_REQUESTS"
+              ? "Too many checks. Wait one minute."
+              : "We could not read this photo. Try a clearer photo."
+          );
         },
       }
     );
   }
 
+  async function startSampleMoveIn() {
+    setFurnitureError("");
+    try {
+      const { text: sample } = await utils.lease.sampleText.fetch();
+      const { items } = await furnitureListQuery.mutateAsync({ text: sample });
+      const at = Date.now();
+      const sampleList: Photo[] = SAMPLE_PHOTOS.map(url => ({ preview: url, takenAt: at }));
+      const scanData = await scan.mutateAsync({
+        photos: sampleList.map(photo => photo.dataUrl ?? "").filter(Boolean),
+        list: items,
+        sample: true,
+      });
+      const nextRows = compareList(items, scanData.items);
+      const id = makeReportId();
+      const saved = {
+        reportId: id,
+        createdAt: at,
+        rows: nextRows,
+        photos: sampleList.map(photo => photo.preview),
+        photoTimes: sampleList.map(() => at),
+      };
+      saveMoveIn(saved);
+      setMoveInReport(saved);
+      setView("moveOut");
+    } catch (err) {
+      setError(errorText(err));
+    }
+  }
   function makeCounter() {
     if (!result) return;
     setFurnitureError("");
@@ -279,7 +348,7 @@ export default function Home() {
           setView("counter");
           window.scrollTo({ top: 0 });
         },
-        onError: () => setFurnitureError("Something went wrong. Please try again."),
+        onError: error => setFurnitureError(errorText(error)),
         onSettled: () => setCounterBusy(false),
       }
     );
@@ -293,7 +362,7 @@ export default function Home() {
             <p className="font-display text-[1.3rem] leading-none font-semibold tracking-tight text-ink">
               LeaseLens
             </p>
-            <p className="mt-1 text-[13px] text-ink-soft">Know what you sign.</p>
+            <p className="mt-1 text-[13px] text-ink-soft">Know what you sign. Get your deposit back.</p>
           </div>
           {view === "result" && (
             <button
@@ -456,13 +525,16 @@ export default function Home() {
 
               <div className="mt-5 flex items-baseline justify-between gap-3">
                 <h2 className="font-display text-base font-semibold text-ink">
-                  {shownRisks.length} risky {shownRisks.length === 1 ? "clause" : "clauses"}
+                  {shownRisks.length === 0
+                    ? "No risky clauses found. This agreement looks fair."
+                    : `${shownRisks.length} risky ${shownRisks.length === 1 ? "clause" : "clauses"}`}
                 </h2>
                 {source === "sample" && (
                   <span className="text-xs text-ink-soft">Sample agreement</span>
                 )}
               </div>
 
+              {shownRisks.length > 0 && (
               <button
                 type="button"
                 onClick={copyAll}
@@ -471,6 +543,7 @@ export default function Home() {
                 {copiedAll ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                 {copiedAll ? "Copied. Paste it in WhatsApp." : "Copy all questions"}
               </button>
+              )}
             </div>
 
             <div className="mt-5 space-y-3 px-5">
@@ -480,6 +553,13 @@ export default function Home() {
             </div>
 
             <div className="px-5 pt-6">
+              <button
+                type="button"
+                onClick={() => setView("moveOut")}
+                className="mb-2 flex min-h-12 w-full items-center justify-center rounded-md border border-teal bg-teal-soft px-4 text-base font-semibold text-teal-deep"
+              >
+                Move-out check
+              </button>
               <button
                 type="button"
                 onClick={reset}
@@ -521,11 +601,21 @@ export default function Home() {
           />
         )}
 
+        {view === "moveOut" && (
+          <MoveOut
+            report={moveInReport}
+            onBack={() => setView("result")}
+            onStartSample={startSampleMoveIn}
+          />
+        )}
         {view === "counter" && (
           <CounterAgreement
             rows={rows}
             changes={changes}
             photos={photos.map(photo => photo.preview)}
+            reportId={reportId}
+            createdAt={reportAt}
+            photoTimes={photos.map(photo => photo.takenAt ?? reportAt)}
             onBack={() => setView("furnitureResult")}
           />
         )}

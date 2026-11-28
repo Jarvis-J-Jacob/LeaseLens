@@ -185,8 +185,7 @@ function validateAnalysis(value: unknown): Analysis {
       why_it_matters: String(item.why_it_matters ?? "").trim(),
       ask_landlord: String(item.ask_landlord ?? "").trim(),
     }));
-  if (risks.length === 0) throw new Error("No risky clauses found");
-  const score = Math.max(0, Math.min(100, Math.round(Number(data.lease_score ?? 50))));
+  const score = Math.max(10, Math.min(95, Math.round(Number(data.lease_score ?? 50))));
   return {
     lease_score: Number.isFinite(score) ? score : 50,
     summary: String(data.summary ?? "").trim(),

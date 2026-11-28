@@ -308,7 +308,7 @@ const fetchWithBackoff = async (
 
   for (let attempt = 0; attempt <= RETRY_MAX_RETRIES; attempt++) {
     try {
-      const response = await fetch(url, init);
+      const response = await fetch(url, { ...init, signal: AbortSignal.timeout(25000) });
       if (response.ok || attempt === RETRY_MAX_RETRIES) {
         return response;
       }

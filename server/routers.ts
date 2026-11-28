@@ -12,11 +12,33 @@ import {
 } from "./lease/analysis";
 import sampleData from "./lease/sampleData.json";
 import { isSampleAgreement, SAMPLE_AGREEMENT } from "./lease/sample";
-import { counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
+import { compareMoveOut, counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
 import sampleFurniture from "./lease/sampleFurniture.json";
+import sampleMoveOut from "./lease/sampleMoveOut.json";
 import type { SavedFurniture } from "./lease/furniture";
 
 const saved = sampleFurniture as SavedFurniture;
+
+const IMAGE_DATA_URL = /^data:image\/(jpeg|png|webp);base64,/;
+const imageDataUrl = z.string().max(8_000_000).regex(IMAGE_DATA_URL, "BAD_IMAGE");
+
+/** A simple per-IP limit for the AI routes. Sample requests are free. */
+const RATE_WINDOW_MS = 60_000;
+const RATE_MAX = 10;
+const rateHits = new Map<string, number[]>();
+
+function rateLimit(ctx: { req: { ip?: string; headers: Record<string, unknown> } }) {
+  const forwarded = String(ctx.req.headers["x-forwarded-for"] ?? "");
+  const ip = ctx.req.ip || forwarded.split(",")[0].trim() || "unknown";
+  const now = Date.now();
+  const hits = (rateHits.get(ip) ?? []).filter(time => now - time < RATE_WINDOW_MS);
+  if (hits.length >= RATE_MAX) {
+    throw new TRPCError({ code: "TOO_MANY_REQUESTS", message: "TOO_MANY_CHECKS" });
+  }
+  hits.push(now);
+  rateHits.set(ip, hits);
+  if (rateHits.size > 5000) rateHits.clear();
+}
 
 const riskSchema = z.object({
   clause: z.string(),
@@ -53,7 +75,7 @@ export const appRouter = router({
     /** Analyze an agreement. The sample returns saved data, so it is always fast. */
     analyze: publicProcedure
       .input(z.object({ text: z.string().max(60000) }))
-      .mutation(async ({ input }): Promise<{ source: "sample" | "live"; analysis: AnalysisResult }> => {
+      .mutation(async ({ input, ctx }): Promise<{ source: "sample" | "live"; analysis: AnalysisResult }> => {
         const text = input.text.trim();
         if (text.length < 100) {
           throw new TRPCError({ code: "BAD_REQUEST", message: "TOO_SHORT" });
@@ -61,6 +83,7 @@ export const appRouter = router({
         if (isSampleAgreement(text)) {
           return { source: "sample", analysis: sampleData as AnalysisResult };
         }
+        rateLimit(ctx);
         try {
           const analysis = await analyzeAgreement(text);
           return { source: "live", analysis: { ...analysis, translations: {} } };
@@ -73,7 +96,8 @@ export const appRouter = router({
     /** Translate the plain-language fields of a live result into Kannada or Hindi. */
     translate: publicProcedure
       .input(z.object({ analysis: analysisSchema, language: z.enum(["kn", "hi"]) }))
-      .mutation(async ({ input }) => {
+      .mutation(async ({ input, ctx }) => {
+        rateLimit(ctx);
         try {
           return await translateAnalysis(input.analysis, input.language);
         } catch (error) {
@@ -84,8 +108,9 @@ export const appRouter = router({
 
     /** Read the text from a photo of an agreement. */
     readImage: publicProcedure
-      .input(z.object({ dataUrl: z.string().max(8_000_000) }))
-      .mutation(async ({ input }) => {
+      .input(z.object({ dataUrl: imageDataUrl }))
+      .mutation(async ({ input, ctx }) => {
+        rateLimit(ctx);
         try {
           return { text: await readAgreementImage(input.dataUrl) };
         } catch (error) {
@@ -97,8 +122,9 @@ export const appRouter = router({
     /** Read the furniture list (for example Annexure A) from the agreement. */
     furnitureList: publicProcedure
       .input(z.object({ text: z.string().max(60000) }))
-      .mutation(async ({ input }) => {
+      .mutation(async ({ input, ctx }) => {
         if (isSampleAgreement(input.text)) return { items: saved.list };
+        rateLimit(ctx);
         try {
           return { items: await extractFurnitureList(input.text) };
         } catch (error) {
@@ -111,14 +137,15 @@ export const appRouter = router({
     scanPhotos: publicProcedure
       .input(
         z.object({
-          photos: z.array(z.string().max(8_000_000)).max(10),
+          photos: z.array(imageDataUrl).max(10),
           list: z.array(z.object({ name: z.string(), quantity: z.number() })).max(100),
           sample: z.boolean(),
         })
       )
-      .mutation(async ({ input }) => {
+      .mutation(async ({ input, ctx }) => {
         if (input.sample) return { items: saved.scan.items };
         if (input.photos.length === 0) throw new TRPCError({ code: "BAD_REQUEST", message: "NO_PHOTOS" });
+        rateLimit(ctx);
         try {
           return { items: await scanFurniture(input.photos, input.list) };
         } catch (error) {
@@ -135,7 +162,7 @@ export const appRouter = router({
           sample: z.boolean(),
         })
       )
-      .mutation(async ({ input }) => {
+      .mutation(async ({ input, ctx }) => {
         if (input.sample) {
           const byClause = new Map(saved.counter.map(item => [item.clause, item.fairer]));
           const items = input.risks.map(risk => ({
@@ -145,11 +172,35 @@ export const appRouter = router({
           }));
           if (items.every(item => item.fairer)) return { items };
         }
+        rateLimit(ctx);
         try {
           return { items: await counterClauses(input.risks) };
         } catch (error) {
           console.error("[Lease] Counter clauses failed:", error);
           throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "COUNTER_FAILED" });
+        }
+      }),
+
+    /** Compare the move-in photos with the move-out photos. The sample returns saved data. */
+    moveOutCheck: publicProcedure
+      .input(
+        z.object({
+          photos: z.array(imageDataUrl).max(10),
+          moveIn: z
+            .array(z.object({ item: z.string(), photo: imageDataUrl }))
+            .max(10),
+          sample: z.boolean(),
+        })
+      )
+      .mutation(async ({ input, ctx }) => {
+        if (input.sample) return { items: sampleMoveOut.items };
+        if (input.photos.length === 0) throw new TRPCError({ code: "BAD_REQUEST", message: "NO_PHOTOS" });
+        rateLimit(ctx);
+        try {
+          return { items: await compareMoveOut(input.moveIn, input.photos) };
+        } catch (error) {
+          console.error("[Lease] Move-out check failed:", error);
+          throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "MOVEOUT_FAILED" });
         }
       }),
   }),
