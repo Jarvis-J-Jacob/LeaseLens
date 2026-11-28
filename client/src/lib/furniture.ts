@@ -51,7 +51,7 @@ function matches(agreed: string, found: string): boolean {
 export function compareList(list: FurnitureItem[], items: FoundItem[]): Row[] {
   return list.map(entry => {
     const found = items.filter(item => matches(entry.name, item.item));
-    const count = found.reduce((sum, item) => sum + item.count, 0);
+    const count = found.reduce((most, item) => Math.max(most, item.count), 0);
     const condition = found.reduce<Condition>(
       (worst, item) => (CONDITION_ORDER[item.condition] > CONDITION_ORDER[worst] ? item.condition : worst),
       "Good"

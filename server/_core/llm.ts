@@ -327,6 +327,13 @@ const fetchWithBackoff = async (
       await sleep(computeBackoffDelay(attempt, retryAfterMs));
     } catch (error) {
       lastError = error;
+      if (
+        (error as Error)?.name === "AbortError" ||
+        (error as Error)?.name === "TimeoutError" ||
+        (error as { code?: string })?.code === "ABORT_ERR"
+      ) {
+        throw error;
+      }
       if (attempt === RETRY_MAX_RETRIES) throw error;
       console.warn(
         `LLM request retry ${attempt + 1}/${RETRY_MAX_RETRIES} after network error`

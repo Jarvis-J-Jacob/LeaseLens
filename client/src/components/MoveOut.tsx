@@ -120,9 +120,7 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
         setItems((data.items as Item[]).length > 0 ? (data.items as Item[]) : SAMPLE_ANSWER);
       } else {
         const data = await check.mutateAsync(payload);
-        setItems(
-          (data.items as Item[]).map((item, index) => ({ ...item, photo: item.photo || index + 1 }))
-        );
+        setItems(data.items as Item[]);
       }
     } catch (err) {
       if (sample) {

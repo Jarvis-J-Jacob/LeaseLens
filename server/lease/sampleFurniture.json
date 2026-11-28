@@ -54,10 +54,12 @@
       },
       {
         "item": "ceiling fans",
-        "count": 1,
-        "condition": "Good",
-        "issues": [],
-        "photo": 1
+        "count": 3,
+        "condition": "Damaged",
+        "issues": [
+          "broken blade, hanging loose"
+        ],
+        "photo": 4
       },
       {
         "item": "TV unit",
@@ -84,13 +86,6 @@
         "issues": [
           "scuff marks on the side panel"
         ],
-        "photo": 2
-      },
-      {
-        "item": "ceiling fans",
-        "count": 1,
-        "condition": "Good",
-        "issues": [],
         "photo": 2
       },
       {
@@ -131,15 +126,6 @@
         "condition": "Good",
         "issues": [],
         "photo": 3
-      },
-      {
-        "item": "ceiling fans",
-        "count": 1,
-        "condition": "Damaged",
-        "issues": [
-          "broken blade, hanging loose"
-        ],
-        "photo": 4
       }
     ]
   },
