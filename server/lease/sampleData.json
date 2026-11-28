@@ -1,0 +1,137 @@
+{
+  "lease_score": 15,
+  "summary": "The biggest problem is the excessive 10-month security deposit of Rs. 3,50,000 tying up the tenant's money.",
+  "risks": [
+    {
+      "clause": "This is a lock-in period of 11 months. If the tenant leaves the flat before the end of this period, the tenant forfeits the full security deposit.",
+      "risk": "High",
+      "meaning": "The tenant must stay 11 months. If they leave earlier, they lose the entire security deposit.",
+      "why_it_matters": "The tenant could lose the full deposit (Rs. 3,50,000), far more than two months' rent, if they leave early.",
+      "ask_landlord": "Can we change the clause so I only forfeit a proportionate part of the deposit if I leave early, instead of the full deposit?"
+    },
+    {
+      "clause": "The rent increases by 10% every 6 months during the tenancy and during any renewal of this agreement.",
+      "risk": "High",
+      "meaning": "Rent goes up 10% twice a year (every six months) while you live here and at renewal.",
+      "why_it_matters": "Frequent increases can more than double expected costs; two 10% rises in a year raise rent about 21%, costing thousands extra (e.g. Rs. 35,000×21% ≈ Rs. 7,350/month).",
+      "ask_landlord": "Could we limit rent increases to once a year and keep increases to a maximum of 5–10% per year?"
+    },
+    {
+      "clause": "The tenant pays a security deposit of Rs. 3,50,000, which is equal to 10 months of rent, before taking possession of the flat.",
+      "risk": "High",
+      "meaning": "Tenant must pay Rs. 3,50,000 up front as deposit, equal to ten months' rent.",
+      "why_it_matters": "A 10-month deposit is excessive compared with local practice and ties up Rs. 3,50,000 that the tenant cannot use.",
+      "ask_landlord": "Can we reduce the deposit to 2–3 months' rent, which is common practice for unfurnished flats in Bengaluru?"
+    },
+    {
+      "clause": "The landlord or the landlord's agent may enter the flat at any time without notice, to inspect the flat or to show the flat to other people.",
+      "risk": "High",
+      "meaning": "The landlord can enter the flat anytime without telling the tenant first.",
+      "why_it_matters": "No-notice entry removes the tenant's right to quiet enjoyment and can cause privacy and safety problems.",
+      "ask_landlord": "Please state that landlord will give prior notice and come only at reasonable hours, except for real emergencies."
+    },
+    {
+      "clause": "The tenant pays for all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
+      "risk": "High",
+      "meaning": "The tenant must pay for every repair, even major structural or system repairs.",
+      "why_it_matters": "Major repairs can cost more than two months' rent (e.g. structural or waterproofing work can be Rs. 50,000+).",
+      "ask_landlord": "Can we make the landlord responsible for structural, waterproofing, plumbing mains and major wiring repairs instead of the tenant?"
+    },
+    {
+      "clause": "The tenant pays a painting charge of one month of rent (Rs. 35,000). The landlord deducts this amount from the security deposit at the end of the tenancy, in addition to any damage charges.",
+      "risk": "Medium",
+      "meaning": "Landlord will take Rs. 35,000 from the deposit for painting, and may also deduct for other damages.",
+      "why_it_matters": "This costs one month rent (Rs. 35,000) and could be charged even if painting wasn't necessary, increasing tenant's final cost.",
+      "ask_landlord": "Can the painting charge be clarified as a fixed deduction from the deposit only if painting is needed, and not be extra to damage charges?"
+    },
+    {
+      "clause": "The landlord can keep the security deposit for 60 days after the tenant leaves the flat, to check for damage.",
+      "risk": "Low",
+      "meaning": "The landlord may hold the deposit for 60 days after tenancy ends before returning it.",
+      "why_it_matters": "A 60-day hold delays access to the deposit (Rs. 3,50,000) and may be longer than common practice (often 30 days).",
+      "ask_landlord": "Could you return the deposit within 30 days after checkout instead of keeping it for 60 days?"
+    }
+  ],
+  "translations": {
+    "kn": {
+      "summary": "ಎಲ್ಲಕ್ಕಿಂತ ದೊಡ್ಡ ಸಮಸ್ಯೆಕೊಂದರೆ ಅತ್ಯಧಿಕವಾದ 10 ತಿಂಗಳ ಠೇವಣಿ ರೂ. 3,50,000 ಭಾಡೆದಾರದ ಹಣವನ್ನು ಬಂಧಿಸಿದೆ.",
+      "risks": [
+        {
+          "meaning": "ಭಾಡೆದಾರನು 11 ತಿಂಗಳು ಉಳಿಯಬೇಕು. ಬೇಸರವಾಗಿ ಮೊದಲಾಗಿಯೇ ತೆರಳಿದರೆ ಅವನು ಸಂಪೂರ್ಣ ಠೇವಣಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತಾನೆ.",
+          "why_it_matters": "ಮುಂಚಿತವಾಗಿ ನಿಲ್ಲಿಸಿದರೆ ಭಾಡೆದಾರನು ಸಂಪೂರ್ಣ ಠೇವಣಿಯನ್ನು (ರೂ. 3,50,000) ಕಳೆದುಕೊಳ್ಳಬಹುದು, ಇದು ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆಗಿಂತ ಬಹಳ ಹೆಚ್ಚು.",
+          "ask_landlord": "ನಾನು ಸಮಯಕ್ಕೆ ಮುಂಚಿತವಾಗಿ ಹೋಗುತ್ತಿದ್ದರೆ ಸಂಪೂರ್ಣ ನಿಗದಿತ ಠೇವಣಿ ಎಲ್ಲೊಡನೆ ಕತ್ತರಿಸದೆ, ಕೆಟ್ಟದಾದಷ್ಟು ಭಾಗವನ್ನು ಮಾತ್ರ ಕತ್ತರಿಸಲು ಶರತ್ತು ಬದಲಾಯಿಸಬಹುದೇ?"
+        },
+        {
+          "meaning": "ಬಾಡಿಗೆ ಪ್ರತಿಸದಾ 6 ತಿಂಗಳಲ್ಲಿ 10% ಎತ್ತಲಾಗುತ್ತದೆ,ಇಲ್ಲಿಯೇ ವಾಸಿಸುವಾಗ ಮತ್ತು ನವೀಕರಣದ ಸಮಯದಲ್ಲೂ ಆಗುತ್ತದೆ.",
+          "why_it_matters": "ಅಕ್ರಮ ಏರಿಕೆಗಳು ಖರ್ಚನ್ನು ಸುಮಾರು ದ್ವಿಗುಣಕ್ಕಿಂತ ಹೆಚ್ಚು ಮಾಡಬಹುದು; ಒಂದು ವರ್ಷದಲ್ಲಿ ಎರಡು ಬಾರಿಗೆ 10% ಏರಿಕೆಯಿಂದ ಬಾಡಿಗೆ ಸುಮಾರು 21% ಹೆಚ್ಚುತ್ತದೆ, ಇದು ಸಾವಿರಾರು ರೂಪಾಯಿಗಳನ್ನು ಹೆಚ್ಚಾಗಿಸಬಹುದು (ಉದಾ: ರೂ. 35,000×21% ≈ ರೂ. 7,350/ತಿಂಗಳು).",
+          "ask_landlord": "ಬಾಡಿಗೆ ಏರಿಕೆಯನ್ನು ವರ್ಷದ ಒಂದೇ ಬಾರಿ ಮಾತ್ರಮಾಡಿ ಮತ್ತು ಹೆಚ್ಚಿಸೋ ಪ್ರಮಾಣವನ್ನು ವರ್ಷಕ್ಕೆ ಗರಿಷ್ಠ 5–10% ರಷ್ಟೇ ಇರಿಸಬಹುದೇ?"
+        },
+        {
+          "meaning": "ಭಾಡೆದಾರನು ಮುಂಚಿತವಾಗಿ ರೂ. 3,50,000 ಠೇವಣಿ ಪಾವತಿಸಬೇಕು, ಇದು ಹತ್ತು ತಿಂಗಳ ಬಾಡಿಗೆ ಸಮಾನವಾಗಿದೆ.",
+          "why_it_matters": "10 ತಿಂಗಳ ಠೇವಣಿ ಸ್ಥಳೀಯ ಪ್ರಥಮಿಕತೆಗೆ ಸಸಲೊಂದು ಹೆಚ್ಚು. ಇದು ರೂ. 3,50,000 ರನ್ನು ಬಂಧಿಸುತ್ತದೆ ಮತ್ತು ಭಾಡೆದಾರ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+          "ask_landlord": "ಠೇವಣಿಯನ್ನು 2–3 ತಿಂಗಳ ಬಾಡಿಗೆ ಮಟ್ಟಕ್ಕೆ ಅರ್ಹವಾಗಿ ಕಡಿಮೆ ಮಾಡಬಹುದೇ? ಇದು ಬೆಂಗಳೂರಿನ ಅನಾಫಣ್ಣರ(flat) ಸಾಮಾನ್ಯ ಪದ್ಧತಿಗೆ ಅನುಗುಣವಾಗಿದೆ."
+        },
+        {
+          "meaning": "ಮಾಲೀಕರು ಭಾಡೆದಾರರಿಗೆ ಮುಂಚಿತವಾಗಿ ತಿಳಿಸದೆ ಯಾವಾಗ ಬೇಕಾದರೂ ಫ್ಲಾಟ್‌ಗೆ ಪ್ರವೆಶಿಸಬಹುದು.",
+          "why_it_matters": "ನೋಟಿಸ್ ಇಲ್ಲದ ಪ್ರವೇಶವು ಭಾಡೆದಾರನ ಶಾಂತಿಯ ಹಕ್ಕನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಮತ್ತು ಗೌಪ್ಯತೆ, ಸುರಕ್ಷತೆ ಸಮಸ್ಯೆಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು.",
+          "ask_landlord": "ದಯವಿಟ್ಟು ಹೇಳಿ, ಅನಿವಾರ್ಯ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಮಾಲೀಕರು ಮುಂಚಿತ ಸೂಚನೆ ನೀಡಬೇಕು ಮತ್ತು ಮಾತ್ರ ಯೋಗ್ಯವಾದ ಸಮಯದಲ್ಲಿ ಬರಬೇಕು."
+        },
+        {
+          "meaning": "ಭಾಡೆದಾರನು ಪ್ರತಿ ದುರಸ್ತಿಗೆ ಪಾವತಿಸಬೇಕಾಗಿರುತ್ತದೆ, ಅಂದರೆ ದೊಡ್ಡ ರಚನಾತ್ಮಕ ಅಥವಾ ಸಿಸ್ಟಮ್ ದುರಸ್ತಿಗಳಿಗೂ ಭಾಡೆದಾರ ಜವಾಬ್ದಾರಿಯಾಗುತ್ತಾನೆ.",
+          "why_it_matters": "ಪ್ರಮುಖ ದುರಸ್ತಿಗಳು ಎರಡು ತಿಂಗಳ ಬಾಡಿಗಿಗಿಂತ ಹೆಚ್ಚು ಖರ್ಚಾಗಬಹುದು (ಉದಾ: ರಚನಾತ್ಮಕ ಅಥವಾ ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್ ಕೆಲಸಗಳು ರೂ. 50,000+ ಆಗಬಹುದು).",
+          "ask_landlord": "ದಯವಿಟ್ಟು ಕಟ್ಟಡದ ರಚನೆಗೆ ಸಂಬಂಧಿಸಿದ, ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್‌ೆ, ಮುಖ್ಯ ಪ್ಲಂಬಿಂಗ್ ಮತ್ತು ಪ್ರಮುಖ ವಿದ್ಯುತ್ ನರಹಿತೆಕ್ಕಳಂತಹ ದೊಡ್ಡ ದುರಸ್ತಿ ಕೆಲಸಗಳನ್ನು ಮಾಲೀಕನೇ ಹೊಣೆ ತೆಗೆದುಕೊಳ್ಳುವುದಾಗಿ ಸೇರಿಸಬಹುದೇ?"
+        },
+        {
+          "meaning": "ಮಾಲೀಕರು ಬಣ್ಣಬದಲಾವಣೆಗೆ ಠೇವಣಿಯಿಂದ ರೂ. 35,000 ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ, ಮತ್ತು ಇತರ ಹಾನಿಗಳಿಗೆ ಕೂಡ ಕಡಿತ ಮಾಡಬಹುದು.",
+          "why_it_matters": "ಇದು ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯಷ್ಟ yaitu (ರೂ. 35,000) ಮತ್ತು ಬಣ್ಣಬದಲಾವಣೆ ಅಗತ್ಯವಿಲ್ಲದಿದ್ದರೂ ಕೂಡ ಇದು ವಿಧಿಸಲಾಗಬಹುದಾಗಿದೆ, ಅದು ಭಾಡೆದಾರನ ಕೊನೆಯ ಖರ್ಚನ್ನು ಹೆಚ್ಚಿಸಬಹುದು.",
+          "ask_landlord": "ಬಣ್ಣಬದಲಾವಣೆ ವಶಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳುವ ಮೊತ್ತವನ್ನು ಮಾತ್ರ ಅವಶ್ಯಕತೆ ಇದ್ದಾಗಲೇ ಠೇವಣಿಯಿಂದ ನಿಗದಿತ ಕಡಿತವಾಗಿ ಸ್ಪಷ್ಟಪಡಿಸಿ. ಅದು ಹಾನಿ ಶುಲ್ಕಗಳಿಗೆ ಹೆಚ್ಚುವರಿಯಾಗಿ ಇದಾಗಬಾರದು."
+        },
+        {
+          "meaning": "ಮಾಲೀಕರು ಟೆನೆನ್ಸಿ ಮುಗಿದ ನಂತರ ಡೆಪಾಜಿಟ್ ಅನ್ನು 60 ದಿನ ಕಾಯಬಹುದಾಗಿ ಹಿಡಿಯಬಹುದು.",
+          "why_it_matters": "60 ದಿನದ ವಕ್ಳುಠಿಕೆ ಠೇವಣಿಗೆ (ರೂ. 3,50,000) ಪ್ರವೇಶವನ್ನು ವಿಳಂಬಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಇದು ಸಾಮಾನ್ಯ ಪ್ರಥಮಿಕತೆಗಿಂತ ಹೆಚ್ಚು (ಅತಿ συχνά 30 ದಿನ).",
+          "ask_landlord": "ಚೆಕ್‌ಔಟ್ ಬಳಿಕ 30 ದಿನಗಳೊಳಗೆ ಠೇವಣಿಯನ್ನು ವಾಪಾಸುಮಾಡುತ್ತೀರಿ ಎಂದಾಗಿ ಬದಲಾಯಿಸಬಹುದೇ, 60 ದಿನ ಕಾಯುವುದರ ಬದಲು?"
+        }
+      ]
+    },
+    "hi": {
+      "summary": "सबसे बड़ी समस्या यह है कि अत्यधिक 10 माह का सिक्योरिटी डिपॉज़िट Rs. 3,50,000 किरायेदार की धनराशि रोक देता है।",
+      "risks": [
+        {
+          "meaning": "किरायेदार को 11 महीने रहना होगा। अगर वह पहले निकलता है तो पूरा सिक्योरिटी डिपॉज़िट खो देगा।",
+          "why_it_matters": "अगर किरायेदार पहले निकलता है तो वह पूरा डिपॉज़िट (Rs. 3,50,000) खो सकता है, जो दो महीने के किराये से कहीं ज्यादा है।",
+          "ask_landlord": "क्या हम यह शर्त बदल सकते हैं ताकि अगर मैं पहले निकलूँ तो पूरा जमा न घटे, बल्कि केवल अनुपातिक हिस्सा ही कटे?"
+        },
+        {
+          "meaning": "किराया हर छह महीने में 10% बढ़ता है, यानी साल में दो बार और नवीनीकरण पर भी।",
+          "why_it_matters": "बार-बार वृद्धि होने से खर्च बहुत बढ़ जाते हैं; साल में दो बार 10% बढ़ने पर किराया लगभग 21% बढ़ जाता है, जिससे हजारों रुपये महंगा हो सकता है (जैसे Rs. 35,000×21% ≈ Rs. 7,350/माह)।",
+          "ask_landlord": "क्या हम किराया वृद्धि साल में एक बार तक सीमित कर सकते हैं और वार्षिक वृद्धि 5–10% तक रख सकते हैं?"
+        },
+        {
+          "meaning": "किरायेदार को अग्रिम में Rs. 3,50,000 जमा करना होगा, जो कि दस महीने के किराये के बराबर है।",
+          "why_it_matters": "10 महीने का डिपॉज़िट स्थानीय प्रथा की तुलना में बहुत ज्यादा है और Rs. 3,50,000 को रोक देता है जिसे किरायेदार उपयोग नहीं कर सकता।",
+          "ask_landlord": "क्या हम डिपॉज़िट को 2–3 महीने के किराये तक घटा सकते हैं, जो बेंगलुरु में बिना फर्नीचर वाले फ्लैट के लिए सामान्य प्रथा है?"
+        },
+        {
+          "meaning": "मकानवार बिना बताये कभी भी फ्लैट में आ सकता है।",
+          "why_it_matters": "बिना नोटिस के प्रवेश से किरायेदार के शांतिपूर्ण रहने का अधिकार छिनता है और गोपनीयता व सुरक्षा की समस्या हो सकती है।",
+          "ask_landlord": "कृपया लिख कर कहें कि मकानवार पहले नोटिस देगा और केवल सामान्य समय में ही आएगा, सिवाय वास्तविक आपातकाल के।"
+        },
+        {
+          "meaning": "किरायेदार को हर मरम्मत का भुगतान करना होगा, यहाँ तक कि बड़ी संरचनात्मक या सिस्टम मरम्मत भी।",
+          "why_it_matters": "बड़ी मरम्मत की लागत दो महीने के किराये से ज्यादा हो सकती है (जैसे संरचनात्मक या वाटरप्रूफिंग काम Rs. 50,000+)।",
+          "ask_landlord": "क्या हम यह कर सकते हैं कि संरचनात्मक, वाटरप्रूफिंग, मुख्य प्लंबिंग और बड़े वायरिंग मरम्मत के लिए मकानवार जिम्मेदार होगा, न कि किरायेदार?"
+        },
+        {
+          "meaning": "मकानवार डिपॉज़िट में से पेंटिंग के लिए Rs. 35,000 काट लेगा, और अन्य नुकसान के लिए भी कटौती कर सकता है।",
+          "why_it_matters": "यह एक माह के किराये (Rs. 35,000) के बराबर है और पेंटिंग की जरूरत न होने पर भी यह चार्ज लगाया जा सकता है, जिससे किरायेदार का अंतिम खर्च बढ़ सकता है।",
+          "ask_landlord": "क्या पेंटिंग शुल्क को स्पष्ट किया जा सकता है कि यह तभी फिक्स कटौती होगी जब पेंटिंग जरूरी हो, और यह नुकसान के अलग चार्ज के अलावा नहीं होगा?"
+        },
+        {
+          "meaning": "मकानवार टेनेंसी खत्म होने के बाद डिपॉज़िट 60 दिनों तक रोक सकता है।",
+          "why_it_matters": "60 दिन डिपॉज़िट (Rs. 3,50,000) तक पहुंचने में देरी करते हैं और यह सामान्य प्रथा (अक्सर 30 दिन) से ज्यादा लंबा हो सकता है।",
+          "ask_landlord": "क्या आप चेकआउट के बाद 60 दिनों की जगह 30 दिनों के अंदर डिपॉज़िट लौटा सकते हैं?"
+        }
+      ]
+    }
+  }
+}

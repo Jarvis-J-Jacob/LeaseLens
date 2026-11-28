@@ -1,1 +1,95 @@
 # LeaseLens
+
+**Know what you sign.**
+
+LeaseLens is a mobile-first web app for renters in Bangalore. The user pastes a rental agreement, or uploads a PDF or a photo. LeaseLens finds each risky clause and explains it in plain language, in English, Kannada or Hindi. It shows a Lease Score from 0 to 100 and gives the user a polite question to ask the landlord.
+
+Live app: https://leaselens-dxennkzs.manus.space
+
+## Features
+
+- **Agreement check.** A large paste box, a PDF upload (text is read in the browser) and a photo upload (text is read by a vision model).
+- **AI clause review.** Each risky clause gets an exact quote, a risk level (High, Medium or Low), the plain meaning, why it matters, and a question for the landlord. Each clause is compared with common practice in Bangalore.
+- **Lease Score.** A score from 0 to 100 in a circle. Red for 0 to 40, amber for 41 to 70, green for 71 to 100.
+- **Risk cards.** One card for each risky clause, sorted from High to Low risk. Each card has a Copy button.
+- **Copy all questions.** One tap makes one WhatsApp-ready message with every question.
+- **Three languages.** English, Kannada and Hindi. The clause text stays in the original language.
+- **Saved sample.** The "Try a sample agreement" button opens a full result in about 0.1 seconds, in all 3 languages, with no AI request.
+- **Clear errors.** Separate messages for empty text, short text, a failed AI request and an unreadable file.
+
+## Tech stack
+
+| Part | Technology |
+|---|---|
+| Frontend | React 19, TypeScript, Tailwind CSS 4, Vite 7 |
+| Backend | Node.js, Express 4, tRPC 11 |
+| AI | Manus built-in LLM (`gpt-5-mini`, with `gemini-3.8-flash` as the translation fallback) |
+| PDF text | pdfjs-dist in the browser |
+| UI parts | shadcn/ui style components, lucide icons |
+| Hosting | Manus website hosting, Docker container |
+
+LeaseLens has no database, no login and no payment system. All data stays in the browser session. The API key stays on the server.
+
+## Run the app locally
+
+You need Node.js 20 or later and pnpm 10.
+
+```bash
+# 1. Install the dependencies
+pnpm install
+
+# 2. Make your environment file
+cp .env.example .env
+# Open .env and fill MANUS_API_URL, MANUS_API_KEY and MANUS_JWT_SECRET.
+
+# 3. Start the app
+pnpm dev
+# The app is at http://localhost:3000
+```
+
+### Other commands
+
+```bash
+pnpm check    # Type check
+pnpm build    # Build the client and the server for production
+pnpm start    # Run the production build
+pnpm test     # Run the tests
+pnpm tsx scripts/build-sample.ts   # Make the saved sample result again
+pnpm tsx scripts/smoke.ts          # Test analyze and translate against a running server
+```
+
+### Environment variables
+
+| Name | Purpose |
+|---|---|
+| `MANUS_API_URL` | Base URL of the Manus platform API (server side) |
+| `MANUS_API_KEY` | Key for the Manus platform API (server side only) |
+| `MANUS_PROJECT_ID` | Manus project ID |
+| `MANUS_JWT_SECRET` | Secret that signs the session cookie |
+| `MANUS_OAUTH_API_URL` | Manus OAuth portal URL (not used by LeaseLens) |
+| `OWNER_OPEN_ID` | Manus user ID of the owner (not used by LeaseLens) |
+| `DATABASE_URL` | Database URL. LeaseLens keeps no database |
+| `PORT` | Server port. The default is 3000 |
+| `NODE_ENV` | `development` or `production` |
+
+Never commit the `.env` file. Commit only `.env.example`.
+
+## Project structure
+
+| Path | Purpose |
+|---|---|
+| `client/src/pages/Home.tsx` | The input, loading and result screens |
+| `client/src/components/ScoreSeal.tsx` | The Lease Score circle |
+| `client/src/components/RiskCard.tsx` | One risky clause card |
+| `client/src/lib/lease.ts` | Types, sorting, colors, clipboard, PDF text and photo resize |
+| `server/lease/analysis.ts` | AI prompt, JSON schema, retry, translation and script check |
+| `server/lease/sample.ts` | The sample Bangalore rental agreement |
+| `server/lease/sampleData.json` | The saved sample result in 3 languages |
+| `server/routers.ts` | The `lease` tRPC procedures |
+| `scripts/build-sample.ts` | Makes the saved sample result |
+| `scripts/smoke.ts` | Tests the main procedures |
+
+## Notes
+
+- LeaseLens gives information, not legal advice.
+- The code follows ASD-STE100 Simplified Technical English in all user-facing text.
