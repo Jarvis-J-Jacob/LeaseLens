@@ -106,6 +106,7 @@ Never commit the `.env` file. Commit only `.env.example`.
 ## Research data
 
 - `research/clauses/` holds the Karnataka risky-clause library: 112 tenant-harmful clauses in `clauses.json` and `clauses.csv`, with sources and limits in its own `README.md`. This is not legal advice.
+- `research/cases/` holds 35 real Indian security-deposit disputes (`cases.csv`, with a premises type for each case) and a summary of them (`summary.md`).
 
 ## Notes
 
