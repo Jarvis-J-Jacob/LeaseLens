@@ -41,4 +41,4 @@ Admins, happy to take this down if it does not fit the group rules. Feedback wel
 
 Hi all. Free tool for Bangalore renters: LeaseLens checks a rental agreement for risky clauses (deposit, lock-in, notice, painting charges) and keeps dated move-in photos, so at move-out you can show which damage was already there. No login, photos stay on your phone. Not legal advice. https://leaselens-dxennkzs.manus.space
 
-(Word count: 52.)
+(Word count: 47.)
