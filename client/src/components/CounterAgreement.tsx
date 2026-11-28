@@ -1,15 +1,17 @@
-import { useState } from "react";
-import { Download, MessageCircle } from "lucide-react";
+import { useMemo, useState } from "react";
+import { Check, Copy, Download, MessageCircle } from "lucide-react";
 import {
   DRAFT_LINE,
   dateTimeText,
   downloadCounterPdf,
+  landlordLetter,
   PROTECTION_TEXT,
   summaryLine,
   whatsappText,
   type CounterClause,
   type Row,
 } from "@/lib/furniture";
+import { copyText } from "@/lib/lease";
 
 type Props = {
   rows: Row[];
@@ -23,6 +25,20 @@ type Props = {
 
 export default function CounterAgreement({ rows, changes, photos, reportId, createdAt, photoTimes, onBack }: Props) {
   const [busy, setBusy] = useState(false);
+  const [picked, setPicked] = useState<boolean[]>(() => changes.map(() => true));
+  const [copied, setCopied] = useState(false);
+  const selected = useMemo(
+    () => changes.filter((_, index) => picked[index] !== false),
+    [changes, picked]
+  );
+  const letter = useMemo(() => landlordLetter(selected), [selected]);
+  function toggle(index: number) {
+    setPicked(current => {
+      const next = changes.map((_, i) => (i === index ? !(current[i] !== false) : current[i] !== false));
+      return next;
+    });
+    setCopied(false);
+  }
   const damaged = rows.filter(row => row.status === "Damaged" && row.photo > 0);
 
   function share() {
@@ -48,6 +64,15 @@ export default function CounterAgreement({ rows, changes, photos, reportId, crea
         <ol className="mt-2 space-y-3">
           {changes.map((change, index) => (
             <li key={index} className="text-[14px] leading-relaxed">
+              <label className="mb-1 flex items-center gap-2 text-[12px] font-medium text-ink-soft">
+                <input
+                  type="checkbox"
+                  checked={picked[index] !== false}
+                  onChange={() => toggle(index)}
+                  className="h-4 w-4 accent-teal"
+                />
+                {picked[index] !== false ? "Include in my message" : "Leave out of my message"}
+              </label>
               <span
                 className="mb-1 inline-block rounded border px-1.5 py-0.5 text-[11px] font-semibold"
                 style={{
@@ -65,6 +90,34 @@ export default function CounterAgreement({ rows, changes, photos, reportId, crea
             </li>
           ))}
         </ol>
+
+        <h2 className="font-display mt-6 text-base font-semibold text-ink">Message to landlord</h2>
+        <textarea
+          readOnly
+          value={letter}
+          rows={10}
+          className="mt-2 w-full rounded border border-line bg-paper px-3 py-2 text-[13px] leading-relaxed text-ink"
+        />
+        <div className="mt-2 grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            onClick={async () => {
+              await copyText(letter);
+              setCopied(true);
+            }}
+            className="flex min-h-11 items-center justify-center gap-1.5 rounded-md border border-teal bg-teal-soft px-3 text-sm font-semibold text-teal-deep"
+          >
+            {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+            {copied ? "Copied" : "Copy message"}
+          </button>
+          <button
+            type="button"
+            onClick={() => window.open(`https://wa.me/?text=${encodeURIComponent(letter)}`, "_blank", "noopener")}
+            className="flex min-h-11 items-center justify-center gap-1.5 rounded-md bg-teal px-3 text-sm font-semibold text-white"
+          >
+            <MessageCircle className="h-4 w-4" /> Send on WhatsApp
+          </button>
+        </div>
 
         <h2 className="font-display mt-6 text-base font-semibold text-ink">
           Part 2: Move-in condition report
@@ -114,7 +167,7 @@ export default function CounterAgreement({ rows, changes, photos, reportId, crea
         onClick={async () => {
           setBusy(true);
           try {
-            await downloadCounterPdf({ rows, changes, photos, reportId, createdAt, photoTimes });
+            await downloadCounterPdf({ rows, changes: selected, photos, reportId, createdAt, photoTimes });
           } finally {
             setBusy(false);
           }
