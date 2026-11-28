@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "item": "sofa (3-seater)",
+      "status": "Already there",
+      "detail": "The same tear on the front left cushion is in both photos.",
+      "photo": 1
+    },
+    {
+      "item": "dining table",
+      "status": "Already there",
+      "detail": "The same deep scratches are on the table top in both photos.",
+      "photo": 2
+    },
+    {
+      "item": "wardrobes",
+      "status": "New damage",
+      "detail": "The left wardrobe door is broken and hangs off one hinge.",
+      "photo": 3
+    },
+    {
+      "item": "double bed with mattress",
+      "status": "Already there",
+      "detail": "The same brown stain is in the middle of the mattress.",
+      "photo": 4
+    }
+  ]
+}
