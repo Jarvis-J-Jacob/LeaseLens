@@ -224,9 +224,22 @@ export async function downloadCounterPdf({ rows, changes, photos, reportId, crea
     });
   };
 
+  // Logo: house outline with a lens and a check, drawn with the app green.
+  doc.setDrawColor(11, 107, 95);
+  doc.setLineWidth(1.3);
+  doc.setLineCap("round");
+  doc.line(margin + 1, y - 11, margin + 10, y - 21);
+  doc.line(margin + 10, y - 21, margin + 19, y - 11);
+  doc.line(margin + 3.5, y - 12.5, margin + 3.5, y + 2);
+  doc.line(margin + 3.5, y + 2, margin + 10, y + 2);
+  doc.setFillColor(255, 255, 255);
+  doc.circle(margin + 13.5, y - 5, 5.6, "FD");
+  doc.line(margin + 11, y - 5.2, margin + 12.6, y - 3.6);
+  doc.line(margin + 12.6, y - 3.6, margin + 15.6, y - 7);
+  doc.line(margin + 17.3, y - 1.2, margin + 20, y + 2);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(18);
-  doc.text("Counter agreement and move-in report", margin, y);
+  doc.text("Counter agreement and move-in report", margin + 28, y);
   y += 26;
   line(`Date and time: ${dateTimeText(createdAt)}`, 10);
   line(`Report ID: ${reportId}`, 10, "bold");

@@ -358,11 +358,14 @@ export default function Home() {
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-10 border-b border-line bg-paper/95 backdrop-blur">
         <div className="mx-auto flex w-full max-w-md items-center justify-between px-5 py-3 lg:max-w-[1100px]">
-          <div>
+          <div className="flex items-center gap-2">
+            <img src="/logo.svg" alt="LeaseLens logo" width={28} height={28} className="h-7 w-7 shrink-0" />
+            <div>
             <p className="font-display text-[1.3rem] leading-none font-semibold tracking-tight text-ink">
               LeaseLens
             </p>
             <p className="mt-1 text-[13px] text-ink-soft">Know what you sign. Get your deposit back.</p>
+            </div>
           </div>
           {view === "result" && (
             <button
