@@ -171,13 +171,18 @@ Return JSON only.`;
       } as Parameters<typeof invokeLLM>[0]);
       const data = parseJson(messageText(result)) as { items?: FoundItem[] };
       if (!Array.isArray(data.items)) throw new Error("Invalid scan");
-      return data.items.map(item => ({
-        item: String(item.item ?? "").trim(),
-        count: Math.max(0, Math.round(Number(item.count) || 0)),
-        condition: item.condition === "Damaged" ? "Damaged" : item.condition === "Fair" ? "Fair" : "Good",
-        issues: Array.isArray(item.issues) ? item.issues.map(String) : [],
-        photo: Math.max(1, Math.round(Number(item.photo) || 1)),
-      }));
+      return data.items
+        .map(item => ({
+          item: String(item.item ?? "").trim(),
+          count: Math.max(0, Math.round(Number(item.count) || 0)),
+          condition: (item.condition === "Damaged" ? "Damaged" : item.condition === "Fair" ? "Fair" : "Good") as
+            | "Good"
+            | "Fair"
+            | "Damaged",
+          issues: Array.isArray(item.issues) ? item.issues.map(String) : [],
+          photo: Math.round(Number(item.photo) || 0),
+        }))
+        .filter(item => item.photo >= 1 && item.photo <= photos.length);
     } catch (error) {
       console.warn(`[Furniture] Scan attempt ${attempt + 1} failed:`, (error as Error).message);
     }
@@ -218,7 +223,12 @@ ${JSON.stringify(risks)}`;
 }
 
 /** A move-out item: the item, the status and one short sentence. */
-export type MoveOutItem = { item: string; status: "Already there" | "New damage" | "No change"; detail: string };
+export type MoveOutItem = {
+  item: string;
+  status: "Already there" | "New damage" | "No change";
+  detail: string;
+  photo: number;
+};
 
 const MOVE_OUT_SCHEMA = {
   type: "object",
@@ -231,8 +241,9 @@ const MOVE_OUT_SCHEMA = {
           item: { type: "string" },
           status: { type: "string", enum: ["Already there", "New damage", "No change"] },
           detail: { type: "string" },
+          photo: { type: "integer" },
         },
-        required: ["item", "status", "detail"],
+        required: ["item", "status", "detail", "photo"],
         additionalProperties: false,
       },
     },
@@ -252,9 +263,10 @@ For each item below, look at its move-in photo and its move-out photo.
 - item: use the exact item name.
 - status: "Already there" if the damage is also in the move-in photo, "New damage" if the damage is new in the move-out photo, "No change" if there is no damage in either photo.
 - detail: one short sentence about the difference. Say "the same tear" or "a new broken door".
+- photo: the number of the move-out photo for this item, from 1 to ${moveOut.length}.
 Report only what you can see. Use only photo numbers from 1 to ${moveOut.length} for the move-out photos.
 Items and their move-in photos:
-${moveIn.map(entry => `${entry.item} (move-in photo ${entry.photo})`).join("\n")}
+${moveIn.map((entry, index) => `${entry.item} (move-in photo ${index + 1})`).join("\n")}
 Return JSON only.`;
   const content: Array<Record<string, unknown>> = [{ type: "text", text: prompt }];
   moveIn.forEach((entry, index) => {
@@ -284,6 +296,7 @@ Return JSON only.`;
         status:
           item.status === "New damage" ? "New damage" : item.status === "Already there" ? "Already there" : "No change",
         detail: String(item.detail ?? "").trim(),
+        photo: Math.max(1, Math.round(Number(item.photo) || 1)),
       }));
     } catch (error) {
       console.warn(`[Furniture] Move-out attempt ${attempt + 1} failed:`, (error as Error).message);
