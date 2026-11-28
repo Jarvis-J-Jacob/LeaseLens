@@ -103,6 +103,10 @@ Never commit the `.env` file. Commit only `.env.example`.
 | `scripts/build-furniture-sample.ts` | Makes the saved sample furniture answer |
 | `scripts/smoke.ts` | Tests the main procedures |
 
+## Research data
+
+- `research/clauses/` holds the Karnataka risky-clause library: 112 tenant-harmful clauses in `clauses.json` and `clauses.csv`, with sources and limits in its own `README.md`. This is not legal advice.
+
 ## Notes
 
 - LeaseLens gives information, not legal advice.
