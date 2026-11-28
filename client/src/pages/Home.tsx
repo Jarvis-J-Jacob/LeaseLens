@@ -446,6 +446,16 @@ export default function Home() {
               {busySample ? "Loading the sample..." : "Try a sample agreement"}
             </button>
 
+            <div className="mt-5 rounded-md border border-dashed border-line bg-sheet px-4 py-3">
+              <p className="text-[13px] font-semibold text-ink">
+                Coming soon: Trusted landlords in Bangalore
+              </p>
+              <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
+                We rate landlords and PGs from real move-out reports. Pick a flat by trust, not only by
+                price.
+              </p>
+            </div>
+
             <p className="mt-6 text-xs leading-relaxed text-ink-soft">
               Your agreement is not saved. Each check is one AI request.
             </p>

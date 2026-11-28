@@ -69,7 +69,24 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [items, setItems] = useState<Item[] | null>(null);
+  const [before, setBefore] = useState<string[]>(report ? report.photos.slice(0, 4) : []);
   const fileInput = useRef<HTMLInputElement | null>(null);
+  const beforeInput = useRef<HTMLInputElement | null>(null);
+
+  async function onBeforeFiles(event: React.ChangeEvent<HTMLInputElement>) {
+    const files = event.target.files;
+    event.target.value = "";
+    if (!files || files.length === 0) return;
+    const added: string[] = [];
+    for (const file of Array.from(files).slice(0, 4)) {
+      try {
+        added.push(await photoToDataUrl(file));
+      } catch {
+        setError("We could not read this photo. Try a clearer photo.");
+      }
+    }
+    if (added.length > 0) setBefore(current => (current.length === 0 ? added : [...added, ...current.slice(added.length)]).slice(0, 4));
+  }
 
   async function onFiles(event: React.ChangeEvent<HTMLInputElement>) {
     const files = event.target.files;
@@ -99,13 +116,18 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
   }
 
   async function run() {
-    if (!report) return;
+    if (!report && before.length === 0) {
+      setError("Add at least one before photo first.");
+      return;
+    }
     setError("");
     setBusy(true);
     try {
-      const moveIn = report.rows
-        .filter(row => row.photo > 0)
-        .map(row => ({ item: row.name, photo: report.photos[row.photo - 1] ?? "" }))
+      const names = report
+        ? report.rows.filter(row => row.photo > 0).map(row => row.name)
+        : before.map((_, index) => `Item ${index + 1}`);
+      const moveIn = before
+        .map((photo, index) => ({ item: names[index] ?? `Item ${index + 1}`, photo }))
         .filter(entry => entry.photo.startsWith("data:"));
       const payload = {
         photos: photos.map(photo => photo.dataUrl ?? "").filter(Boolean),
@@ -139,12 +161,12 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
   }
 
   function share() {
-    if (!items || !report) return;
+    if (!items) return;
     const already = items.filter(item => item.status === "Already there").length;
     const lines = [
       "Move-out check for my rented flat.",
       `${already} of ${items.length} issues were already there on move-in day. Do not pay for them.`,
-      `Move-in report ID: ${report.reportId}`,
+      `Move-in report ID: ${report?.reportId ?? "not saved"}`,
       "",
       ...items.map(item => `${item.item}: ${item.status}. ${item.detail}`),
       "",
@@ -153,26 +175,7 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
     window.open(`https://wa.me/?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
   }
 
-  if (!report) {
-    return (
-      <section className="px-5 pt-6 pb-4">
-        <button type="button" onClick={onBack} className="min-h-11 text-sm font-medium text-teal">
-          ← Back
-        </button>
-        <h1 className="font-display mt-2 text-[1.35rem] leading-tight font-semibold text-ink">Move-out check</h1>
-        <p className="mt-3 rounded-md border border-line bg-sheet px-4 py-4 text-[14px] text-ink">
-          Scan your flat on move-in day first. Or try the sample.
-        </p>
-        <button
-          type="button"
-          onClick={onStartSample}
-          className="mt-4 flex min-h-12 w-full items-center justify-center rounded-md bg-teal px-4 text-base font-semibold text-white"
-        >
-          Try the sample
-        </button>
-      </section>
-    );
-  }
+  const noReport = !report;
 
   const already = items ? items.filter(item => item.status === "Already there").length : 0;
 
@@ -182,12 +185,42 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
         ← Back to the result
       </button>
       <h1 className="font-display mt-2 text-[1.35rem] leading-tight font-semibold text-ink">Move-out check</h1>
-      <p className="mt-1 text-[13px] text-ink-soft">
-        Take new photos of the same items. We compare them with move-in day. Report ID: {report.reportId}
-      </p>
+      {noReport ? (
+        <div className="mt-3 rounded-md border border-line bg-sheet px-4 py-3">
+          <p className="text-[14px] text-ink">Scan your flat on move-in day first. Or try the sample.</p>
+          <button
+            type="button"
+            onClick={onStartSample}
+            className="mt-2 min-h-10 w-full rounded-md border border-teal bg-teal-soft text-sm font-semibold text-teal-deep"
+          >
+            Try the sample
+          </button>
+        </div>
+      ) : (
+        <p className="mt-1 text-[13px] text-ink-soft">
+          Take new photos of the same items. We compare them with move-in day. Report ID: {report.reportId}
+        </p>
+      )}
 
       <div className="mt-4 rounded-md border border-line bg-sheet px-4 py-4">
-        <h2 className="text-sm font-semibold text-ink">Move-out photos</h2>
+        <h2 className="text-sm font-semibold text-ink">Before (move-in day)</h2>
+        <div className="mt-2 grid grid-cols-4 gap-2">
+          {before.map((photo, index) => (
+            <img key={index} src={photo} alt={`Before photo ${index + 1}`} className="h-16 w-full rounded border border-line object-cover" />
+          ))}
+          <button
+            type="button"
+            onClick={() => beforeInput.current?.click()}
+            className="flex h-16 items-center justify-center rounded border border-dashed border-line text-[10px] text-ink-soft"
+          >
+            {before.length === 0 ? "Add before" : "Replace"}
+          </button>
+        </div>
+        <input ref={beforeInput} type="file" accept="image/*" multiple onChange={onBeforeFiles} className="hidden" />
+      </div>
+
+      <div className="mt-4 rounded-md border border-line bg-sheet px-4 py-4">
+        <h2 className="text-sm font-semibold text-ink">After (move-out day)</h2>
         <div className="mt-2 grid grid-cols-3 gap-2">
           {photos.map((photo, index) => (
             <div key={index} className="relative overflow-hidden rounded border border-line">
@@ -249,7 +282,7 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
                 </div>
                 <p className="mt-1 text-[12px] text-ink-soft">{item.detail}</p>
                 <div className="mt-2 grid grid-cols-2 gap-2">
-                  {[moveInPhotoFor(report, item.item), photos[item.photo - 1]?.preview ?? null].map((src, side) => (
+                  {[(report ? moveInPhotoFor(report, item.item) : null) ?? before[item.photo - 1] ?? null, photos[item.photo - 1]?.preview ?? null].map((src, side) => (
                     <figure key={side} className="overflow-hidden rounded border border-line">
                       {src ? (
                         <img

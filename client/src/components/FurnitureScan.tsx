@@ -152,6 +152,9 @@ export default function FurnitureScan({
       >
         {busy ? "Checking the photos..." : "Check my furniture"}
       </button>
+      {photos.length === 0 && (
+        <p className="mt-1.5 text-center text-[12px] text-ink-soft">Add at least 1 photo of the flat.</p>
+      )}
       <button
         type="button"
         onClick={onLoadSample}

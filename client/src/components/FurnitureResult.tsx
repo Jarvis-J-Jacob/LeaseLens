@@ -11,7 +11,7 @@ type Props = {
 };
 
 export default function FurnitureResult({ rows, photos, onMakeCounter, onBack, busy, error }: Props) {
-  const damaged = rows.filter(row => row.status === "Damaged" && row.photo > 0);
+  const damaged = rows.filter(row => row.condition === "Damaged" && row.photo > 0);
 
   return (
     <section className="px-5 pt-6 pb-4">
@@ -44,15 +44,33 @@ export default function FurnitureResult({ rows, photos, onMakeCounter, onBack, b
               >
                 {row.found}
               </span>
-              <span
-                className="text-right text-[12px] font-semibold"
-                style={{ color: statusColor(row.status) }}
-              >
-                {row.status === "OK" ? "OK" : `${row.status}`}
+              <span className="flex flex-col items-end gap-0.5">
+                {row.status === "Missing" && (
+                  <span className="rounded border px-1 text-[11px] font-semibold" style={{ color: "var(--color-risk-high)", borderColor: "currentColor" }}>
+                    {row.notSeen ? "Missing" : `${row.missing} missing`}
+                  </span>
+                )}
+                {!row.notSeen && (row.condition === "Damaged" || row.issues.length > 0) && (
+                  <span
+                    className="rounded border px-1 text-[11px] font-semibold"
+                    style={{ color: statusColor(row.condition === "Damaged" ? "Damaged" : "Minor wear"), borderColor: "currentColor" }}
+                  >
+                    {row.condition === "Damaged" ? "Damaged" : "Minor wear"}
+                  </span>
+                )}
+                {row.status === "OK" && (
+                  <span className="rounded border px-1 text-[11px] font-semibold" style={{ color: statusColor("OK"), borderColor: "currentColor" }}>
+                    OK
+                  </span>
+                )}
               </span>
             </div>
-            {row.issues.length > 0 && (
-              <p className="mt-1 text-[12px] leading-snug text-ink-soft">{row.issues.join("; ")}</p>
+            {row.notSeen ? (
+              <p className="mt-1 text-[12px] leading-snug text-ink-soft">Not seen in any photo.</p>
+            ) : (
+              row.issues.length > 0 && (
+                <p className="mt-1 text-[12px] leading-snug text-ink-soft">{row.issues.join("; ")}</p>
+              )
             )}
           </div>
         ))}

@@ -16,7 +16,10 @@ export type Row = {
   condition: Condition;
   issues: string[];
   photo: number;
-  status: "Missing" | "Damaged" | "OK";
+  /** "Missing" wins over a damage note. "Minor wear" is a light mark. */
+  status: "Missing" | "Damaged" | "Minor wear" | "OK";
+  missing: number;
+  notSeen: boolean;
 };
 export type CounterClause = { clause: string; risk: string; fairer: string };
 export type Photo = { preview: string; dataUrl?: string; takenAt?: number };
@@ -56,26 +59,47 @@ export function compareList(list: FurnitureItem[], items: FoundItem[]): Row[] {
       (worst, item) => (CONDITION_ORDER[item.condition] > CONDITION_ORDER[worst] ? item.condition : worst),
       "Good"
     );
-    const issues = found.flatMap(item => item.issues);
+    const notSeen = found.length === 0;
+    const issues = notSeen ? [] : found.flatMap(item => item.issues);
     const photo = found.find(item => item.issues.length > 0)?.photo ?? found[0]?.photo ?? 0;
-    const status: Row["status"] =
-      count < entry.quantity ? "Missing" : condition === "Damaged" ? "Damaged" : "OK";
-    return { name: entry.name, agreed: entry.quantity, found: count, condition, issues, photo, status };
+    const missing = Math.max(0, entry.quantity - count);
+    const status: Row["status"] = notSeen
+      ? "Missing"
+      : missing > 0
+        ? "Missing"
+        : condition === "Damaged"
+          ? "Damaged"
+          : issues.length > 0
+            ? "Minor wear"
+            : "OK";
+    return {
+      name: entry.name,
+      agreed: entry.quantity,
+      found: count,
+      condition,
+      issues,
+      photo,
+      status,
+      missing,
+      notSeen,
+    };
   });
 }
 
 export function summaryLine(rows: Row[]): string {
   const missing = rows.filter(row => row.status === "Missing").length;
-  const damaged = rows.filter(row => row.status === "Damaged").length;
+  const damaged = rows.filter(row => row.condition === "Damaged").length;
+  const minor = rows.filter(row => row.status === "Minor wear").length;
   const ok = rows.filter(row => row.status === "OK").length;
+  const part = `${minor} ${minor === 1 ? "item" : "items"} with minor wear.`;
   return `${missing} ${missing === 1 ? "item" : "items"} missing. ${damaged} ${
     damaged === 1 ? "item" : "items"
-  } damaged. ${ok} ${ok === 1 ? "item" : "items"} OK.`;
+  } damaged. ${ok} ${ok === 1 ? "item" : "items"} OK.${minor > 0 ? ` ${part}` : ""}`;
 }
 
 export function statusColor(status: Row["status"]): string {
-  if (status === "Missing") return "var(--color-risk-high)";
-  if (status === "Damaged") return "var(--color-risk-mid)";
+  if (status === "Missing" || status === "Damaged") return "var(--color-risk-high)";
+  if (status === "Minor wear") return "var(--color-risk-mid)";
   return "var(--color-risk-low)";
 }
 
@@ -278,6 +302,28 @@ export function whatsappText(rows: Row[], changes: CounterClause[], reportId: st
     ...changes.map((change, index) => `${index + 1}. [${change.risk}] ${change.fairer}`),
     "",
     `Please reply 'Agreed' to confirm this move-in condition report. Report ID: ${reportId}.`,
+  ];
+  return lines.join("\n");
+}
+
+/** One polite letter for the landlord, built from the selected changes only. */
+export function landlordLetter(changes: CounterClause[]): string {
+  const openers = [
+    "Could we agree this point:",
+    "I would be grateful if we could agree this point:",
+    "I suggest this point:",
+  ];
+  const lines = [
+    "Dear Sir or Madam,",
+    "",
+    "Thank you for showing me the flat. I would like to sign the agreement, and I would like to agree a few points with you first.",
+    "",
+    ...changes.map((change, index) => `${openers[index % openers.length]} ${change.fairer}`),
+    "",
+    "I am happy to discuss. Thank you.",
+    "",
+    "Yours sincerely,",
+    "The tenant",
   ];
   return lines.join("\n");
 }
