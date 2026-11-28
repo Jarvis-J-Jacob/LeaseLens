@@ -14,6 +14,7 @@ Live app: https://leaselens-dxennkzs.manus.space
 - **AI clause review.** Each risky clause gets an exact quote, a risk level (High, Medium or Low), the plain meaning, why it matters, and a question for the landlord. Each clause is compared with common practice in Bangalore.
 - **Lease Score.** A score from 0 to 100 in a circle. Red for 0 to 40, amber for 41 to 70, green for 71 to 100.
 - **Risk cards.** One card for each risky clause, sorted from High to Low risk. Each card has a Copy button.
+- **Clause library in each card.** Each risky clause gets a category. The app finds the best entry in the 112-clause library, then shows "What the law says" (with a note when the law is the model law or no law applies) and "Fairer wording" with a Copy button. The counter agreement uses the same fairer wording.
 - **Copy all questions.** One tap makes one WhatsApp-ready message with every question.
 - **Three languages.** English, Kannada and Hindi. The clause text stays in the original language.
 - **Saved sample.** The "Try a sample agreement" button opens a full result in about 0.1 seconds, in all 3 languages, with no AI request.
