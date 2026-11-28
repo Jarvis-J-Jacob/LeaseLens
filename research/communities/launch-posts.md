@@ -1,6 +1,6 @@
 # LeaseLens launch posts
 
-LeaseLens is live at https://leaselens-dxennkzs.manus.space. It is free, needs no login, and keeps photos in the browser.
+LeaseLens is live at https://leaselens-dxennkzs.manus.space. It is free and needs no login. Reports are saved in your browser. Photos go to an AI model for the check, and LeaseLens does not save them on its server.
 
 ## 1. Reddit (r/bangalore or r/Bengaluru)
 
@@ -15,7 +15,7 @@ What it does:
 - You paste the agreement text, or upload the PDF or a photo of it. It finds the risky clauses (deposit size, lock-in, notice period, painting charges, maintenance, landlord entry) and explains each one in plain English, Kannada or Hindi. Each clause gets a risk level, a short "why this matters", and a polite question you can send your landlord.
 - On move-in day you scan the furniture list and add photos. You get a dated report with a report ID, which you can download as a PDF or send on WhatsApp. On move-out day you add photos of the same items and it tells you which damage was already there and which is new.
 
-It is free, there is no login, and the photos stay in your browser. It is a tool, not legal advice: it helps you ask better questions and keep better records, not replace a lawyer.
+It is free and there is no login. Your reports are saved in your browser. Photos go to an AI model only for the check, and LeaseLens does not save them on its server. It is a tool, not legal advice: it helps you ask better questions and keep better records, not replace a lawyer.
 
 What I would like from this sub: use it on your own agreement or a sample, and tell me where it is wrong or annoying. Clauses it misreads are the most useful feedback. I would rather fix the tool now than find out at someone's move-out.
 
@@ -31,7 +31,7 @@ I made a free tool for Bangalore renters called LeaseLens. Paste your rental agr
 
 The second part helps at move-out. Take dated photos of the flat and the furniture on move-in day, and LeaseLens makes a report with an ID. On move-out day it compares the photos and shows which damage was already there, so the deposit talk is about evidence, not memory.
 
-It is free, no login, no ads, and photos stay on your phone or laptop. Not legal advice, just a clearer picture before you sign.
+It is free, no login, no ads. Reports are saved on your phone or laptop, and LeaseLens does not keep your photos. Not legal advice, just a clearer picture before you sign.
 
 Link: https://leaselens-dxennkzs.manus.space
 
@@ -39,6 +39,6 @@ Admins, happy to take this down if it does not fit the group rules. Feedback wel
 
 ## 3. WhatsApp (60 words maximum)
 
-Hi all. Free tool for Bangalore renters: LeaseLens checks a rental agreement for risky clauses (deposit, lock-in, notice, painting charges) and keeps dated move-in photos, so at move-out you can show which damage was already there. No login, photos stay on your phone. Not legal advice. https://leaselens-dxennkzs.manus.space
+Hi all. Free tool for Bangalore renters: LeaseLens checks a rental agreement for risky clauses (deposit, lock-in, notice, painting charges) and keeps dated move-in photos, so at move-out you can show which damage was already there. No login, and LeaseLens does not keep your photos. Not legal advice. https://leaselens-dxennkzs.manus.space
 
-(Word count: 47.)
+(Word count: 49.)
