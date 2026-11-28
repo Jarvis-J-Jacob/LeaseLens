@@ -339,7 +339,7 @@ export default function Home() {
       {
         risks: result.risks
           .filter(item => item.risk !== "Low")
-          .map(item => ({ clause: item.clause, risk: item.risk })),
+          .map(item => ({ clause: item.clause, risk: item.risk, safer_text: item.safer_text ?? "" })),
         sample: source === "sample",
       },
       {

@@ -190,8 +190,29 @@ Return JSON only.`;
   throw new Error("Furniture scan failed");
 }
 
-/** Write a fairer clause for each risky clause, based on common practice in Bangalore. */
+/**
+ * Write a fairer clause for each risky clause.
+ * Use the safer wording from the clause library when it exists. Only ask the model for the rest.
+ */
 export async function counterClauses(
+  risks: { clause: string; risk: string; safer_text?: string }[]
+): Promise<CounterClause[]> {
+  const fromLibrary = (risk: { safer_text?: string }) => String(risk.safer_text ?? "").trim();
+  const missing = risks.filter(risk => !fromLibrary(risk));
+  if (missing.length === 0) {
+    return risks.map(risk => ({ clause: risk.clause, risk: risk.risk, fairer: fromLibrary(risk) }));
+  }
+  const written = await writtenCounterClauses(missing);
+  let index = 0;
+  return risks.map(risk => ({
+    clause: risk.clause,
+    risk: risk.risk,
+    fairer: fromLibrary(risk) || written[index++].fairer,
+  }));
+}
+
+/** Ask the model to write a fairer clause for each item. */
+async function writtenCounterClauses(
   risks: { clause: string; risk: string }[]
 ): Promise<CounterClause[]> {
   const prompt = `Rewrite each risky rental clause as a fair clause for a tenant in Bangalore.
