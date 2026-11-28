@@ -357,7 +357,7 @@ export default function Home() {
   return (
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-10 border-b border-line bg-paper/95 backdrop-blur">
-        <div className="mx-auto flex w-full max-w-md items-center justify-between px-5 py-3">
+        <div className="mx-auto flex w-full max-w-md items-center justify-between px-5 py-3 lg:max-w-[1100px]">
           <div>
             <p className="font-display text-[1.3rem] leading-none font-semibold tracking-tight text-ink">
               LeaseLens
@@ -376,9 +376,10 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-md flex-1">
+      <main className="mx-auto w-full max-w-md flex-1 lg:max-w-[1100px]">
         {view === "input" && (
-          <section className="px-5 pt-6 pb-4">
+          <section className="px-5 pt-6 pb-4 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,460px)] lg:items-start lg:gap-12 lg:pt-12 lg:pb-12">
+            <div>
             <h1 className="font-display text-[1.7rem] leading-[1.15] font-semibold text-ink">
               Is your rental agreement fair?
             </h1>
@@ -387,6 +388,29 @@ export default function Home() {
               your landlord.
             </p>
 
+            <ul className="hidden lg:mt-10 lg:block lg:space-y-5">
+              <li>
+                <p className="font-display text-[15px] font-semibold text-ink">Sign</p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-soft">
+                  Check the agreement before you pay any deposit.
+                </p>
+              </li>
+              <li>
+                <p className="font-display text-[15px] font-semibold text-ink">Move in</p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-soft">
+                  Photograph the flat and list every missing or damaged item.
+                </p>
+              </li>
+              <li>
+                <p className="font-display text-[15px] font-semibold text-ink">Move out</p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-soft">
+                  Compare the new photos and show what was already there.
+                </p>
+              </li>
+            </ul>
+            </div>
+
+            <div className="lg:rounded-lg lg:border lg:border-line lg:bg-sheet lg:p-6">
             <label htmlFor="agreement" className="field-label mt-6 block">
               Rental agreement text
             </label>
@@ -459,6 +483,7 @@ export default function Home() {
             <p className="mt-6 text-xs leading-relaxed text-ink-soft">
               Your agreement is not saved. Each check is one AI request.
             </p>
+            </div>
           </section>
         )}
 
@@ -486,8 +511,12 @@ export default function Home() {
         )}
 
         {view === "result" && result && band && (
-          <div ref={resultTop}>
-            <section className="flex flex-col items-center px-5 pt-8 text-center">
+          <div
+            ref={resultTop}
+            className="max-lg:flex max-lg:flex-col lg:grid lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-10 lg:pt-4"
+          >
+            <div className="max-lg:contents lg:sticky lg:top-20 lg:self-start">
+            <section className="max-lg:order-1 flex flex-col items-center px-5 pt-8 text-center lg:px-0 lg:pt-0">
               <ScoreSeal score={result.lease_score} />
               <p className="mt-3 font-display text-lg font-semibold text-ink">
                 This agreement is {band.word} for you
@@ -502,7 +531,26 @@ export default function Home() {
               </button>
             </section>
 
-            <div className="mt-7 px-5">
+            <div className="max-lg:order-3 px-5 pt-6 lg:px-0">
+              <button
+                type="button"
+                onClick={() => setView("moveOut")}
+                className="mb-2 flex min-h-12 w-full items-center justify-center rounded-md border border-teal bg-teal-soft px-4 text-base font-semibold text-teal-deep"
+              >
+                Move-out check
+              </button>
+              <button
+                type="button"
+                onClick={reset}
+                className="min-h-11 w-full rounded-md border border-line bg-sheet px-4 text-sm font-medium text-ink"
+              >
+                Check another agreement
+              </button>
+            </div>
+            </div>
+
+            <div className="max-lg:contents">
+            <div className="max-lg:order-2 mt-7 px-5 lg:mt-0 lg:px-0">
               <div
                 role="group"
                 aria-label="Language for the explanation"
@@ -561,22 +609,6 @@ export default function Home() {
                 <RiskCard key={`${index}-${item.clause.slice(0, 24)}`} item={item} rank={index + 1} />
               ))}
             </div>
-
-            <div className="px-5 pt-6">
-              <button
-                type="button"
-                onClick={() => setView("moveOut")}
-                className="mb-2 flex min-h-12 w-full items-center justify-center rounded-md border border-teal bg-teal-soft px-4 text-base font-semibold text-teal-deep"
-              >
-                Move-out check
-              </button>
-              <button
-                type="button"
-                onClick={reset}
-                className="min-h-11 w-full rounded-md border border-line bg-sheet px-4 text-sm font-medium text-ink"
-              >
-                Check another agreement
-              </button>
             </div>
           </div>
         )}
