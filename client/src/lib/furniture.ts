@@ -1,0 +1,224 @@
+import { jsPDF } from "jspdf";
+
+export type FurnitureItem = { name: string; quantity: number };
+export type Condition = "Good" | "Fair" | "Damaged";
+export type FoundItem = {
+  item: string;
+  count: number;
+  condition: Condition;
+  issues: string[];
+  photo: number;
+};
+export type Row = {
+  name: string;
+  agreed: number;
+  found: number;
+  condition: Condition;
+  issues: string[];
+  photo: number;
+  status: "Missing" | "Damaged" | "OK";
+};
+export type CounterClause = { clause: string; risk: string; fairer: string };
+export type Photo = { preview: string; dataUrl?: string };
+
+export const SAMPLE_PHOTOS = [
+  "/sample-photos/1-living-room.jpg",
+  "/sample-photos/2-bedroom.jpg",
+  "/sample-photos/3-dining.jpg",
+  "/sample-photos/4-ceiling-fan.jpg",
+];
+
+const CONDITION_ORDER: Record<Condition, number> = { Good: 0, Fair: 1, Damaged: 2 };
+
+function key(name: string): string {
+  return name
+    .toLowerCase()
+    .replace(/\(.*?\)/g, " ")
+    .replace(/[^a-z ]/g, " ")
+    .replace(/\b(chair|wardrobe|fan|geyser)s?\b/g, (word, root: string) => root)
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function matches(agreed: string, found: string): boolean {
+  const a = key(agreed);
+  const b = key(found);
+  if (!a || !b) return false;
+  return a === b || a.includes(b) || b.includes(a);
+}
+
+/** Compare the agreement list with the items found in the photos. */
+export function compareList(list: FurnitureItem[], items: FoundItem[]): Row[] {
+  return list.map(entry => {
+    const found = items.filter(item => matches(entry.name, item.item));
+    const count = found.reduce((sum, item) => sum + item.count, 0);
+    const condition = found.reduce<Condition>(
+      (worst, item) => (CONDITION_ORDER[item.condition] > CONDITION_ORDER[worst] ? item.condition : worst),
+      "Good"
+    );
+    const issues = found.flatMap(item => item.issues);
+    const photo = found.find(item => item.issues.length > 0)?.photo ?? found[0]?.photo ?? 0;
+    const status: Row["status"] =
+      count < entry.quantity ? "Missing" : condition === "Damaged" ? "Damaged" : "OK";
+    return { name: entry.name, agreed: entry.quantity, found: count, condition, issues, photo, status };
+  });
+}
+
+export function summaryLine(rows: Row[]): string {
+  const missing = rows.filter(row => row.status === "Missing").length;
+  const damaged = rows.filter(row => row.status === "Damaged").length;
+  const ok = rows.filter(row => row.status === "OK").length;
+  return `${missing} ${missing === 1 ? "item" : "items"} missing. ${damaged} ${
+    damaged === 1 ? "item" : "items"
+  } damaged. ${ok} ${ok === 1 ? "item" : "items"} OK.`;
+}
+
+export function statusColor(status: Row["status"]): string {
+  if (status === "Missing") return "var(--color-risk-high)";
+  if (status === "Damaged") return "var(--color-risk-mid)";
+  return "var(--color-risk-low)";
+}
+
+/** Read any image URL as a data URL, for the PDF. */
+export async function toDataUrl(url: string): Promise<string | null> {
+  try {
+    const blob = await (await fetch(url)).blob();
+    const bitmap = await createImageBitmap(blob);
+    const scale = Math.min(1, 700 / Math.max(bitmap.width, bitmap.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale);
+    canvas.height = Math.round(bitmap.height * scale);
+    const context = canvas.getContext("2d");
+    if (!context) return null;
+    context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    bitmap.close();
+    return canvas.toDataURL("image/jpeg", 0.7);
+  } catch {
+    return null;
+  }
+}
+
+/** Shrink a photo before it goes to the server. */
+export async function photoToDataUrl(file: File, maxSide = 1400): Promise<string> {
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, maxSide / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("Canvas is not available");
+  context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  bitmap.close();
+  return canvas.toDataURL("image/jpeg", 0.82);
+}
+
+const PROTECTION_CLAUSE =
+  "The landlord does not deduct from the deposit for any damage that this report lists. The landlord supplies the missing items, or reduces the item list in Annexure A.";
+
+export const PROTECTION_TEXT = PROTECTION_CLAUSE;
+export const DRAFT_LINE = "This is a draft for discussion. It is not legal advice.";
+
+export function todayText(): string {
+  return new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "long", year: "numeric" });
+}
+
+type DocInput = {
+  rows: Row[];
+  changes: CounterClause[];
+  photos: string[];
+};
+
+/** Build the counter agreement as a PDF and start the download. */
+export async function downloadCounterPdf({ rows, changes, photos }: DocInput) {
+  const doc = new jsPDF({ unit: "pt", format: "a4" });
+  const margin = 48;
+  const width = 595 - margin * 2;
+  let y = 64;
+
+  const line = (text: string, size = 10, style: "normal" | "bold" = "normal", gap = 14) => {
+    doc.setFont("helvetica", style);
+    doc.setFontSize(size);
+    const lines = doc.splitTextToSize(text, width) as string[];
+    lines.forEach(part => {
+      if (y > 780) {
+        doc.addPage();
+        y = 64;
+      }
+      doc.text(part, margin, y);
+      y += gap;
+    });
+  };
+
+  doc.setFont("helvetica", "bold");
+  doc.setFontSize(18);
+  doc.text("Counter agreement and move-in report", margin, y);
+  y += 26;
+  line(`Date: ${todayText()}`, 10);
+  line("Flat: ______________________________     Landlord: ______________________________", 10, "normal", 18);
+
+  line("Part 1: Proposed changes", 13, "bold", 18);
+  changes.forEach((change, index) => {
+    line(`${index + 1}. [${change.risk} risk] Current clause: "${change.clause}"`, 9, "normal", 12);
+    line(`   Proposed clause: ${change.fairer}`, 9, "bold", 16);
+  });
+
+  line("Part 2: Move-in condition report", 13, "bold", 18);
+  rows.forEach(row => {
+    const issues = row.issues.length > 0 ? ` Issues: ${row.issues.join("; ")}.` : "";
+    line(
+      `${row.name}: ${row.found} of ${row.agreed} seen. Condition: ${row.condition}.${issues} (${
+        row.status === "Missing" ? "Missing" : row.status
+      })`,
+      9,
+      "normal",
+      12
+    );
+  });
+
+  y += 6;
+  const dataUrls = (await Promise.all(photos.slice(0, 4).map(toDataUrl))).filter(Boolean) as string[];
+  dataUrls.forEach((url, index) => {
+    if (y > 660) {
+      doc.addPage();
+      y = 64;
+    }
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(8);
+    doc.text(`Photo ${index + 1}`, margin, y);
+    try {
+      doc.addImage(url, "JPEG", margin, y + 4, 220, 150);
+    } catch {
+      /* skip a photo that the PDF cannot read */
+    }
+    y += 162;
+  });
+
+  line("Part 3: Tenant protection clause", 13, "bold", 18);
+  line(PROTECTION_CLAUSE, 10);
+
+  y += 24;
+  line("Signatures", 11, "bold", 22);
+  line("Landlord: ______________________________     Date: ______________", 10, "normal", 26);
+  line("Tenant: ______________________________     Date: ______________", 10, "normal", 26);
+
+  y += 10;
+  doc.setFontSize(8);
+  doc.setTextColor(110);
+  doc.text(DRAFT_LINE, margin, y);
+  doc.save("LeaseLens-counter-agreement.pdf");
+}
+
+/** The WhatsApp message: a short summary and the list of proposed changes. */
+export function whatsappText(rows: Row[], changes: CounterClause[], url: string): string {
+  const lines = [
+    "Hi, before I move in I want to agree the flat condition and a few changes to the rental agreement.",
+    "",
+    `Move-in check: ${summaryLine(rows)}`,
+    "",
+    "Proposed changes:",
+    ...changes.map((change, index) => `${index + 1}. [${change.risk}] ${change.fairer}`),
+    "",
+    `Full report: ${url}`,
+  ];
+  return lines.join("\n");
+}

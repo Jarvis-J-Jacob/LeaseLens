@@ -12,6 +12,11 @@ import {
 } from "./lease/analysis";
 import sampleData from "./lease/sampleData.json";
 import { isSampleAgreement, SAMPLE_AGREEMENT } from "./lease/sample";
+import { counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
+import sampleFurniture from "./lease/sampleFurniture.json";
+import type { SavedFurniture } from "./lease/furniture";
+
+const saved = sampleFurniture as SavedFurniture;
 
 const riskSchema = z.object({
   clause: z.string(),
@@ -86,6 +91,65 @@ export const appRouter = router({
         } catch (error) {
           console.error("[Lease] Image read failed:", error);
           throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "IMAGE_FAILED" });
+        }
+      }),
+
+    /** Read the furniture list (for example Annexure A) from the agreement. */
+    furnitureList: publicProcedure
+      .input(z.object({ text: z.string().max(60000) }))
+      .mutation(async ({ input }) => {
+        if (isSampleAgreement(input.text)) return { items: saved.list };
+        try {
+          return { items: await extractFurnitureList(input.text) };
+        } catch (error) {
+          console.error("[Lease] Furniture list failed:", error);
+          throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "LIST_FAILED" });
+        }
+      }),
+
+    /** Check the photos of the flat. The sample photos return saved data, so they are always fast. */
+    scanPhotos: publicProcedure
+      .input(
+        z.object({
+          photos: z.array(z.string().max(8_000_000)).max(10),
+          list: z.array(z.object({ name: z.string(), quantity: z.number() })).max(100),
+          sample: z.boolean(),
+        })
+      )
+      .mutation(async ({ input }) => {
+        if (input.sample) return { items: saved.scan.items };
+        if (input.photos.length === 0) throw new TRPCError({ code: "BAD_REQUEST", message: "NO_PHOTOS" });
+        try {
+          return { items: await scanFurniture(input.photos, input.list) };
+        } catch (error) {
+          console.error("[Lease] Scan failed:", error);
+          throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "SCAN_FAILED" });
+        }
+      }),
+
+    /** Write a fairer clause for each High or Medium risk clause. */
+    counterClauses: publicProcedure
+      .input(
+        z.object({
+          risks: z.array(z.object({ clause: z.string(), risk: z.string() })).max(30),
+          sample: z.boolean(),
+        })
+      )
+      .mutation(async ({ input }) => {
+        if (input.sample) {
+          const byClause = new Map(saved.counter.map(item => [item.clause, item.fairer]));
+          const items = input.risks.map(risk => ({
+            clause: risk.clause,
+            risk: risk.risk,
+            fairer: byClause.get(risk.clause) ?? "",
+          }));
+          if (items.every(item => item.fairer)) return { items };
+        }
+        try {
+          return { items: await counterClauses(input.risks) };
+        } catch (error) {
+          console.error("[Lease] Counter clauses failed:", error);
+          throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "COUNTER_FAILED" });
         }
       }),
   }),

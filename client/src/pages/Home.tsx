@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { Check, Copy, Loader2, Upload } from "lucide-react";
+import { Camera, Check, Copy, Loader2, Upload } from "lucide-react";
+import CounterAgreement from "@/components/CounterAgreement";
+import FurnitureResult from "@/components/FurnitureResult";
+import FurnitureScan from "@/components/FurnitureScan";
 import RiskCard from "@/components/RiskCard";
 import ScoreSeal from "@/components/ScoreSeal";
 import {
@@ -14,9 +17,18 @@ import {
   type Language,
   type Translation,
 } from "@/lib/lease";
+import {
+  compareList,
+  photoToDataUrl,
+  SAMPLE_PHOTOS,
+  type CounterClause,
+  type FurnitureItem,
+  type Photo,
+  type Row,
+} from "@/lib/furniture";
 import { trpc } from "@/lib/trpc";
 
-type View = "input" | "loading" | "result";
+type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter";
 
 const AI_ERROR = "Something went wrong. Please try again.";
 
@@ -25,6 +37,9 @@ export default function Home() {
   const analyze = trpc.lease.analyze.useMutation();
   const translate = trpc.lease.translate.useMutation();
   const readImage = trpc.lease.readImage.useMutation();
+  const scan = trpc.lease.scanPhotos.useMutation();
+  const counter = trpc.lease.counterClauses.useMutation();
+  const furnitureListQuery = trpc.lease.furnitureList.useMutation();
 
   const [view, setView] = useState<View>("input");
   const [text, setText] = useState("");
@@ -39,6 +54,15 @@ export default function Home() {
   const [translations, setTranslations] = useState<Partial<Record<Language, Translation>>>({});
   const [translateError, setTranslateError] = useState("");
   const [copiedAll, setCopiedAll] = useState(false);
+
+  const [furnitureList, setFurnitureList] = useState<FurnitureItem[]>([]);
+  const [photos, setPhotos] = useState<Photo[]>([]);
+  const [samplePhotos, setSamplePhotos] = useState(false);
+  const [rows, setRows] = useState<Row[]>([]);
+  const [changes, setChanges] = useState<CounterClause[]>([]);
+  const [furnitureError, setFurnitureError] = useState("");
+  const [busyPhotos, setBusyPhotos] = useState(false);
+  const [counterBusy, setCounterBusy] = useState(false);
 
   const requested = useRef<Set<Language>>(new Set());
   const resultTop = useRef<HTMLDivElement | null>(null);
@@ -175,6 +199,92 @@ export default function Home() {
     window.setTimeout(() => setCopiedAll(false), 1800);
   }
 
+  async function openScan() {
+    if (!result) return;
+    setView("furniture");
+    setPhotos([]);
+    setRows([]);
+    setChanges([]);
+    setSamplePhotos(false);
+    setFurnitureError("");
+    try {
+      const { items } = await furnitureListQuery.mutateAsync({ text: text.trim() });
+      setFurnitureList(items);
+    } catch {
+      setFurnitureError("We could not read the furniture list. Add the items yourself.");
+    }
+  }
+
+  function loadSamplePhotos() {
+    setPhotos(SAMPLE_PHOTOS.map(preview => ({ preview })));
+    setSamplePhotos(true);
+    setFurnitureError("");
+  }
+
+  async function addPhotos(files: FileList) {
+    setFurnitureError("");
+    setBusyPhotos(true);
+    const room = 10 - photos.length;
+    const next: Photo[] = [];
+    for (const file of Array.from(files).slice(0, room)) {
+      try {
+        const dataUrl = await photoToDataUrl(file);
+        next.push({ preview: dataUrl, dataUrl });
+      } catch {
+        setFurnitureError("We could not read this photo. Try a clearer photo.");
+      }
+    }
+    if (next.length > 0) {
+      setPhotos(current => [...current, ...next].slice(0, 10));
+      setSamplePhotos(false);
+    }
+    setBusyPhotos(false);
+  }
+
+  function checkFurniture() {
+    setFurnitureError("");
+    scan.mutate(
+      {
+        photos: photos.map(photo => photo.dataUrl ?? "").filter(Boolean),
+        list: furnitureList,
+        sample: samplePhotos,
+      },
+      {
+        onSuccess: data => {
+          setRows(compareList(furnitureList, data.items));
+          setView("furnitureResult");
+          window.scrollTo({ top: 0 });
+        },
+        onError: () => {
+          setFurnitureError("We could not read this photo. Try a clearer photo.");
+        },
+      }
+    );
+  }
+
+  function makeCounter() {
+    if (!result) return;
+    setFurnitureError("");
+    setCounterBusy(true);
+    counter.mutate(
+      {
+        risks: result.risks
+          .filter(item => item.risk !== "Low")
+          .map(item => ({ clause: item.clause, risk: item.risk })),
+        sample: source === "sample",
+      },
+      {
+        onSuccess: data => {
+          setChanges(data.items);
+          setView("counter");
+          window.scrollTo({ top: 0 });
+        },
+        onError: () => setFurnitureError("Something went wrong. Please try again."),
+        onSettled: () => setCounterBusy(false),
+      }
+    );
+  }
+
   return (
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-10 border-b border-line bg-paper/95 backdrop-blur">
@@ -304,6 +414,13 @@ export default function Home() {
                 This agreement is {band.word} for you
               </p>
               <p className="mt-1 max-w-sm text-[15px] leading-relaxed text-ink-soft">{summary}</p>
+              <button
+                type="button"
+                onClick={openScan}
+                className="mt-5 flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-teal bg-sheet px-4 text-sm font-semibold text-teal transition-colors duration-200 hover:bg-teal-soft"
+              >
+                <Camera className="h-4 w-4" /> Scan your flat
+              </button>
             </section>
 
             <div className="mt-7 px-5">
@@ -372,6 +489,45 @@ export default function Home() {
               </button>
             </div>
           </div>
+        )}
+
+        {view === "furniture" && (
+          <FurnitureScan
+            list={furnitureList}
+            onListChange={setFurnitureList}
+            photos={photos}
+            onAddFiles={addPhotos}
+            onRemovePhoto={index => {
+              setPhotos(current => current.filter((_, position) => position !== index));
+              setSamplePhotos(false);
+            }}
+            onLoadSample={loadSamplePhotos}
+            onCheck={checkFurniture}
+            busy={scan.isPending || busyPhotos}
+            error={furnitureError}
+            sample={samplePhotos}
+            onBack={() => setView("result")}
+          />
+        )}
+
+        {view === "furnitureResult" && (
+          <FurnitureResult
+            rows={rows}
+            photos={photos.map(photo => photo.preview)}
+            onMakeCounter={makeCounter}
+            onBack={() => setView("furniture")}
+            busy={counterBusy}
+            error={furnitureError}
+          />
+        )}
+
+        {view === "counter" && (
+          <CounterAgreement
+            rows={rows}
+            changes={changes}
+            photos={photos.map(photo => photo.preview)}
+            onBack={() => setView("furnitureResult")}
+          />
         )}
       </main>
 

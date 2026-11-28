@@ -1,0 +1,178 @@
+{
+  "list": [
+    {
+      "name": "sofa (3-seater)",
+      "quantity": 1
+    },
+    {
+      "name": "double bed with mattress",
+      "quantity": 1
+    },
+    {
+      "name": "wardrobes",
+      "quantity": 2
+    },
+    {
+      "name": "dining table",
+      "quantity": 1
+    },
+    {
+      "name": "dining chairs",
+      "quantity": 4
+    },
+    {
+      "name": "refrigerator",
+      "quantity": 1
+    },
+    {
+      "name": "washing machine",
+      "quantity": 1
+    },
+    {
+      "name": "ceiling fans",
+      "quantity": 3
+    },
+    {
+      "name": "geysers",
+      "quantity": 2
+    },
+    {
+      "name": "TV unit",
+      "quantity": 1
+    }
+  ],
+  "scan": {
+    "items": [
+      {
+        "item": "sofa (3-seater)",
+        "count": 1,
+        "condition": "Damaged",
+        "issues": [
+          "tear on the front left seat cushion, stuffing showing"
+        ],
+        "photo": 1
+      },
+      {
+        "item": "ceiling fans",
+        "count": 1,
+        "condition": "Good",
+        "issues": [],
+        "photo": 1
+      },
+      {
+        "item": "TV unit",
+        "count": 1,
+        "condition": "Fair",
+        "issues": [
+          "light scratches on the top"
+        ],
+        "photo": 1
+      },
+      {
+        "item": "double bed with mattress",
+        "count": 1,
+        "condition": "Damaged",
+        "issues": [
+          "brown stain in the middle of the mattress"
+        ],
+        "photo": 2
+      },
+      {
+        "item": "wardrobes",
+        "count": 1,
+        "condition": "Fair",
+        "issues": [
+          "scuff marks on the side panel"
+        ],
+        "photo": 2
+      },
+      {
+        "item": "ceiling fans",
+        "count": 1,
+        "condition": "Good",
+        "issues": [],
+        "photo": 2
+      },
+      {
+        "item": "geysers",
+        "count": 2,
+        "condition": "Good",
+        "issues": [],
+        "photo": 2
+      },
+      {
+        "item": "dining table",
+        "count": 1,
+        "condition": "Damaged",
+        "issues": [
+          "deep scratches on the top"
+        ],
+        "photo": 3
+      },
+      {
+        "item": "dining chairs",
+        "count": 3,
+        "condition": "Fair",
+        "issues": [
+          "scuff marks on the seats"
+        ],
+        "photo": 3
+      },
+      {
+        "item": "refrigerator",
+        "count": 1,
+        "condition": "Good",
+        "issues": [],
+        "photo": 3
+      },
+      {
+        "item": "washing machine",
+        "count": 1,
+        "condition": "Good",
+        "issues": [],
+        "photo": 3
+      },
+      {
+        "item": "ceiling fans",
+        "count": 1,
+        "condition": "Damaged",
+        "issues": [
+          "broken blade, hanging loose"
+        ],
+        "photo": 4
+      }
+    ]
+  },
+  "counter": [
+    {
+      "clause": "This is a lock-in period of 11 months. If the tenant leaves the flat before the end of this period, the tenant forfeits the full security deposit.",
+      "risk": "High",
+      "fairer": "Lock\u2011in period: 6 months; if the tenant terminates earlier, the tenant will be liable only for rent for the remainder of the lock\u2011in period (or the landlord may retain an equivalent amount), and the security deposit will not be forfeited."
+    },
+    {
+      "clause": "The rent increases by 10% every 6 months during the tenancy and during any renewal of this agreement.",
+      "risk": "High",
+      "fairer": "Rent review: Rent may be increased only once every 12 months by an amount within 5\u201310% per annum (not exceeding 10%)."
+    },
+    {
+      "clause": "The tenant pays a security deposit of Rs. 3,50,000, which is equal to 10 months of rent, before taking possession of the flat.",
+      "risk": "High",
+      "fairer": "Security deposit: Tenant shall pay a security deposit equal to 2\u20133 months' rent (as agreed) before taking possession."
+    },
+    {
+      "clause": "The landlord or the landlord's agent may enter the flat at any time without notice, to inspect the flat or to show the flat to other people.",
+      "risk": "High",
+      "fairer": "Access: The landlord or agent may enter the flat only after giving at least 24 hours' prior notice, except in case of emergency."
+    },
+    {
+      "clause": "The tenant pays for all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
+      "risk": "High",
+      "fairer": "Repairs: The landlord shall be responsible for structural repairs, waterproofing, and major plumbing and electrical works; the tenant shall bear routine minor repairs and maintenance."
+    },
+    {
+      "clause": "The tenant pays a painting charge of one month of rent (Rs. 35,000). The landlord deducts this amount from the security deposit at the end of the tenancy, in addition to any damage charges.",
+      "risk": "Medium",
+      "fairer": "Painting and wear: No separate painting charge will be deducted; reasonable wear and tear (including ordinary painting) will not be charged to the tenant\u2014deductions from the security deposit apply only for damage beyond normal wear and tear."
+    }
+  ]
+}
