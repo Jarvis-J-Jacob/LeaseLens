@@ -1,0 +1,141 @@
+import { GlobalWorkerOptions, getDocument } from "pdfjs-dist";
+import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
+
+GlobalWorkerOptions.workerSrc = workerUrl;
+
+export type RiskLevel = "High" | "Medium" | "Low";
+export type Language = "en" | "kn" | "hi";
+
+export type RiskItem = {
+  clause: string;
+  risk: RiskLevel;
+  meaning: string;
+  why_it_matters: string;
+  ask_landlord: string;
+};
+
+export type Analysis = {
+  lease_score: number;
+  summary: string;
+  risks: RiskItem[];
+};
+
+export type Translation = {
+  summary: string;
+  risks: { meaning: string; why_it_matters: string; ask_landlord: string }[];
+};
+
+export type AnalysisResult = Analysis & { translations: Partial<Record<Language, Translation>> };
+
+export const LANGUAGE_LABEL: Record<Language, string> = {
+  en: "English",
+  kn: "ಕನ್ನಡ",
+  hi: "हिन्दी",
+};
+
+export const LANGUAGE_NAME: Record<Language, string> = {
+  en: "English",
+  kn: "Kannada",
+  hi: "Hindi",
+};
+
+const RISK_ORDER: Record<RiskLevel, number> = { High: 0, Medium: 1, Low: 2 };
+
+/** Sort risky clauses from High to Low. Keep the order stable inside one level. */
+export function sortRisks(risks: RiskItem[]): RiskItem[] {
+  return risks
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => RISK_ORDER[a.item.risk] - RISK_ORDER[b.item.risk] || a.index - b.index)
+    .map(entry => entry.item);
+}
+
+export type ScoreBand = {
+  name: "red" | "amber" | "green";
+  color: string;
+  word: string;
+};
+
+/** Red for 0-40, amber for 41-70, green for 71-100. */
+export function scoreBand(score: number): ScoreBand {
+  if (score <= 40) return { name: "red", color: "var(--color-risk-high)", word: "risky" };
+  if (score <= 70) return { name: "amber", color: "var(--color-risk-mid)", word: "mixed" };
+  return { name: "green", color: "var(--color-risk-low)", word: "fair" };
+}
+
+export function riskColor(level: RiskLevel): string {
+  if (level === "High") return "var(--color-risk-high)";
+  if (level === "Medium") return "var(--color-risk-mid)";
+  return "var(--color-risk-low)";
+}
+
+export function riskTag(level: RiskLevel): string {
+  if (level === "High") return "High risk";
+  if (level === "Medium") return "Medium risk";
+  return "Low risk";
+}
+
+/** Copy text to the clipboard. Use the old command when the browser blocks the API. */
+export async function copyText(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    try {
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+}
+
+/** Read all the text from a PDF file in the browser. */
+export async function extractPdfText(file: File): Promise<string> {
+  const data = new Uint8Array(await file.arrayBuffer());
+  const pdf = await getDocument({ data }).promise;
+  const pages: string[] = [];
+  for (let number = 1; number <= pdf.numPages; number++) {
+    const page = await pdf.getPage(number);
+    const content = await page.getTextContent();
+    const line = content.items
+      .map(item => ("str" in item ? item.str : ""))
+      .join(" ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (line) pages.push(line);
+  }
+  return pages.join("\n\n");
+}
+
+/** Turn a photo into a smaller data URL, so the request stays small. */
+export async function imageToDataUrl(file: File, maxSide = 1800): Promise<string> {
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, maxSide / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("Canvas is not available");
+  context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  bitmap.close();
+  return canvas.toDataURL("image/jpeg", 0.85);
+}
+
+/** One WhatsApp-ready message with all the questions. */
+export function questionsMessage(risks: RiskItem[]): string {
+  const lines = risks.map((item, index) => `${index + 1}. ${item.ask_landlord}`);
+  return [
+    "Hi, I read the rental agreement again. Can we please change these points before we sign?",
+    "",
+    ...lines,
+    "",
+    "Thank you.",
+  ].join("\n");
+}
