@@ -24,6 +24,10 @@ export type RiskItem = {
   law_reference?: string;
   /** Fairer wording from the library, or "" when no entry matches. */
   safer_text?: string;
+  /** Fairer wording in Kannada. */
+  safer_text_kn?: string;
+  /** Fairer wording in Hindi. */
+  safer_text_hi?: string;
   /** Number of residential cases in the same category (0 when fewer than 2). */
   cases_total?: number;
   /** Number of those cases where the court ordered a refund. */

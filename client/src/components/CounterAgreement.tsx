@@ -11,9 +11,11 @@ import {
   type CounterClause,
   type Row,
 } from "@/lib/furniture";
-import { copyText } from "@/lib/lease";
+import { copyText, type Language } from "@/lib/lease";
+import { cardText } from "@/lib/cardText";
 
 type Props = {
+  language: Language;
   rows: Row[];
   changes: CounterClause[];
   photos: string[];
@@ -23,7 +25,16 @@ type Props = {
   onBack: () => void;
 };
 
-export default function CounterAgreement({ rows, changes, photos, reportId, createdAt, photoTimes, onBack }: Props) {
+export default function CounterAgreement({
+  language,
+  rows,
+  changes,
+  photos,
+  reportId,
+  createdAt,
+  photoTimes,
+  onBack,
+}: Props) {
   const [busy, setBusy] = useState(false);
   const [picked, setPicked] = useState<boolean[]>(() => changes.map(() => true));
   const [copied, setCopied] = useState(false);
@@ -56,6 +67,11 @@ export default function CounterAgreement({ rows, changes, photos, reportId, crea
         <h1 className="font-display text-[1.35rem] leading-tight font-semibold text-ink">
           Counter agreement and move-in report
         </h1>
+        {language !== "en" && (
+          <p className="mt-2 text-[13px] font-medium text-teal-deep">
+            {cardText(language).counterEnglish}
+          </p>
+        )}
         <p className="mt-2 text-[13px] text-ink-soft">Date and time: {dateTimeText(createdAt)}</p>
         <p className="text-[13px] font-semibold text-ink">Report ID: {reportId}</p>
         <p className="text-[13px] text-ink-soft">Landlord: ____________________</p>

@@ -14,7 +14,9 @@
       "safer_text": "Lock-in period: 6 months. If the tenant leaves earlier, he pays rent for the unexpired lock-in period only, and the deposit is not forfeited.",
       "cases_total": 0,
       "cases_refund": 0,
-      "cases": []
+      "cases": [],
+      "safer_text_kn": "ಲಾಕ್-ಇನ್ ಅವಧಿ: 6 ತಿಂಗಳು. ಬಾಡಿಗೆದಾರರು ಅದಕ್ಕಿಂತ ಮೊದಲೇ ಹೋದರೆ, ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಉಳಿದಿರುವ ಸಮಯದ ಬಾಡಿಗೆಯನ್ನು ಮಾತ್ರ ಕೊಡಬೇಕು, ಠೇವಣಿ ಕಳೆದುಕೊಳ್ಳುವುದಿಲ್ಲ.",
+      "safer_text_hi": "लॉक-इन अवधि: 6 महीने. किरायेदार इससे पहले चला जाता है, तो उसे सिर्फ लॉक-इन अवधि के बाकी समय का किराया देना होगा और जमा रकम नहीं छीनी जाएगी।"
     },
     {
       "clause": "The rent increases by 10% every 6 months during the tenancy and during any renewal of this agreement.",
@@ -28,7 +30,9 @@
       "safer_text": "Rent may be revised once in 12 months, by 5% to 10% at most, by written agreement.",
       "cases_total": 0,
       "cases_refund": 0,
-      "cases": []
+      "cases": [],
+      "safer_text_kn": "ಬರಹದಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡರೆ ಮಾತ್ರ, 12 ತಿಂಗಳಿಗೆ ಒಮ್ಮೆ ಬಾಡಿಗೆಯನ್ನು ಗರಿಷ್ಠ 5%ರಿಂದ 10%ವರೆಗೆ ಪರಿಷ್ಕರಿಸಬಹುದು.",
+      "safer_text_hi": "लिखित सहमति से ही, किराया 12 महीनों में एक बार, ज़्यादा से ज़्यादा 5% से 10% तक बदला जा सकता है।"
     },
     {
       "clause": "The tenant pays a security deposit of Rs. 3,50,000, which is equal to 10 months of rent, before taking possession of the flat.",
@@ -83,7 +87,9 @@
           "key_reason": "The arrears were not proved, so the Rs 4,00,000 deposit was decreed but made payable on return of vacant possession.",
           "source_url": "https://indiankanoon.org/doc/8296236/"
         }
-      ]
+      ],
+      "safer_text_kn": "ಮನೆ ವಶಕ್ಕೆ ಪಡೆಯುವ ಮೊದಲು ಬಾಡಿಗೆದಾರರು ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆಯಷ್ಟು, ಬಡ್ಡಿ ಇಲ್ಲದ ಮತ್ತು ಹಿಂದಿರುಗಿಸಬೇಕಾದ ಭದ್ರತಾ ಠೇವಣಿ ಪಾವತಿಸಬೇಕು.",
+      "safer_text_hi": "किराएदार को घर का कब्ज़ा लेने से पहले दो महीने के किराए के बराबर, बिना ब्याज वाली और वापस मिलने वाली सुरक्षा जमा रकम देनी होगी।"
     },
     {
       "clause": "The landlord or the landlord's agent may enter the flat at any time without notice, to inspect the flat or to show the flat to other people.",
@@ -97,7 +103,9 @@
       "safer_text": "The landlord may enter only after 24 hours written notice, at a reasonable time, except in an emergency.",
       "cases_total": 0,
       "cases_refund": 0,
-      "cases": []
+      "cases": [],
+      "safer_text_kn": "ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಹೊರತುಪಡಿಸಿ, 24 ಗಂಟೆಗಳ ಮುಂಚಿತ ಲಿಖಿತ ಸೂಚನೆ ನೀಡಿ, ಸೂಕ್ತ ಸಮಯದಲ್ಲಷ್ಟೇ ಮಾಲೀಕರು ಒಳಗೆ ಬರಬಹುದು.",
+      "safer_text_hi": "आपात स्थिति को छोड़कर, मकान मालिक 24 घंटे पहले लिखित सूचना देकर और सही समय पर ही अंदर आ सकता है।"
     },
     {
       "clause": "The tenant pays for all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
@@ -132,7 +140,9 @@
           "key_reason": "The damage and arrears needed evidence and belonged to a rent control or civil court, so the consumer forum had no jurisdiction.",
           "source_url": "https://indiankanoon.org/doc/103868638/"
         }
-      ]
+      ],
+      "safer_text_kn": "ಕಟ್ಟಡದ ಮುಖ್ಯ ಭಾಗಗಳು, ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್, ಪೈಪ್‌ಗಳು ಮತ್ತು ವಿದ್ಯುತ್‌ನ ದೊಡ್ಡ ದುರಸ್ತಿಗಳನ್ನು ಮನೆ ಮಾಲೀಕರು ಮಾಡಿಸುತ್ತಾರೆ; ದಿನನಿತ್ಯದ ಸಣ್ಣಪುಟ್ಟ ದುರಸ್ತಿಗಳನ್ನು ಬಾಡಿಗೆದಾರರು ಮಾಡುತ್ತಾರೆ.",
+      "safer_text_hi": "इमारत के ढाँचे, वॉटरप्रूफिंग, पाइप और बिजली की बड़ी मरम्मत मकान मालिक करवाते हैं; रोज़मर्रा की छोटी-मोटी मरम्मत किराएदार करता है।"
     },
     {
       "clause": "The tenant pays a painting charge of one month of rent (Rs. 35,000). The landlord deducts this amount from the security deposit at the end of the tenancy, in addition to any damage charges.",
@@ -197,7 +207,9 @@
           "key_reason": "Only painting, one month's rent, cleaning and utility dues were allowed, so Rs 1,07,960 was refunded with 6% interest.",
           "source_url": "https://indiankanoon.org/doc/169257533/"
         }
-      ]
+      ],
+      "safer_text_kn": "ಬಣ್ಣ ಹಚ್ಚಲು ಯಾವುದೇ ನಿಗದಿತ ಶುಲ್ಕ ಇಲ್ಲ. ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಹಾನಿಗೆ ಮಾತ್ರ, ಫೋಟೋಗಳು ಮತ್ತು ಅಂದಾಜಿನೊಂದಿಗೆ ಸಾಬೀತುಪಡಿಸಿದರೆ, ಬಾಡಿಗೆದಾರರು ಹಣ ಕೊಡಬೇಕು.",
+      "safer_text_hi": "पेंटिंग का कोई तय शुल्क नहीं लगेगा। सामान्य इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान के लिए ही किरायेदार पैसे देगा, और इसे फ़ोटो और खर्च के अनुमान से साबित करना होगा।"
     },
     {
       "clause": "The landlord can keep the security deposit for 60 days after the tenant leaves the flat, to check for damage.",
@@ -211,7 +223,9 @@
       "safer_text": "Deductions are recorded in the joint handover inspection, and the balance is refunded within 15 days.",
       "cases_total": 0,
       "cases_refund": 0,
-      "cases": []
+      "cases": [],
+      "safer_text_kn": "ಮನೆ ಹಸ್ತಾಂತರಿಸುವಾಗ ಇಬ್ಬರೂ ಸೇರಿ ಪರಿಶೀಲಿಸಿ, ಕಡಿತಗಳನ್ನು ದಾಖಲಿಸುತ್ತಾರೆ; ಉಳಿದ ಹಣವನ್ನು 15 ದಿನಗಳೊಳಗೆ ಹಿಂದಿರುಗಿಸಲಾಗುತ್ತದೆ.",
+      "safer_text_hi": "घर सौंपते समय दोनों मिलकर जाँच करेंगे और काटी जाने वाली रकम दर्ज करेंगे; बची हुई रकम 15 दिनों के भीतर लौटा दी जाएगी।"
     }
   ],
   "translations": {

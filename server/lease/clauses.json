@@ -4,10 +4,14 @@
     "category": "deposit",
     "risky_text": "The tenant shall pay an interest-free security deposit of ten months rent (Rs. 3,50,000) before taking possession of the flat.",
     "plain_meaning": "You must give the landlord ten months of rent as a deposit, and you get no interest on it.",
+    "plain_meaning_kn": "ನೀವು ಮನೆ ಮಾಲೀಕರಿಗೆ ಹತ್ತು ತಿಂಗಳ ಬಾಡಿಗೆಯಷ್ಟು ಠೇವಣಿ ಕೊಡಬೇಕು, ಅದಕ್ಕೆ ನಿಮಗೆ ಯಾವುದೇ ಬಡ್ಡಿ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "आपको मकान मालिक को दस महीने के किराए जितनी जमा रकम देनी होगी, और उस पर आपको कोई ब्याज नहीं मिलेगा।",
     "why_risky": "Ten months of rent is far more money than the two-month cap suggested by the Model Tenancy Act, and the landlord holds it for years.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.11(1)(a) (model law, not yet in force in Karnataka)",
     "safer_text": "The tenant shall pay a refundable, interest-free security deposit equal to two months rent before taking possession.",
+    "safer_text_kn": "ಮನೆ ವಶಕ್ಕೆ ಪಡೆಯುವ ಮೊದಲು ಬಾಡಿಗೆದಾರರು ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆಯಷ್ಟು, ಬಡ್ಡಿ ಇಲ್ಲದ ಮತ್ತು ಹಿಂದಿರುಗಿಸಬೇಕಾದ ಭದ್ರತಾ ಠೇವಣಿ ಪಾವತಿಸಬೇಕು.",
+    "safer_text_hi": "किराएदार को घर का कब्ज़ा लेने से पहले दो महीने के किराए के बराबर, बिना ब्याज वाली और वापस मिलने वाली सुरक्षा जमा रकम देनी होगी।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -15,10 +19,14 @@
     "category": "deposit",
     "risky_text": "The security deposit shall be refunded within 60 days after the tenant hands over vacant possession, subject to the landlord's satisfaction.",
     "plain_meaning": "The landlord keeps your deposit for two months after you leave and decides alone whether to return it.",
+    "plain_meaning_kn": "ನೀವು ಮನೆ ಖಾಲಿ ಮಾಡಿದ ನಂತರ ಎರಡು ತಿಂಗಳವರೆಗೆ ಮನೆ ಮಾಲೀಕರು ನಿಮ್ಮ ಠೇವಣಿಯನ್ನು ತಮ್ಮ ಬಳಿ ಇಟ್ಟುಕೊಳ್ಳುತ್ತಾರೆ ಮತ್ತು ಅದನ್ನು ಹಿಂದಿರುಗಿಸಬೇಕೇ ಬೇಡವೇ ಎಂದು ಅವರೇ ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+    "plain_meaning_hi": "आपके घर छोड़ने के बाद मकान मालिक दो महीने तक आपकी जमा रकम अपने पास रखते हैं और उसे लौटाना है या नहीं, यह अकेले वही तय करते हैं।",
     "why_risky": "The deposit is your money; a long hold and a subjective test give the landlord time and reasons to deduct.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.11(2) (refund on vacant possession after due deductions)",
     "safer_text": "The security deposit, less itemised and documented deductions, shall be refunded within 15 days of vacant possession.",
+    "safer_text_kn": "ಪ್ರತಿ ಕಡಿತದ ವಿವರ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಕೊಟ್ಟ ನಂತರ ಉಳಿದ ಭದ್ರತಾ ಠೇವಣಿಯನ್ನು ಮನೆ ಖಾಲಿ ಮಾಡಿ ಹಸ್ತಾಂತರಿಸಿದ 15 ದಿನಗಳೊಳಗೆ ಹಿಂದಿರುಗಿಸಬೇಕು.",
+    "safer_text_hi": "हर कटौती का ब्योरा और उसका सबूत देने के बाद बची हुई सुरक्षा जमा रकम घर खाली करके सौंपने के 15 दिनों के अंदर लौटानी होगी।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -26,10 +34,14 @@
     "category": "deposit",
     "risky_text": "The deposit shall be forfeited if the tenant does not give two months notice, even where the flat is re-let immediately.",
     "plain_meaning": "You lose the whole deposit for leaving with short notice, even if a new tenant moves in quickly.",
+    "plain_meaning_kn": "ನೀವು ಕಡಿಮೆ ಮುಂಚಿತ ಸೂಚನೆ ನೀಡಿ ಮನೆ ಬಿಟ್ಟರೆ, ಹೊಸ ಬಾಡಿಗೆದಾರ ಬೇಗ ಬಂದರೂ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಠೇವಣಿ ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ.",
+    "plain_meaning_hi": "कम समय का नोटिस देकर घर छोड़ने पर, नया किराएदार जल्दी आ जाए तब भी आपकी पूरी जमा रकम चली जाती है।",
     "why_risky": "Forfeiting the full deposit is far more than any real loss when the flat is re-let, and it punishes normal mobility.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.27 (no eviction or forfeiture save on stated grounds)",
     "safer_text": "If the tenant leaves before the notice period ends, the landlord may retain rent for the unserved notice period only.",
+    "safer_text_kn": "ಸೂಚನೆ ಅವಧಿ ಮುಗಿಯುವ ಮೊದಲು ಬಾಡಿಗೆದಾರರು ಮನೆ ಬಿಟ್ಟರೆ, ಪೂರೈಸದ ಸೂಚನೆ ಅವಧಿಗೆ ಬರುವ ಬಾಡಿಗೆಯನ್ನು ಮಾತ್ರ ಮನೆ ಮಾಲೀಕರು ಉಳಿಸಿಕೊಳ್ಳಬಹುದು.",
+    "safer_text_hi": "अगर किराएदार नोटिस की अवधि खत्म होने से पहले घर छोड़ता है, तो मकान मालिक सिर्फ नोटिस की बाकी अवधि का किराया रख सकते हैं।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -37,10 +49,14 @@
     "category": "deposit",
     "risky_text": "The landlord may adjust the security deposit against any amount due under this agreement or any other agreement with the tenant.",
     "plain_meaning": "The landlord can take money from your deposit for any debt, not only for this flat.",
+    "plain_meaning_kn": "ಈ ಮನೆಯ ಬಾಕಿಗಳಿಗೆ ಮಾತ್ರವಲ್ಲ, ಯಾವುದೇ ಸಾಲಕ್ಕೆ ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ಹಣವನ್ನು ಮನೆ ಮಾಲೀಕರು ತೆಗೆದುಕೊಳ್ಳಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक आपकी जमा रकम से किसी भी कर्ज़ के लिए पैसे काट सकते हैं, सिर्फ़ इस घर के बकाये के लिए नहीं।",
     "why_risky": "A blanket right to set off other debts lets the landlord keep the deposit for reasons unrelated to this tenancy.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.11(2) (deduction only of the tenant's liability)",
     "safer_text": "Deductions shall be limited to unpaid rent, utility dues and documented damage beyond normal wear and tear.",
+    "safer_text_kn": "ಬಾಕಿ ಬಾಡಿಗೆ, ನೀರು ಮತ್ತು ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳು, ಹಾಗೆಯೇ ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಹಾನಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆ ಇರುವ ವೆಚ್ಚಗಳಿಗೆ ಮಾತ್ರ ಹಣ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "कटौती सिर्फ़ बकाया किराए, पानी और बिजली के बिलों, और आम इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान के दर्ज किए गए खर्चों के लिए ही की जा सकती है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -48,10 +64,14 @@
     "category": "deposit",
     "risky_text": "The security deposit carries no interest and the landlord may use it for his own purposes during the tenancy.",
     "plain_meaning": "The landlord can spend your deposit money while you live there and owes you nothing extra.",
+    "plain_meaning_kn": "ನೀವು ಅಲ್ಲಿ ವಾಸಿಸುವಾಗ ಮನೆ ಮಾಲೀಕರು ನಿಮ್ಮ ಠೇವಣಿಯ ಹಣವನ್ನು ಖರ್ಚು ಮಾಡಬಹುದು, ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ನಿಮಗೆ ಏನನ್ನೂ ಕೊಡಬೇಕಾಗಿಲ್ಲ.",
+    "plain_meaning_hi": "आपके वहाँ रहने के दौरान मकान मालिक आपकी जमा रकम खर्च कर सकते हैं, और उन्हें आपको कुछ भी अतिरिक्त नहीं देना होगा।",
     "why_risky": "If the money is spent, a refund at the end depends entirely on the landlord's goodwill.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "The security deposit shall be held by the landlord and refunded in full, less agreed deductions, at the end of the tenancy.",
+    "safer_text_kn": "ಭದ್ರತಾ ಠೇವಣಿಯನ್ನು ಮನೆ ಮಾಲೀಕರು ತಮ್ಮ ಬಳಿ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು ಮತ್ತು ಬಾಡಿಗೆ ಅವಧಿ ಮುಗಿದಾಗ, ಒಪ್ಪಿಕೊಂಡ ಕಡಿತಗಳನ್ನು ಬಿಟ್ಟು ಉಳಿದ ಸಂಪೂರ್ಣ ಹಣವನ್ನು ಹಿಂದಿರುಗಿಸಬೇಕು.",
+    "safer_text_hi": "मकान मालिक सुरक्षा जमा रकम अपने पास रखेंगे और किराए की अवधि खत्म होने पर, सहमति से की गई कटौतियों के बाद बची पूरी रकम लौटाएंगे।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -59,10 +79,14 @@
     "category": "deposit",
     "risky_text": "No receipt will be issued for the security deposit, which is paid in cash before the keys are handed over.",
     "plain_meaning": "You pay a large cash deposit and get no written proof that you paid it.",
+    "plain_meaning_kn": "ನೀವು ದೊಡ್ಡ ಮೊತ್ತದ ಠೇವಣಿಯನ್ನು ನಗದಾಗಿ ಕೊಡುತ್ತೀರಿ ಮತ್ತು ಕೊಟ್ಟಿದ್ದಕ್ಕೆ ಯಾವುದೇ ಲಿಖಿತ ಪುರಾವೆ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "आप जमा रकम का बड़ा हिस्सा नकद देते हैं और आपको पैसे देने का कोई लिखित सबूत नहीं मिलता।",
     "why_risky": "Without a receipt, a tenant cannot prove the deposit amount in a dispute or before a court.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.16(2) (tenant entitled to a written receipt)",
     "safer_text": "The landlord shall issue a signed receipt for the security deposit, and payment shall be made by bank transfer.",
+    "safer_text_kn": "ಭದ್ರತಾ ಠೇವಣಿ ಪಡೆದಿದ್ದಕ್ಕೆ ಮನೆ ಮಾಲೀಕರು ಸಹಿ ಮಾಡಿದ ರಸೀದಿ ಕೊಡಬೇಕು, ಮತ್ತು ಹಣವನ್ನು ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯ ಮೂಲಕ ಪಾವತಿಸಬೇಕು.",
+    "safer_text_hi": "सुरक्षा जमा रकम मिलने पर मकान मालिक को हस्ताक्षर की हुई रसीद देनी होगी, और भुगतान बैंक ट्रांसफ़र से करना होगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -70,10 +94,14 @@
     "category": "deposit",
     "risky_text": "The deposit will be returned only after the landlord finds a new tenant and the new tenant pays his deposit.",
     "plain_meaning": "You get your deposit back only when someone else rents the flat.",
+    "plain_meaning_kn": "ಬೇರೆ ಯಾರಾದರೂ ಮನೆಗೆ ಬಾಡಿಗೆಗೆ ಬಂದಾಗ ಮಾತ್ರ ನಿಮ್ಮ ಠೇವಣಿ ನಿಮಗೆ ಹಿಂದಿರುಗುತ್ತದೆ.",
+    "plain_meaning_hi": "आपकी जमा रकम तभी लौटेगी जब कोई और उस घर को किराए पर लेगा।",
     "why_risky": "The refund then depends on events outside your control and can be delayed for months.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.11(2)",
     "safer_text": "The deposit shall be refunded within 15 days of handover, whether or not the flat is re-let.",
+    "safer_text_kn": "ಮನೆ ಹಸ್ತಾಂತರಿಸಿದ 15 ದಿನಗಳೊಳಗೆ ಠೇವಣಿಯನ್ನು ಹಿಂದಿರುಗಿಸಬೇಕು; ಮನೆಗೆ ಮತ್ತೆ ಬಾಡಿಗೆದಾರರು ಬಂದಿದ್ದಾರೆಯೇ ಇಲ್ಲವೇ ಎಂಬುದು ಇದಕ್ಕೆ ಸಂಬಂಧಿಸುವುದಿಲ್ಲ.",
+    "safer_text_hi": "घर सौंपने के 15 दिनों के अंदर जमा रकम लौटानी होगी, चाहे घर पर नया किराएदार आया हो या नहीं।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -81,10 +109,14 @@
     "category": "deposit",
     "risky_text": "The security deposit may be increased at any time if the landlord feels the market rent has risen.",
     "plain_meaning": "The landlord can ask for more deposit whenever he likes, during the tenancy.",
+    "plain_meaning_kn": "ಬಾಡಿಗೆ ಅವಧಿಯಲ್ಲಿ ಮನೆ ಮಾಲೀಕರು ತಮಗೆ ಬೇಕಾದಾಗಲೆಲ್ಲಾ ಇನ್ನಷ್ಟು ಠೇವಣಿ ಕೇಳಬಹುದು.",
+    "plain_meaning_hi": "किराए की अवधि के दौरान मकान मालिक जब चाहें आपसे और जमा रकम माँग सकते हैं।",
     "why_risky": "A deposit that can rise at will defeats budgeting and pressures the tenant to leave.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.9(1) (revision only as agreed in the agreement)",
     "safer_text": "The security deposit is fixed for the tenancy and may change only at renewal, by written agreement.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಅವಧಿಯುದ್ದಕ್ಕೂ ಭದ್ರತಾ ಠೇವಣಿಯ ಮೊತ್ತ ಒಂದೇ ಇರುತ್ತದೆ; ಅವಧಿ ನವೀಕರಣದ ಸಮಯದಲ್ಲಿ, ಲಿಖಿತ ಒಪ್ಪಿಗೆ ಇದ್ದರೆ ಮಾತ್ರ ಅದನ್ನು ಬದಲಾಯಿಸಬಹುದು.",
+    "safer_text_hi": "किराए की अवधि के दौरान सुरक्षा जमा रकम तय रहेगी; इसे सिर्फ़ किराए की अवधि बढ़ाते समय, लिखित सहमति से बदला जा सकता है।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -92,10 +124,14 @@
     "category": "lock-in",
     "risky_text": "There is a lock-in period of 11 months. If the tenant vacates earlier for any reason, the full security deposit is forfeited.",
     "plain_meaning": "You must stay eleven months; leaving early means you lose the entire deposit.",
+    "plain_meaning_kn": "ನೀವು ಹನ್ನೊಂದು ತಿಂಗಳು ಇರಲೇಬೇಕು; ಅದಕ್ಕಿಂತ ಮೊದಲೇ ಹೋದರೆ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಠೇವಣಿ ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ.",
+    "plain_meaning_hi": "आपको ग्यारह महीने रहना ही होगा; उससे पहले जाने पर आपकी पूरी जमा रकम चली जाएगी।",
     "why_risky": "The penalty is unrelated to the landlord's loss, and even a job transfer costs the tenant the whole deposit.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.27(2) (eviction only on stated grounds); no statutory lock-in",
     "safer_text": "Lock-in period: 6 months. If the tenant leaves earlier, he pays rent for the unexpired lock-in period only, and the deposit is not forfeited.",
+    "safer_text_kn": "ಲಾಕ್-ಇನ್ ಅವಧಿ: 6 ತಿಂಗಳು. ಬಾಡಿಗೆದಾರರು ಅದಕ್ಕಿಂತ ಮೊದಲೇ ಹೋದರೆ, ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಉಳಿದಿರುವ ಸಮಯದ ಬಾಡಿಗೆಯನ್ನು ಮಾತ್ರ ಕೊಡಬೇಕು, ಠೇವಣಿ ಕಳೆದುಕೊಳ್ಳುವುದಿಲ್ಲ.",
+    "safer_text_hi": "लॉक-इन अवधि: 6 महीने. किरायेदार इससे पहले चला जाता है, तो उसे सिर्फ लॉक-इन अवधि के बाकी समय का किराया देना होगा और जमा रकम नहीं छीनी जाएगी।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/lock-in-period-clause-in-rent-agreement/"
   },
   {
@@ -103,10 +139,14 @@
     "category": "lock-in",
     "risky_text": "During the lock-in period the tenant may not terminate the agreement, but the landlord may terminate it with 15 days notice.",
     "plain_meaning": "The lock-in binds only you; the landlord can still end the lease quickly.",
+    "plain_meaning_kn": "ಲಾಕ್-ಇನ್ ನಿಯಮ ನಿಮಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ; ಮನೆ ಮಾಲೀಕರು ಇನ್ನೂ ಬೇಗ ಬಾಡಿಗೆ ಒಪ್ಪಂದವನ್ನು ಕೊನೆಗೊಳಿಸಬಹುದು.",
+    "plain_meaning_hi": "लॉक-इन का नियम सिर्फ आप पर लागू होता है; मकान मालिक फिर भी जल्दी किरायेदारी खत्म कर सकता है।",
     "why_risky": "A one-sided lock-in gives no housing stability, which is the main reason tenants accept a lock-in at all.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.21(1) (eviction only as provided)",
     "safer_text": "The lock-in period shall bind both parties equally, and either party may end the tenancy after it with one month notice.",
+    "safer_text_kn": "ಲಾಕ್-ಇನ್ ಅವಧಿ ಇಬ್ಬರಿಗೂ ಒಂದೇ ರೀತಿಯಲ್ಲಿ ಅನ್ವಯಿಸುತ್ತದೆ ಮತ್ತು ಅದರ ನಂತರ ಇಬ್ಬರಲ್ಲಿ ಯಾರಾದರೂ ಒಂದು ತಿಂಗಳ ನೋಟಿಸ್ ನೀಡಿ ಬಾಡಿಗೆಗೆ ಇರುವುದನ್ನು ಕೊನೆಗೊಳಿಸಬಹುದು.",
+    "safer_text_hi": "लॉक-इन अवधि दोनों पक्षों पर बराबर लागू होगी और उसके बाद कोई भी पक्ष एक महीने का नोटिस देकर किरायेदारी खत्म कर सकता है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -114,10 +154,14 @@
     "category": "lock-in",
     "risky_text": "If the tenant leaves during the lock-in period, he shall pay the rent for all remaining months of the agreement as liquidated damages.",
     "plain_meaning": "Leaving early means paying rent for every month left in the lease.",
+    "plain_meaning_kn": "ಬೇಗ ಹೋದರೆ, ಬಾಡಿಗೆ ಒಪ್ಪಂದದಲ್ಲಿ ಉಳಿದಿರುವ ಪ್ರತಿಯೊಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯನ್ನೂ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "जल्दी जाने पर किरायेदारी में बचे हर महीने का किराया देना होगा।",
     "why_risky": "Courts usually treat such penalties as excessive when the landlord re-lets the flat and loses nothing.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "On early exit the tenant shall give one month notice or pay one month rent in lieu of notice, and no further penalty applies.",
+    "safer_text_kn": "ಬೇಗ ಹೊರಹೋದರೆ, ಬಾಡಿಗೆದಾರರು ಒಂದು ತಿಂಗಳ ನೋಟಿಸ್ ನೀಡಬೇಕು ಅಥವಾ ನೋಟಿಸ್ ಬದಲಿಗೆ ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆ ಕೊಡಬೇಕು; ಇದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಯಾವುದೇ ದಂಡ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "जल्दी जाने पर किरायेदार को एक महीने का नोटिस देना होगा या नोटिस की जगह एक महीने का किराया देना होगा; इसके अलावा कोई जुर्माना नहीं लगेगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/lock-in-period-clause-in-rent-agreement/"
   },
   {
@@ -125,10 +169,14 @@
     "category": "lock-in",
     "risky_text": "The lock-in period restarts automatically each time the agreement is renewed for a further 11 months.",
     "plain_meaning": "Every renewal adds a fresh lock-in, so you can never leave without a penalty.",
+    "plain_meaning_kn": "ಪ್ರತಿ ಬಾರಿ ಒಪ್ಪಂದ ನವೀಕರಿಸಿದಾಗ ಹೊಸ ಲಾಕ್-ಇನ್ ಅವಧಿ ಶುರುವಾಗುತ್ತದೆ, ಹಾಗಾಗಿ ದಂಡವಿಲ್ಲದೆ ನೀವು ಎಂದಿಗೂ ಹೊರಹೋಗಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "plain_meaning_hi": "हर बार किरायेदारी बढ़ाने पर नया लॉक-इन शुरू होता है, इसलिए आप कभी भी बिना जुर्माने के नहीं जा सकते।",
     "why_risky": "Repeated lock-ins remove the tenant's ability to leave at a natural break.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.5(2) (renewal on mutually agreed terms)",
     "safer_text": "A lock-in period applies only to the first term and does not apply to any renewal.",
+    "safer_text_kn": "ಲಾಕ್-ಇನ್ ಅವಧಿ ಮೊದಲ ಅವಧಿಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ; ಒಪ್ಪಂದ ನವೀಕರಿಸಿದಾಗ ಅದು ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+    "safer_text_hi": "लॉक-इन अवधि सिर्फ पहली अवधि पर लागू होगी और किरायेदारी बढ़ाने पर लागू नहीं होगी।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/lock-in-period-clause-in-rent-agreement/"
   },
   {
@@ -136,10 +184,14 @@
     "category": "lock-in",
     "risky_text": "The tenant forfeits the deposit and the advance rent if he leaves during the lock-in period because of a job transfer.",
     "plain_meaning": "Even a forced job move costs you both the deposit and any advance rent.",
+    "plain_meaning_kn": "ಕೆಲಸದ ಕಾರಣಕ್ಕೆ ಬೇರೆಡೆಗೆ ಹೋಗಬೇಕಾದರೂ, ನಿಮ್ಮ ಠೇವಣಿ ಮತ್ತು ಮುಂಗಡ ಬಾಡಿಗೆ ಎರಡನ್ನೂ ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ.",
+    "plain_meaning_hi": "काम की वजह से कहीं और जाना पड़े, तब भी आपकी जमा रकम और पहले से दिया किराया दोनों चले जाएंगे।",
     "why_risky": "Job transfers in Bangalore are common, and a clause that ignores them is a trap for most young tenants.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "A transfer of employment outside Bengaluru shall be a valid reason to end the tenancy with one month notice, with no penalty.",
+    "safer_text_kn": "ಕೆಲಸದ ವರ್ಗಾವಣೆಯಿಂದ ಬೆಂಗಳೂರಿನ ಹೊರಗೆ ಹೋಗಬೇಕಾದರೆ, ಒಂದು ತಿಂಗಳ ನೋಟಿಸ್ ನೀಡಿ ಬಾಡಿಗೆಗೆ ಇರುವುದನ್ನು ಕೊನೆಗೊಳಿಸಲು ಅದು ಸರಿಯಾದ ಕಾರಣವಾಗುತ್ತದೆ; ಯಾವುದೇ ದಂಡ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "काम के तबादले की वजह से बेंगलुरु के बाहर जाना किरायेदारी खत्म करने का सही कारण होगा; इसके लिए एक महीने का नोटिस देना होगा और कोई जुर्माना नहीं लगेगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/lock-in-period-clause-in-rent-agreement/"
   },
   {
@@ -147,10 +199,14 @@
     "category": "lock-in",
     "risky_text": "The tenant shall not give notice during the lock-in period, and any notice given shall be treated as void.",
     "plain_meaning": "Notice you give early is ignored, so the lease runs on.",
+    "plain_meaning_kn": "ನೀವು ಮೊದಲೇ ನೀಡುವ ನೋಟಿಸ್‌ನ್ನು ಪರಿಗಣಿಸುವುದಿಲ್ಲ, ಹಾಗಾಗಿ ಬಾಡಿಗೆ ಒಪ್ಪಂದ ಮುಂದುವರಿಯುತ್ತದೆ.",
+    "plain_meaning_hi": "आपका पहले दिया हुआ नोटिस नहीं माना जाएगा, इसलिए किरायेदारी चलती रहेगी।",
     "why_risky": "Ignoring notice can extend the tenant's liability by months and block a planned move.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.29 (tenant may give up possession with notice)",
     "safer_text": "The tenant may give notice at any time; it takes effect at the end of the lock-in period or earlier by mutual consent.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರು ಯಾವಾಗ ಬೇಕಾದರೂ ನೋಟಿಸ್ ನೀಡಬಹುದು; ಅದು ಲಾಕ್-ಇನ್ ಅವಧಿ ಮುಗಿದಾಗ ಅಥವಾ ಇಬ್ಬರೂ ಅದಕ್ಕಿಂತ ಮೊದಲೇ ಒಪ್ಪಿದರೆ ಜಾರಿಗೆ ಬರುತ್ತದೆ.",
+    "safer_text_hi": "किरायेदार कभी भी नोटिस दे सकता है; वह लॉक-इन अवधि खत्म होने पर या दोनों की सहमति से उससे पहले लागू होगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -158,10 +214,14 @@
     "category": "lock-in",
     "risky_text": "The landlord may recover brokerage and repainting costs from the tenant if the tenant leaves within the lock-in period.",
     "plain_meaning": "Leaving early makes you pay the broker's fee and repainting too.",
+    "plain_meaning_kn": "ಬೇಗ ಹೋದರೆ, ಬ್ರೋಕರ್ ಶುಲ್ಕವನ್ನೂ ಮನೆಗೆ ಹೊಸ ಬಣ್ಣ ಹಚ್ಚುವ ಖರ್ಚನ್ನೂ ನೀವು ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "जल्दी जाने पर आपको ब्रोकर की फीस और घर में दोबारा रंग कराने का खर्च भी देना होगा।",
     "why_risky": "These costs are the landlord's normal cost of renting out a flat and are charged twice through the deposit.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Brokerage and repainting between tenancies are the landlord's cost and shall not be recovered from the tenant.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರು ಬದಲಾದಾಗ ಬ್ರೋಕರ್ ಶುಲ್ಕ ಮತ್ತು ಮನೆಗೆ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚುವ ಖರ್ಚನ್ನು ಮನೆ ಮಾಲೀಕರೇ ಭರಿಸಬೇಕು; ಅದನ್ನು ಬಾಡಿಗೆದಾರರಿಂದ ವಸೂಲಿ ಮಾಡಬಾರದು.",
+    "safer_text_hi": "किरायेदार बदलने पर ब्रोकर की फीस और घर में दोबारा रंग कराने का खर्च मकान मालिक का होगा; यह किरायेदार से नहीं लिया जाएगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -169,10 +229,14 @@
     "category": "lock-in",
     "risky_text": "During the lock-in period the rent shall be paid in advance for the full term in one lump sum.",
     "plain_meaning": "You must pay all the rent for the lock-in period at the start.",
+    "plain_meaning_kn": "ಲಾಕ್-ಇನ್ ಅವಧಿಯ ಎಲ್ಲ ಬಾಡಿಗೆಯನ್ನೂ ಮೊದಲೇ ಪಾವತಿಸಬೇಕು.",
+    "plain_meaning_hi": "लॉक-इन अवधि का पूरा किराया आपको शुरुआत में ही देना होगा।",
     "why_risky": "Large advance payments put money at risk if the landlord sells the flat or the deal breaks down.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.24(1) (advance rent refunded before recovery of possession)",
     "safer_text": "Rent shall be paid monthly in advance, and any advance rent shall be refunded if the tenancy ends early.",
+    "safer_text_kn": "ಬಾಡಿಗೆಯನ್ನು ಪ್ರತಿ ತಿಂಗಳು ಮುಂಚಿತವಾಗಿ ಕೊಡಬೇಕು; ಬಾಡಿಗೆಗೆ ಇರುವುದನ್ನು ಬೇಗ ಕೊನೆಗೊಳಿಸಿದರೆ ಮುಂಗಡ ಬಾಡಿಗೆಯನ್ನು ಹಿಂದಿರುಗಿಸಬೇಕು.",
+    "safer_text_hi": "किराया हर महीने पहले देना होगा; किरायेदारी जल्दी खत्म होने पर पहले से दिया किराया वापस करना होगा।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -180,10 +244,14 @@
     "category": "notice-period",
     "risky_text": "The tenant shall give two months written notice before vacating, failing which two months rent is payable as penalty.",
     "plain_meaning": "You must warn the landlord two months before you leave or pay two months of rent.",
+    "plain_meaning_kn": "ಮನೆ ಬಿಡುವ ಎರಡು ತಿಂಗಳ ಮುಂಚೆ ಮನೆಮಾಲೀಕರಿಗೆ ತಿಳಿಸಬೇಕು, ಇಲ್ಲವೇ ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "जाने से दो महीने पहले मकान मालिक को बताना होगा, या दो महीने का किराया देना होगा।",
     "why_risky": "A two-month notice is longer than the one month common in practice and costs a month of extra rent for most movers.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.29 (one month notice where the agreement is silent)",
     "safer_text": "The tenant shall give one month written notice before vacating, or one month rent in lieu of notice.",
+    "safer_text_kn": "ಮನೆ ಖಾಲಿ ಮಾಡುವ ಮೊದಲು ಬಾಡಿಗೆದಾರರು ಒಂದು ತಿಂಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ಕೊಡಬೇಕು, ಇಲ್ಲವೇ ನೋಟಿಸ್ ಬದಲಿಗೆ ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "घर खाली करने से पहले किरायेदार को एक महीने का लिखित नोटिस देना होगा, या नोटिस के बदले एक महीने का किराया देना होगा।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -191,10 +259,14 @@
     "category": "notice-period",
     "risky_text": "Notice by the tenant shall be given only by registered post, and email or WhatsApp notice shall have no effect.",
     "plain_meaning": "Your notice counts only if sent by registered post; messages do not count.",
+    "plain_meaning_kn": "ನೋಂದಾಯಿತ ಅಂಚೆ ಮೂಲಕ ಕಳಿಸಿದರೆ ಮಾತ್ರ ನಿಮ್ಮ ನೋಟಿಸ್ ಲೆಕ್ಕಕ್ಕೆ ಬರುತ್ತದೆ; ಸಂದೇಶಗಳು ಲೆಕ್ಕಕ್ಕೆ ಬರುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "आपका नोटिस तभी माना जाएगा जब वह रजिस्टर्ड डाक से भेजा जाए; संदेश नहीं माने जाएंगे।",
     "why_risky": "A technical rule like this is often used to claim that no valid notice was given.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.17 (written or electronic communication accepted)",
     "safer_text": "Notice may be given in writing by hand, email or WhatsApp to the landlord's stated contact, with proof of sending.",
+    "safer_text_kn": "ಮನೆಮಾಲೀಕರು ತಿಳಿಸಿರುವ ಸಂಪರ್ಕಕ್ಕೆ ಕೈಯಲ್ಲಿ, ಇಮೇಲ್ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಬರವಣಿಗೆಯಲ್ಲಿ ನೋಟಿಸ್ ಕೊಡಬಹುದು; ಕಳಿಸಿದ್ದಕ್ಕೆ ಸಾಕ್ಷಿ ಇರಬೇಕು.",
+    "safer_text_hi": "मकान मालिक के बताए संपर्क पर हाथ से, ईमेल या WhatsApp से लिखित नोटिस दिया जा सकता है; भेजने का सबूत होना चाहिए।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -202,10 +274,14 @@
     "category": "notice-period",
     "risky_text": "The tenant may not vacate the flat before the end of the notice period even after paying rent in lieu of notice.",
     "plain_meaning": "You cannot leave early even if you pay for the notice period.",
+    "plain_meaning_kn": "ನೋಟಿಸ್ ಅವಧಿಯ ಬಾಡಿಗೆ ಕೊಟ್ಟರೂ ನೀವು ಬೇಗ ಮನೆ ಬಿಡುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "नोटिस की अवधि का किराया देने पर भी आप जल्दी घर नहीं छोड़ सकते।",
     "why_risky": "Paying in lieu of notice should end the tenancy; refusing it keeps the tenant liable for longer.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.29",
     "safer_text": "The tenant may end the tenancy earlier by paying rent for the unexpired notice period.",
+    "safer_text_kn": "ಉಳಿದಿರುವ ನೋಟಿಸ್ ಅವಧಿಯ ಬಾಡಿಗೆ ಕೊಟ್ಟು ಬಾಡಿಗೆದಾರರು ಬಾಡಿಗೆಯ ಅವಧಿಯನ್ನು ಮೊದಲೇ ಮುಗಿಸಬಹುದು.",
+    "safer_text_hi": "किरायेदार, नोटिस की बची हुई अवधि का किराया देकर किरायेदारी पहले खत्म कर सकता है।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -213,10 +289,14 @@
     "category": "notice-period",
     "risky_text": "The landlord may terminate the tenancy with seven days notice for any breach, and the tenant must vacate within two days.",
     "plain_meaning": "For any breach the landlord can end the lease in a week and you must leave in two days.",
+    "plain_meaning_kn": "ಯಾವುದೇ ನಿಯಮ ಉಲ್ಲಂಘಿಸಿದರೆ ಮನೆಮಾಲೀಕರು ಒಂದು ವಾರದಲ್ಲಿ ಬಾಡಿಗೆ ಒಪ್ಪಂದವನ್ನು ಮುಗಿಸಬಹುದು ಮತ್ತು ನೀವು ಎರಡು ದಿನಗಳಲ್ಲಿ ಮನೆ ಬಿಡಬೇಕು.",
+    "plain_meaning_hi": "कोई भी नियम तोड़ने पर मकान मालिक एक हफ्ते में किराये का समझौता खत्म कर सकता है और आपको दो दिनों में घर छोड़ना होगा।",
     "why_risky": "A two-day exit is practically impossible and goes far beyond the eviction grounds and process in law.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.27(2) (grounds and court process for eviction)",
     "safer_text": "The landlord may end the tenancy with 30 days written notice and a chance to cure the breach; eviction requires a court order.",
+    "safer_text_kn": "ನಿಯಮ ಉಲ್ಲಂಘನೆಯನ್ನು ಸರಿಪಡಿಸಿಕೊಳ್ಳಲು ಅವಕಾಶ ನೀಡಿ, ಮನೆಮಾಲೀಕರು 30 ದಿನಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ಕೊಟ್ಟು ಬಾಡಿಗೆಯನ್ನು ಮುಗಿಸಬಹುದು; ಮನೆ ಖಾಲಿ ಮಾಡಿಸಲು ನ್ಯಾಯಾಲಯದ ಆದೇಶ ಬೇಕು.",
+    "safer_text_hi": "नियम तोड़ने को ठीक करने का मौका देकर मकान मालिक 30 दिन का लिखित नोटिस देकर किरायेदारी खत्म कर सकता है; घर से निकालने के लिए अदालत का आदेश ज़रूरी है।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -224,10 +304,14 @@
     "category": "notice-period",
     "risky_text": "If the tenant fails to give notice, the tenancy shall be deemed renewed for a further 11 months on the same terms.",
     "plain_meaning": "Without notice the lease renews by itself for another eleven months.",
+    "plain_meaning_kn": "ನೋಟಿಸ್ ಕೊಡದಿದ್ದರೆ ಬಾಡಿಗೆ ಒಪ್ಪಂದವು ತಾನಾಗಿಯೇ ಇನ್ನೂ ಹನ್ನೊಂದು ತಿಂಗಳಿಗೆ ನವೀಕರಣವಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "नोटिस न देने पर किराये का समझौता अपने आप अगले ग्यारह महीनों के लिए बढ़ जाता है।",
     "why_risky": "An automatic renewal creates a new lock-in and a new liability without the tenant agreeing.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.5(3) (holding over attracts enhanced rent, not automatic renewal)",
     "safer_text": "After the term ends, the tenancy continues month to month and either party may end it with one month notice.",
+    "safer_text_kn": "ಅವಧಿ ಮುಗಿದ ನಂತರ ಬಾಡಿಗೆ ತಿಂಗಳಿಂದ ತಿಂಗಳಿಗೆ ಮುಂದುವರಿಯುತ್ತದೆ ಮತ್ತು ಎರಡರಲ್ಲಿ ಯಾರಾದರೂ ಒಂದು ತಿಂಗಳ ನೋಟಿಸ್ ಕೊಟ್ಟು ಅದನ್ನು ಮುಗಿಸಬಹುದು.",
+    "safer_text_hi": "अवधि खत्म होने के बाद किरायेदारी हर महीने आगे बढ़ेगी और दोनों में से कोई भी एक महीने का नोटिस देकर इसे खत्म कर सकता है।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -235,10 +319,14 @@
     "category": "notice-period",
     "risky_text": "The tenant shall pay rent until the landlord confirms in writing that the flat is in acceptable condition after handover.",
     "plain_meaning": "Rent keeps running until the landlord says the flat is fine.",
+    "plain_meaning_kn": "ಮನೆ ಸರಿಯಾಗಿದೆ ಎಂದು ಮನೆಮಾಲೀಕರು ಹೇಳುವವರೆಗೂ ಬಾಡಿಗೆ ಮುಂದುವರಿಯುತ್ತದೆ.",
+    "plain_meaning_hi": "जब तक मकान मालिक यह न कहे कि घर ठीक है, तब तक किराया चलता रहेगा।",
     "why_risky": "The landlord controls when rent stops, so a slow or disputed handover costs the tenant money.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Rent stops on the handover date recorded in the joint handover note signed by both parties.",
+    "safer_text_kn": "ಇಬ್ಬರೂ ಸಹಿ ಮಾಡಿದ ಮನೆ ಹಸ್ತಾಂತರದ ದಾಖಲೆಯಲ್ಲಿ ನಮೂದಿಸಿರುವ ಹಸ್ತಾಂತರದ ದಿನದಂದು ಬಾಡಿಗೆ ನಿಲ್ಲುತ್ತದೆ.",
+    "safer_text_hi": "दोनों के दस्तखत वाले घर सौंपने के नोट में लिखी गई तारीख पर किराया रुक जाएगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -246,10 +334,14 @@
     "category": "notice-period",
     "risky_text": "Notice given by the tenant shall not be accepted during the monsoon or festival months of October to January.",
     "plain_meaning": "You cannot give notice in certain months of the year.",
+    "plain_meaning_kn": "ವರ್ಷದ ಕೆಲವು ತಿಂಗಳುಗಳಲ್ಲಿ ನೀವು ನೋಟಿಸ್ ಕೊಡಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "plain_meaning_hi": "साल के कुछ महीनों में आप नोटिस नहीं दे सकते।",
     "why_risky": "A seasonal ban on notice traps tenants who must move for work or family reasons.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "The tenant may give notice at any time of year, subject only to the agreed notice period.",
+    "safer_text_kn": "ಒಪ್ಪಿಕೊಂಡಿರುವ ನೋಟಿಸ್ ಅವಧಿಗೆ ಒಳಪಟ್ಟು, ಬಾಡಿಗೆದಾರರು ವರ್ಷದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನೋಟಿಸ್ ಕೊಡಬಹುದು.",
+    "safer_text_hi": "तय की गई नोटिस अवधि का पालन करते हुए, किरायेदार साल के किसी भी समय नोटिस दे सकता है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -257,10 +349,14 @@
     "category": "notice-period",
     "risky_text": "If the landlord sells the flat, the tenant must vacate within 15 days of notice, whatever the remaining term.",
     "plain_meaning": "If the flat is sold, you must leave within two weeks.",
+    "plain_meaning_kn": "ಮನೆ ಮಾರಾಟವಾದರೆ, ನೀವು ಎರಡು ವಾರಗಳೊಳಗೆ ಮನೆ ಬಿಡಬೇಕು.",
+    "plain_meaning_hi": "अगर घर बिक गया, तो आपको दो हफ्तों के अंदर घर छोड़ना होगा।",
     "why_risky": "A sale does not end a tenancy by itself, and two weeks is too short to find a new home.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.27 (no eviction outside the stated grounds)",
     "safer_text": "A sale of the flat shall not end the tenancy; the new owner steps into the landlord's rights and duties.",
+    "safer_text_kn": "ಮನೆ ಮಾರಾಟವಾದರೂ ಬಾಡಿಗೆ ಮುಂದುವರಿಯುತ್ತದೆ; ಹೊಸ ಮಾಲೀಕರು ಮನೆಮಾಲೀಕರ ಹಕ್ಕು ಮತ್ತು ಜವಾಬ್ದಾರಿಗಳನ್ನು ವಹಿಸಿಕೊಳ್ಳುತ್ತಾರೆ.",
+    "safer_text_hi": "घर बिकने से किरायेदारी खत्म नहीं होगी; नया मालिक मकान मालिक के अधिकार और जिम्मेदारियाँ संभालेगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -268,10 +364,14 @@
     "category": "painting-charges",
     "risky_text": "The tenant shall pay a painting charge of one month rent (Rs. 35,000), deducted from the deposit at the end of the tenancy.",
     "plain_meaning": "You pay one month of rent for painting, whether or not the flat is repainted.",
+    "plain_meaning_kn": "ಫ್ಲಾಟ್‌ಗೆ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚಿದರೂ, ಹಚ್ಚದಿದ್ದರೂ, ನೀವು ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯಷ್ಟು ಹಣವನ್ನು ಬಣ್ಣ ಹಚ್ಚಲು ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "फ्लैट में दोबारा पेंट किया जाए या नहीं, आपको पेंटिंग के लिए एक महीने का किराया देना होगा।",
     "why_risky": "A fixed painting charge is charged even when the walls show only normal wear, which is the landlord's cost.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in tenantable repair, wear and tear excepted)",
     "safer_text": "No fixed painting charge applies. The tenant pays only for damage beyond normal wear and tear, proved with photos and a quote.",
+    "safer_text_kn": "ಬಣ್ಣ ಹಚ್ಚಲು ಯಾವುದೇ ನಿಗದಿತ ಶುಲ್ಕ ಇಲ್ಲ. ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಹಾನಿಗೆ ಮಾತ್ರ, ಫೋಟೋಗಳು ಮತ್ತು ಅಂದಾಜಿನೊಂದಿಗೆ ಸಾಬೀತುಪಡಿಸಿದರೆ, ಬಾಡಿಗೆದಾರರು ಹಣ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "पेंटिंग का कोई तय शुल्क नहीं लगेगा। सामान्य इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान के लिए ही किरायेदार पैसे देगा, और इसे फ़ोटो और खर्च के अनुमान से साबित करना होगा।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -279,10 +379,14 @@
     "category": "painting-charges",
     "risky_text": "The flat must be repainted by the tenant at his own cost before handover, in the same shade as at the start of the tenancy.",
     "plain_meaning": "Before you leave, you must repaint the flat yourself in the original colour.",
+    "plain_meaning_kn": "ನೀವು ಮನೆ ಖಾಲಿ ಮಾಡುವ ಮೊದಲು, ಮೂಲ ಬಣ್ಣದಲ್ಲೇ ಫ್ಲಾಟ್‌ಗೆ ನೀವೇ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚಬೇಕು.",
+    "plain_meaning_hi": "घर छोड़ने से पहले आपको फ्लैट में खुद ही पहले वाले रंग से दोबारा पेंट करना होगा।",
     "why_risky": "This shifts the landlord's upkeep duty to the tenant, and the cost often exceeds a month of rent.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47(1)",
     "safer_text": "The flat is handed over in the same condition as at the start, fair wear and tear excepted; no repainting is required.",
+    "safer_text_kn": "ಆರಂಭದಲ್ಲಿ ಇದ್ದ ಸ್ಥಿತಿಯಲ್ಲೇ ಫ್ಲಾಟ್ ಅನ್ನು ಹಿಂತಿರುಗಿಸಬೇಕು; ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತ ಇದಕ್ಕೆ ಹೊರತಾಗಿದೆ. ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚುವ ಅಗತ್ಯವಿಲ್ಲ.",
+    "safer_text_hi": "फ्लैट को शुरुआत वाली हालत में लौटाना होगा; सामान्य इस्तेमाल से होने वाली टूट-फूट इसमें शामिल नहीं है। दोबारा पेंट करने की ज़रूरत नहीं है।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -290,10 +394,14 @@
     "category": "painting-charges",
     "risky_text": "A painting charge of Rs. 15,000 shall be deducted from the deposit even if the tenant lived in the flat for only six months.",
     "plain_meaning": "You pay a painting fee even for a short stay of six months.",
+    "plain_meaning_kn": "ನೀವು ಆರು ತಿಂಗಳಷ್ಟೇ ಇದ್ದರೂ, ಬಣ್ಣ ಹಚ್ಚಲು ಶುಲ್ಕ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "आप सिर्फ़ छह महीने रहें, तब भी आपको पेंटिंग का शुल्क देना होगा।",
     "why_risky": "Walls do not need repainting after six months of ordinary living, so the charge is pure deduction.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "No painting deduction applies for tenancies shorter than two years unless the tenant caused damage beyond wear and tear.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಅವಧಿ ಎರಡು ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ, ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಹಾನಿಯನ್ನು ಬಾಡಿಗೆದಾರರು ಮಾಡಿದ್ದರೆ ಮಾತ್ರ ಬಣ್ಣ ಹಚ್ಚಲು ಹಣ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "अगर किराये का समय दो साल से कम है, तो पेंटिंग के पैसे तभी काटे जा सकते हैं जब किरायेदार ने सामान्य इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान किया हो।",
     "source_url": "https://www.reddit.com/r/bangalorerentals/comments/1oozh9j/need_advice_landlord_deducted_one_month_rent_24k/"
   },
   {
@@ -301,10 +409,14 @@
     "category": "painting-charges",
     "risky_text": "Painting charges shall be calculated at market rates decided by the landlord's painter, without quotes or receipts.",
     "plain_meaning": "The landlord's painter sets the painting bill and you get no quote or receipt.",
+    "plain_meaning_kn": "ಬಣ್ಣ ಹಚ್ಚುವ ಬಿಲ್ ಎಷ್ಟು ಎಂದು ಮನೆ ಮಾಲೀಕರ ಪೇಂಟರ್ ತೀರ್ಮಾನಿಸುತ್ತಾರೆ; ನಿಮಗೆ ಖರ್ಚಿನ ಅಂದಾಜು ಅಥವಾ ರಸೀದಿ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "पेंटिंग का बिल मकान मालिक का पेंटर तय करता है और आपको खर्च का अनुमान या रसीद नहीं मिलती।",
     "why_risky": "Without an itemised quote, the charge can be inflated to swallow the deposit.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "Any painting deduction shall be supported by a written quote or invoice from a professional painter, shared with the tenant.",
+    "safer_text_kn": "ಬಣ್ಣ ಹಚ್ಚಲು ಹಣ ಕಡಿತ ಮಾಡಿದರೆ, ವೃತ್ತಿಪರ ಪೇಂಟರ್‌ನ ಲಿಖಿತ ಅಂದಾಜು ಅಥವಾ ಬಿಲ್ ಕೊಡಬೇಕು ಮತ್ತು ಅದನ್ನು ಬಾಡಿಗೆದಾರರ ಜೊತೆ ಹಂಚಿಕೊಳ್ಳಬೇಕು.",
+    "safer_text_hi": "पेंटिंग के लिए पैसे काटे जाएँ, तो पेशेवर पेंटर का लिखित खर्च का अनुमान या बिल देना होगा और उसे किरायेदार के साथ साझा करना होगा।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -312,10 +424,14 @@
     "category": "painting-charges",
     "risky_text": "The tenant shall not fix nails, hooks or shelves on the walls; any nail hole will attract a repainting charge for the whole room.",
     "plain_meaning": "Hanging a picture can cost you a full room repaint.",
+    "plain_meaning_kn": "ಒಂದು ಚಿತ್ರವನ್ನು ಗೋಡೆಗೆ ಹಾಕಿದರೆ, ಇಡೀ ಕೋಣೆಗೆ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚುವಷ್ಟು ಹಣ ನಿಮಗೆ ಖರ್ಚಾಗಬಹುದು.",
+    "plain_meaning_hi": "एक तस्वीर टाँगने से आपको पूरे कमरे में दोबारा पेंट कराने का खर्च देना पड़ सकता है।",
     "why_risky": "Small nail holes are normal use; charging a whole room for one hole is disproportionate.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Small nail holes may be filled by the tenant at handover; no repainting charge applies if they are filled.",
+    "safer_text_kn": "ಮನೆ ಹಸ್ತಾಂತರಿಸುವಾಗ ಬಾಡಿಗೆದಾರರು ಸಣ್ಣ ಮೊಳೆ ರಂಧ್ರಗಳನ್ನು ಮುಚ್ಚಬಹುದು; ಅವುಗಳನ್ನು ಮುಚ್ಚಿದ್ದರೆ ಬಣ್ಣ ಹಚ್ಚುವ ಶುಲ್ಕ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "घर लौटाते समय किरायेदार कील के छोटे छेद भर सकता है; अगर छेद भरे हुए हैं, तो पेंटिंग का शुल्क नहीं लगेगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -323,10 +439,14 @@
     "category": "painting-charges",
     "risky_text": "If the tenant paints any wall in a different colour, the tenant shall pay for repainting the entire flat.",
     "plain_meaning": "Changing one wall's colour makes you pay to repaint the whole flat.",
+    "plain_meaning_kn": "ಒಂದು ಗೋಡೆಯ ಬಣ್ಣ ಬದಲಿಸಿದರೆ, ಇಡೀ ಫ್ಲಾಟ್‌ಗೆ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚುವ ಹಣವನ್ನು ನೀವು ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "एक दीवार का रंग बदलने पर आपको पूरे फ्लैट में दोबारा पेंट कराने का खर्च देना होगा।",
     "why_risky": "The cost is far more than the actual loss, and the tenant may have had oral permission.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "If the tenant paints with the landlord's written consent, the tenant repaints only those walls or pays for them only.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರ ಲಿಖಿತ ಒಪ್ಪಿಗೆ ಪಡೆದು ಬಾಡಿಗೆದಾರರು ಬಣ್ಣ ಹಚ್ಚಿದರೆ, ಆ ಗೋಡೆಗಳಿಗೆ ಮಾತ್ರ ಮತ್ತೆ ಬಣ್ಣ ಹಚ್ಚಬೇಕು ಅಥವಾ ಅವುಗಳ ಖರ್ಚನ್ನಷ್ಟೇ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "अगर किरायेदार मकान मालिक की लिखित मंज़ूरी से पेंट करता है, तो उसे सिर्फ़ उन्हीं दीवारों पर दोबारा पेंट करना होगा या सिर्फ़ उनका खर्च देना होगा।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -334,10 +454,14 @@
     "category": "painting-charges",
     "risky_text": "The painting charge is non-refundable and shall be paid in cash at the time of signing the agreement.",
     "plain_meaning": "You pay the painting fee in cash when you sign, and never get it back.",
+    "plain_meaning_kn": "ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಮಾಡುವಾಗ ಬಣ್ಣ ಹಚ್ಚುವ ಶುಲ್ಕವನ್ನು ನಗದು ರೂಪದಲ್ಲಿ ಕೊಡಬೇಕು; ಆ ಹಣ ಎಂದಿಗೂ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "हस्ताक्षर करते समय आपको पेंटिंग का शुल्क नकद देना होगा और वह पैसा कभी वापस नहीं मिलेगा।",
     "why_risky": "Cash paid up front is outside the deposit record and impossible to recover.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.16(2) (receipt for every payment)",
     "safer_text": "No painting charge is payable at signing. Any end-of-tenancy deduction is itemised and deducted from the deposit only.",
+    "safer_text_kn": "ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಮಾಡುವಾಗ ಬಣ್ಣ ಹಚ್ಚಲು ಯಾವುದೇ ಶುಲ್ಕ ಕೊಡಬೇಕಿಲ್ಲ. ಬಾಡಿಗೆ ಅವಧಿ ಮುಗಿದಾಗ ಹಣ ಕಡಿತ ಮಾಡಿದರೆ, ಅದರ ವಿವರಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನೀಡಿ, ಠೇವಣಿಯಿಂದ ಮಾತ್ರ ಕಡಿತ ಮಾಡಬೇಕು.",
+    "safer_text_hi": "हस्ताक्षर करते समय पेंटिंग का कोई शुल्क नहीं देना होगा। किराये का समय खत्म होने पर पैसे काटे जाएँ, तो उनका पूरा ब्योरा देना होगा और वे सिर्फ़ जमा रकम से ही काटे जा सकते हैं।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -345,10 +469,14 @@
     "category": "painting-charges",
     "risky_text": "Painting charges shall be deducted from the deposit in addition to cleaning charges and damage charges.",
     "plain_meaning": "Painting is charged on top of cleaning and damage, so deductions stack up.",
+    "plain_meaning_kn": "ಬಣ್ಣ ಹಚ್ಚುವ ಶುಲ್ಕದ ಜೊತೆಗೆ ಸ್ವಚ್ಛತೆ ಮತ್ತು ಹಾನಿಗೂ ಹಣ ಕಡಿತ ಮಾಡುತ್ತಾರೆ; ಹೀಗೆ ಕಡಿತಗಳು ಒಂದರ ಮೇಲೊಂದು ಸೇರಿ ಹೆಚ್ಚುತ್ತವೆ.",
+    "plain_meaning_hi": "पेंटिंग के शुल्क के साथ सफ़ाई और नुकसान के पैसे भी काटे जाते हैं, जिससे कटौती बढ़ती जाती है।",
     "why_risky": "Stacked charges can exceed the real cost of restoring the flat several times over.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "Total deductions shall not exceed the actual, documented cost of restoring damage beyond normal wear and tear.",
+    "safer_text_kn": "ಒಟ್ಟು ಕಡಿತವು ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಹಾನಿಯನ್ನು ಸರಿಪಡಿಸಲು ಬೇಕಾದ, ದಾಖಲೆಗಳಿರುವ ನಿಜವಾದ ಖರ್ಚಿಗಿಂತ ಹೆಚ್ಚಿರಬಾರದು.",
+    "safer_text_hi": "कुल कटौती सामान्य इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान को ठीक करने के असली और दस्तावेज़ों से साबित खर्च से ज़्यादा नहीं होनी चाहिए।",
     "source_url": "https://www.reddit.com/r/bangalorerentals/comments/1oozh9j/need_advice_landlord_deducted_one_month_rent_24k/"
   },
   {
@@ -356,10 +484,14 @@
     "category": "cleaning-charges",
     "risky_text": "A fixed cleaning charge of Rs. 5,000 shall be deducted from the deposit at the time of vacating, regardless of the condition of the flat.",
     "plain_meaning": "You pay a set cleaning fee when you leave, even if the flat is spotless.",
+    "plain_meaning_kn": "ಫ್ಲಾಟ್ ಎಷ್ಟು ಸ್ವಚ್ಛವಾಗಿದ್ದರೂ, ನೀವು ಹೊರಡುವಾಗ ನಿಗದಿತ ಸ್ವಚ್ಛತಾ ಶುಲ್ಕವನ್ನು ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "आपको फ्लैट छोड़ते समय तय सफाई शुल्क देना होगा, चाहे फ्लैट एकदम साफ हो।",
     "why_risky": "A fixed fee is charged without any real cleaning cost and is easy money for the landlord.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47 (wear and tear excepted from tenant liability)",
     "safer_text": "The flat shall be handed over reasonably clean, and no cleaning charge applies unless the tenant leaves it in a poor condition.",
+    "safer_text_kn": "ಫ್ಲಾಟ್ ಅನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಸ್ವಚ್ಛವಾಗಿಟ್ಟು ಹಸ್ತಾಂತರಿಸಬೇಕು. ಬಾಡಿಗೆದಾರರು ಅದನ್ನು ಕೆಟ್ಟ ಸ್ಥಿತಿಯಲ್ಲಿ ಬಿಟ್ಟಿದ್ದರೆ ಮಾತ್ರ ಸ್ವಚ್ಛತಾ ಶುಲ್ಕ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    "safer_text_hi": "फ्लैट को ठीक-ठाक साफ करके सौंपना होगा। सफाई का शुल्क तभी लगेगा, जब किरायेदार फ्लैट को खराब हालत में छोड़ता है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -367,10 +499,14 @@
     "category": "cleaning-charges",
     "risky_text": "Professional deep cleaning at the tenant's cost is compulsory at handover, with the bill submitted to the landlord.",
     "plain_meaning": "You must hire a professional deep-cleaning company before you leave.",
+    "plain_meaning_kn": "ನೀವು ಹೊರಡುವ ಮೊದಲು ವೃತ್ತಿಪರ ಡೀಪ್-ಕ್ಲೀನಿಂಗ್ ಕಂಪನಿಯನ್ನು ನೇಮಿಸಬೇಕು.",
+    "plain_meaning_hi": "आपको फ्लैट छोड़ने से पहले गहरी सफाई करने वाली पेशेवर कंपनी को बुलाना होगा।",
     "why_risky": "Ordinary cleaning by the tenant is enough; a compulsory agency bill is an extra cost with no legal basis.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "The tenant shall clean the flat to its move-in condition; a professional cleaner is optional and chosen by the tenant.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರು ಫ್ಲಾಟ್ ಅನ್ನು ಒಳಗೆ ಬಂದಾಗ ಇದ್ದ ಸ್ಥಿತಿಯಷ್ಟು ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು. ವೃತ್ತಿಪರ ಕ್ಲೀನರ್ ಅನ್ನು ಕರೆಯುವುದು ಕಡ್ಡಾಯವಲ್ಲ; ಬಾಡಿಗೆದಾರರು ಬಯಸಿದರೆ ಕರೆಯಬಹುದು.",
+    "safer_text_hi": "किरायेदार को फ्लैट उतना ही साफ करना होगा, जितना वह अंदर आते समय था। पेशेवर सफाईकर्मी को बुलाना जरूरी नहीं है; किरायेदार चाहे तो बुला सकता है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -378,10 +514,14 @@
     "category": "cleaning-charges",
     "risky_text": "Cleaning charges shall be deducted along with painting charges at the rate of one month rent each.",
     "plain_meaning": "Cleaning and painting together cost you two months of rent.",
+    "plain_meaning_kn": "ಸ್ವಚ್ಛತೆ ಮತ್ತು ಬಣ್ಣ ಹಚ್ಚುವ ಕೆಲಸಕ್ಕೆ ಸೇರಿ ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆ ಖರ್ಚಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "सफाई और पेंट कराने में मिलाकर दो महीने का किराया खर्च होता है।",
     "why_risky": "Two fixed charges can take a large part of the deposit for normal upkeep.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "No fixed cleaning or painting charges apply; only documented damage beyond normal wear and tear is deducted.",
+    "safer_text_kn": "ಸ್ವಚ್ಛತೆ ಅಥವಾ ಬಣ್ಣ ಹಚ್ಚಲು ನಿಗದಿತ ಶುಲ್ಕವಿಲ್ಲ. ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತವನ್ನು ಮೀರಿದ ಹಾನಿಗೆ ಮಾತ್ರ, ಅದರ ದಾಖಲೆ ಇದ್ದರೆ, ಹಣ ಕಡಿತ ಮಾಡಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "सफाई या पेंट के लिए कोई तय शुल्क नहीं लगेगा। सामान्य इस्तेमाल से होने वाली टूट-फूट से ज्यादा नुकसान हो, और उसका रिकॉर्ड हो, तभी पैसे काटे जाएंगे।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -389,10 +529,14 @@
     "category": "cleaning-charges",
     "risky_text": "The landlord may engage cleaners of his choice after handover and deduct the entire bill from the deposit.",
     "plain_meaning": "After you leave, the landlord's cleaners bill whatever they like against your deposit.",
+    "plain_meaning_kn": "ನೀವು ಹೊರಟ ನಂತರ, ಮನೆ ಮಾಲೀಕರ ಕ್ಲೀನರ್‌ಗಳು ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ತಮಗೆ ಬೇಕಾದಷ್ಟು ಬಿಲ್ ಹಾಕುತ್ತಾರೆ.",
+    "plain_meaning_hi": "आपके जाने के बाद, मकान मालिक के सफाईकर्मी आपके जमा पैसे से जितना चाहें उतना बिल काट सकते हैं।",
     "why_risky": "The tenant cannot check the work or the price, so the deduction is uncontrolled.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "Any cleaning cost claimed shall be supported by a written invoice, and the tenant may arrange cleaning instead.",
+    "safer_text_kn": "ಸ್ವಚ್ಛತಾ ವೆಚ್ಚ ಕೇಳಿದರೆ, ಅದಕ್ಕೆ ಬರಹದ ಬಿಲ್ ಇರಬೇಕು. ಬಾಡಿಗೆದಾರರು ತಾವೇ ಸ್ವಚ್ಛತೆ ಮಾಡಿಸಿಕೊಳ್ಳಬಹುದು.",
+    "safer_text_hi": "सफाई के खर्च का दावा करने पर लिखित बिल देना होगा। किरायेदार खुद भी सफाई का इंतज़ाम कर सकता है।",
     "source_url": "https://www.reddit.com/r/bangalorerentals/comments/1oozh9j/need_advice_landlord_deducted_one_month_rent_24k/"
   },
   {
@@ -400,10 +544,14 @@
     "category": "cleaning-charges",
     "risky_text": "A cleaning deposit of Rs. 10,000 shall be paid separately and is not refundable.",
     "plain_meaning": "You pay an extra ten thousand rupees for cleaning and never get it back.",
+    "plain_meaning_kn": "ಸ್ವಚ್ಛತೆಗಾಗಿ ನೀವು ಹೆಚ್ಚುವರಿಯಾಗಿ ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಕೊಡಬೇಕು; ಆ ಹಣ ನಿಮಗೆ ಎಂದಿಗೂ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "आपको सफाई के लिए दस हज़ार रुपये अलग से देने होंगे और वे पैसे आपको कभी वापस नहीं मिलेंगे।",
     "why_risky": "A separate non-refundable charge hides the real cost of the tenancy and is paid in cash.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.16(2)",
     "safer_text": "No separate cleaning deposit applies; the security deposit covers any genuine, documented cleaning cost.",
+    "safer_text_kn": "ಪ್ರತ್ಯೇಕ ಸ್ವಚ್ಛತಾ ಠೇವಣಿ ಇಲ್ಲ. ನಿಜವಾಗಿಯೂ ಉಂಟಾದ ಮತ್ತು ದಾಖಲೆ ಇರುವ ಸ್ವಚ್ಛತಾ ವೆಚ್ಚವನ್ನು ಭದ್ರತಾ ಠೇವಣಿಯಿಂದ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "सफाई के लिए अलग से कोई जमा रकम नहीं होगी। सफाई का असली खर्च हुआ हो और उसका रिकॉर्ड हो, तो वह सुरक्षा जमा से काटा जा सकता है।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -411,10 +559,14 @@
     "category": "cleaning-charges",
     "risky_text": "The tenant shall pay for pest control and fumigation before vacating the flat.",
     "plain_meaning": "You must pay for pest control before you leave.",
+    "plain_meaning_kn": "ನೀವು ಹೊರಡುವ ಮೊದಲು ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕೆ ಹಣ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "आपको फ्लैट छोड़ने से पहले कीड़े-मकोड़ों से बचाव के लिए पैसे देने होंगे।",
     "why_risky": "Pest control is part of the landlord's upkeep unless the tenant caused the infestation.",
     "risk_level": "Low",
     "law_reference": "Karnataka Rent Act 1999, s.47(1)",
     "safer_text": "Pest control shall be carried out by the landlord between tenancies and is not the tenant's cost.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರು ಬದಲಾಗುವ ನಡುವೆ ಮನೆ ಮಾಲೀಕರು ಕೀಟ ನಿಯಂತ್ರಣ ಮಾಡಿಸಬೇಕು. ಅದರ ಖರ್ಚನ್ನು ಬಾಡಿಗೆದಾರರು ಕೊಡಬೇಕಿಲ್ಲ.",
+    "safer_text_hi": "किरायेदारों के बीच के समय में मकान मालिक को कीड़े-मकोड़ों से बचाव का काम करवाना होगा। इसका खर्च किरायेदार को नहीं देना होगा।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -422,10 +574,14 @@
     "category": "cleaning-charges",
     "risky_text": "Cleaning charges shall be deducted if the kitchen or bathroom is found unclean in the landlord's inspection after handover.",
     "plain_meaning": "The landlord can deduct for dirt he finds later, after you have left.",
+    "plain_meaning_kn": "ನೀವು ಹೊರಟ ನಂತರ, ಮನೆ ಮಾಲೀಕರು ಕಂಡುಕೊಳ್ಳುವ ಕೊಳಕಿಗೆ ನಿಮ್ಮಿಂದ ಹಣ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "plain_meaning_hi": "आपके जाने के बाद मकान मालिक को जो गंदगी दिखे, उसके लिए वह आपके जमा पैसे से रकम काट सकता है।",
     "why_risky": "An inspection after handover with no tenant present makes any deduction easy to claim.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Condition is recorded in a joint inspection at handover signed by both parties, with photos.",
+    "safer_text_kn": "ಫ್ಲಾಟ್ ಹಸ್ತಾಂತರಿಸುವಾಗ ಇಬ್ಬರೂ ಸೇರಿ ಪರಿಶೀಲನೆ ಮಾಡಿ, ಫೋಟೋಗಳೊಂದಿಗೆ ಅದರ ಸ್ಥಿತಿಯನ್ನು ದಾಖಲಿಸಿ, ಇಬ್ಬರೂ ಸಹಿ ಮಾಡಬೇಕು.",
+    "safer_text_hi": "फ्लैट सौंपते समय दोनों मिलकर उसकी हालत की जाँच करेंगे, फोटो लेंगे और उस रिकॉर्ड पर दोनों हस्ताक्षर करेंगे।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -433,10 +589,14 @@
     "category": "cleaning-charges",
     "risky_text": "A cleaning charge of Rs. 2,000 shall be paid for each room, including balconies and store rooms.",
     "plain_meaning": "Cleaning is charged room by room, so the bill grows with the flat size.",
+    "plain_meaning_kn": "ಪ್ರತಿ ಕೋಣೆಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಸ್ವಚ್ಛತಾ ಶುಲ್ಕ ಹಾಕುವುದರಿಂದ, ಫ್ಲಾಟ್ ದೊಡ್ಡದಿದ್ದಂತೆ ಬಿಲ್ ಹೆಚ್ಚುತ್ತದೆ.",
+    "plain_meaning_hi": "हर कमरे की सफाई का अलग शुल्क लगता है, इसलिए फ्लैट जितना बड़ा होगा, बिल उतना बढ़ेगा।",
     "why_risky": "Per-room cleaning charges have no link to actual cost and multiply quickly.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Cleaning responsibility is limited to leaving the flat as clean as it was received, with no per-room charge.",
+    "safer_text_kn": "ಫ್ಲಾಟ್ ಅನ್ನು ಪಡೆದಾಗ ಇದ್ದಷ್ಟು ಸ್ವಚ್ಛವಾಗಿ ಬಿಟ್ಟು ಹೋಗುವುದಷ್ಟೇ ಬಾಡಿಗೆದಾರರ ಜವಾಬ್ದಾರಿ. ಪ್ರತಿ ಕೋಣೆಗೆ ಪ್ರತ್ಯೇಕ ಶುಲ್ಕವಿಲ್ಲ.",
+    "safer_text_hi": "किरायेदार की जिम्मेदारी बस फ्लैट को उतना ही साफ छोड़ने की है, जितना वह लेते समय था। हर कमरे का अलग शुल्क नहीं लगेगा।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -444,10 +604,14 @@
     "category": "rent-increase",
     "risky_text": "The rent shall increase by 10% every six months during the tenancy and at every renewal.",
     "plain_meaning": "Your rent goes up twice a year.",
+    "plain_meaning_kn": "ನಿಮ್ಮ ಬಾಡಿಗೆ ವರ್ಷಕ್ಕೆ ಎರಡು ಬಾರಿ ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "आपका किराया साल में दो बार बढ़ता है।",
     "why_risky": "Two rises a year increase rent by about 21% annually, far beyond the usual yearly revision.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.9(1) (rent increase only for agreed improvement cost, capped at 10% a year)",
     "safer_text": "Rent may be revised once in 12 months, by 5% to 10% at most, by written agreement.",
+    "safer_text_kn": "ಬರಹದಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡರೆ ಮಾತ್ರ, 12 ತಿಂಗಳಿಗೆ ಒಮ್ಮೆ ಬಾಡಿಗೆಯನ್ನು ಗರಿಷ್ಠ 5%ರಿಂದ 10%ವರೆಗೆ ಪರಿಷ್ಕರಿಸಬಹುದು.",
+    "safer_text_hi": "लिखित सहमति से ही, किराया 12 महीनों में एक बार, ज़्यादा से ज़्यादा 5% से 10% तक बदला जा सकता है।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -455,10 +619,14 @@
     "category": "rent-increase",
     "risky_text": "The landlord may increase the rent at any time by giving 15 days notice, as per prevailing market rates.",
     "plain_meaning": "The landlord can raise your rent whenever he wants, using market rates as the reason.",
+    "plain_meaning_kn": "ಮಾರುಕಟ್ಟೆ ದರಗಳನ್ನು ಕಾರಣವಾಗಿ ಹೇಳಿ, ಮಾಲೀಕರು ತಮಗೆ ಬೇಕಾದಾಗ ನಿಮ್ಮ ಬಾಡಿಗೆಯನ್ನು ಹೆಚ್ಚಿಸಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक बाज़ार के किराये का हवाला देकर, जब चाहे आपका किराया बढ़ा सकता है।",
     "why_risky": "Rent can change during the term, so the tenant cannot plan his budget at all.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.10(1) (written notice of revision, only where revision is lawful)",
     "safer_text": "Rent is fixed for the term and may change only at renewal, by written agreement.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಅವಧಿಯಲ್ಲಿ ಬಾಡಿಗೆ ನಿಗದಿಯಾಗಿರುತ್ತದೆ; ನವೀಕರಿಸುವಾಗ ಮಾತ್ರ ಬರಹದಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡರೆ ಬದಲಾಗಬಹುದು.",
+    "safer_text_hi": "किराये की अवधि के दौरान किराया तय रहेगा; इसे सिर्फ़ नवीनीकरण के समय, लिखित सहमति से बदला जा सकता है।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -466,10 +634,14 @@
     "category": "rent-increase",
     "risky_text": "The rent shall be increased by 15% annually without any notice to the tenant.",
     "plain_meaning": "Rent rises 15% every year automatically, with no notice.",
+    "plain_meaning_kn": "ಯಾವುದೇ ಮುನ್ಸೂಚನೆ ಇಲ್ಲದೆ, ಪ್ರತಿ ವರ್ಷ ಬಾಡಿಗೆ ತಾನಾಗಿಯೇ 15% ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "बिना किसी पहले से सूचना के, किराया हर साल अपने आप 15% बढ़ जाता है।",
     "why_risky": "15% a year is above common practice, and a silent rise prevents the tenant from objecting.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.10(1)",
     "safer_text": "Annual revision shall not exceed 10% and shall be notified in writing one month in advance.",
+    "safer_text_kn": "ವರ್ಷದ ಬಾಡಿಗೆ ಪರಿಷ್ಕರಣೆ 10% ಮೀರಬಾರದು ಮತ್ತು ಒಂದು ತಿಂಗಳು ಮುಂಚಿತವಾಗಿ ಬರಹದಲ್ಲಿ ತಿಳಿಸಬೇಕು.",
+    "safer_text_hi": "सालाना किराया बढ़ोतरी 10% से ज़्यादा नहीं होगी और इसकी सूचना एक महीने पहले लिखित में दी जाएगी।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -477,10 +649,14 @@
     "category": "rent-increase",
     "risky_text": "The landlord may charge an additional 'maintenance escalation' of Rs. 2,000 per year on top of the agreed rent increase.",
     "plain_meaning": "You pay a second, hidden rent rise called maintenance escalation.",
+    "plain_meaning_kn": "ಮೆಂಟೆನನ್ಸ್ ಹೆಚ್ಚಳ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ನೀವು ಬಾಡಿಗೆಯನ್ನು ಎರಡನೇ ಬಾರಿ, ಗುಟ್ಟಾಗಿ ಹೆಚ್ಚಿಸಿ ಕೊಡುತ್ತೀರಿ.",
+    "plain_meaning_hi": "मेंटेनेंस बढ़ोतरी के नाम पर आप किराया दूसरी बार, छिपाकर बढ़ाकर देते हैं।",
     "why_risky": "Extra escalation charges add to the rent rise and are rarely explained.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "All increases are included in one annual revision, with no separate escalation charges.",
+    "safer_text_kn": "ಎಲ್ಲಾ ಹೆಚ್ಚಳಗಳೂ ವರ್ಷದ ಒಂದೇ ಬಾಡಿಗೆ ಪರಿಷ್ಕರಣೆಯಲ್ಲಿ ಸೇರಿರುತ್ತವೆ; ಪ್ರತ್ಯೇಕ ಹೆಚ್ಚಳದ ಶುಲ್ಕ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "सभी बढ़ोतरी सालाना किराया बदलाव में शामिल होंगी; अलग से बढ़ोतरी का कोई शुल्क नहीं होगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -488,10 +664,14 @@
     "category": "rent-increase",
     "risky_text": "If the tenant objects to a rent increase, the landlord may terminate the tenancy with one month notice.",
     "plain_meaning": "Question the rent rise and you can be asked to leave.",
+    "plain_meaning_kn": "ಬಾಡಿಗೆ ಹೆಚ್ಚಳವನ್ನು ಪ್ರಶ್ನಿಸಿದರೆ, ನಿಮ್ಮನ್ನು ಮನೆ ಖಾಲಿ ಮಾಡುವಂತೆ ಕೇಳಬಹುದು.",
+    "plain_meaning_hi": "किराया बढ़ाने पर सवाल उठाने पर, आपसे घर खाली करने को कहा जा सकता है।",
     "why_risky": "This removes the tenant's ability to negotiate or complain about a rise.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.27(2) (eviction only on stated grounds)",
     "safer_text": "A dispute over rent shall be settled by discussion or the Rent Authority, and the tenancy continues meanwhile.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಬಗ್ಗೆ ಭಿನ್ನಾಭಿಪ್ರಾಯವನ್ನು ಮಾತುಕತೆಯ ಮೂಲಕ ಅಥವಾ Rent Authority ಮೂಲಕ ಬಗೆಹರಿಸಬೇಕು; ಅಷ್ಟರೊಳಗೆ ಬಾಡಿಗೆ ಮುಂದುವರಿಯುತ್ತದೆ.",
+    "safer_text_hi": "किराये को लेकर मतभेद बातचीत से या Rent Authority के ज़रिए सुलझाया जाएगा, और तब तक किरायेदारी जारी रहेगी।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -499,10 +679,14 @@
     "category": "rent-increase",
     "risky_text": "The rent shall be revised to the current market rent at every renewal, as fixed by the landlord.",
     "plain_meaning": "At every renewal the landlord sets your rent to whatever the market rate is.",
+    "plain_meaning_kn": "ಪ್ರತಿ ಬಾರಿ ಒಪ್ಪಂದ ನವೀಕರಿಸುವಾಗ, ಮಾರುಕಟ್ಟೆ ದರ ಎಷ್ಟಿದೆಯೋ ಅಷ್ಟಕ್ಕೆ ಮಾಲೀಕರು ನಿಮ್ಮ ಬಾಡಿಗೆಯನ್ನು ನಿಗದಿಪಡಿಸುತ್ತಾರೆ.",
+    "plain_meaning_hi": "हर बार नवीनीकरण पर मकान मालिक आपका किराया बाज़ार के किराये के हिसाब से तय करता है।",
     "why_risky": "Unspecified market-rate rises can jump far beyond normal annual revision.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.9",
     "safer_text": "Renewal rent shall not exceed the last rent plus 10%, unless both parties agree otherwise in writing.",
+    "safer_text_kn": "ಎರಡೂ ಪಕ್ಷಗಳು ಬರಹದಲ್ಲಿ ಬೇರೆ ರೀತಿಯಾಗಿ ಒಪ್ಪದಿದ್ದರೆ, ನವೀಕರಣದ ಬಾಡಿಗೆ ಹಿಂದಿನ ಬಾಡಿಗೆಗೆ 10% ಸೇರಿಸಿದ ಮೊತ್ತಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬಾರದು.",
+    "safer_text_hi": "अगर दोनों पक्ष लिखित में कुछ और तय न करें, तो नवीनीकरण का किराया पिछले किराये से 10% से ज़्यादा नहीं बढ़ेगा।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -510,10 +694,14 @@
     "category": "rent-increase",
     "risky_text": "The tenant shall pay an annual 'rent enhancement' of one month rent as a lump sum in December.",
     "plain_meaning": "Once a year you pay an extra month of rent as a bonus.",
+    "plain_meaning_kn": "ವರ್ಷಕ್ಕೊಮ್ಮೆ ನೀವು ಹೆಚ್ಚುವರಿಯಾಗಿ ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯನ್ನು ಬೋನಸ್ ಆಗಿ ಕೊಡುತ್ತೀರಿ.",
+    "plain_meaning_hi": "आप साल में एक बार एक महीने का अतिरिक्त किराया बोनस के तौर पर देते हैं।",
     "why_risky": "A lump-sum enhancement is a disguised rent rise with no legal support.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.11(1) (unlawful charges not to be claimed)",
     "safer_text": "No lump-sum enhancement applies; rent changes only through the agreed annual revision.",
+    "safer_text_kn": "ಒಟ್ಟಿಗೆ ಹೆಚ್ಚುವರಿ ಮೊತ್ತ ಕೊಡುವುದಿಲ್ಲ; ಒಪ್ಪಿಕೊಂಡಿರುವ ವಾರ್ಷಿಕ ಪರಿಷ್ಕರಣೆಯ ಮೂಲಕ ಮಾತ್ರ ಬಾಡಿಗೆ ಬದಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "एकमुश्त बढ़ी हुई रकम नहीं लगेगी; किराया सिर्फ़ तय सालाना बदलाव के ज़रिए बदलेगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -521,10 +709,14 @@
     "category": "rent-increase",
     "risky_text": "Rent shall be paid in advance every quarter, and any increase applies from the start of the quarter.",
     "plain_meaning": "You pay three months at once and any rise starts with the next quarter.",
+    "plain_meaning_kn": "ನೀವು ಮೂರು ತಿಂಗಳ ಬಾಡಿಗೆಯನ್ನು ಒಟ್ಟಿಗೆ ಕೊಡುತ್ತೀರಿ ಮತ್ತು ಮುಂದಿನ ತ್ರೈಮಾಸಿಕದಿಂದ ಯಾವುದೇ ಹೆಚ್ಚಳ ಜಾರಿಗೆ ಬರುತ್ತದೆ.",
+    "plain_meaning_hi": "आप तीन महीने का किराया एक साथ देते हैं और कोई भी बढ़ोतरी अगली तिमाही से लागू होती है।",
     "why_risky": "Quarterly advance payments lock up money and speed up the effect of any rise.",
     "risk_level": "Low",
     "law_reference": "Model Tenancy Act 2021, s.13(1) (rent payable as agreed)",
     "safer_text": "Rent shall be paid monthly in advance, and any revision takes effect only from the agreed date.",
+    "safer_text_kn": "ಬಾಡಿಗೆಯನ್ನು ಪ್ರತಿ ತಿಂಗಳು ಮುಂಚಿತವಾಗಿ ಕೊಡಬೇಕು; ಯಾವುದೇ ಪರಿಷ್ಕರಣೆ ಒಪ್ಪಿಕೊಂಡ ದಿನಾಂಕದಿಂದ ಮಾತ್ರ ಜಾರಿಗೆ ಬರುತ್ತದೆ.",
+    "safer_text_hi": "किराया हर महीने पहले से देना होगा; कोई भी बदलाव सिर्फ़ तय तारीख़ से लागू होगा।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -532,10 +724,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall pay the monthly society maintenance charges in addition to the rent.",
     "plain_meaning": "Besides rent, you pay the apartment society's monthly maintenance bill.",
+    "plain_meaning_kn": "ಬಾಡಿಗೆಯ ಜೊತೆಗೆ, ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ಸೊಸೈಟಿಯ ತಿಂಗಳ ನಿರ್ವಹಣಾ ಬಿಲ್‌ನ್ನೂ ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "किराए के अलावा, आप अपार्टमेंट सोसाइटी का हर महीने का मेंटेनेंस बिल भी देते हैं।",
     "why_risky": "When rent is quoted inclusive, adding society charges is a hidden rent rise.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Society maintenance charges shall be paid by the landlord, and the rent quoted shall be the full amount payable.",
+    "safer_text_kn": "ಸೊಸೈಟಿಯ ನಿರ್ವಹಣಾ ಶುಲ್ಕವನ್ನು ಮನೆಮಾಲೀಕರೇ ಪಾವತಿಸಬೇಕು, ಮತ್ತು ಹೇಳಿರುವ ಬಾಡಿಗೆಯೇ ಪಾವತಿಸಬೇಕಾದ ಸಂಪೂರ್ಣ ಮೊತ್ತವಾಗಿರುತ್ತದೆ.",
+    "safer_text_hi": "सोसाइटी का मेंटेनेंस शुल्क मकान-मालिक देगा, और बताया गया किराया ही कुल देय रकम होगी।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -543,10 +739,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall pay all maintenance charges, including major and structural maintenance of the building.",
     "plain_meaning": "You pay for building upkeep, including major structural work.",
+    "plain_meaning_kn": "ದೊಡ್ಡ ರಚನಾತ್ಮಕ ಕೆಲಸಗಳೂ ಸೇರಿದಂತೆ, ಕಟ್ಟಡದ ನಿರ್ವಹಣೆಯ ಖರ್ಚನ್ನು ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "इमारत की देखभाल का खर्च आप देते हैं, जिसमें बड़े ढांचे की मरम्मत भी शामिल है।",
     "why_risky": "Structural maintenance is the owner's cost and can be very large.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord bound to keep premises in good repair)",
     "safer_text": "The landlord pays all structural and building maintenance; the tenant pays only routine day-to-day upkeep of the flat.",
+    "safer_text_kn": "ಕಟ್ಟಡದ ರಚನೆ ಮತ್ತು ಕಟ್ಟಡದ ನಿರ್ವಹಣೆಯ ಎಲ್ಲ ಖರ್ಚನ್ನೂ ಮನೆಮಾಲೀಕರು ಪಾವತಿಸುತ್ತಾರೆ; ಬಾಡಿಗೆದಾರರು ಫ್ಲಾಟ್‌ನ ದಿನನಿತ್ಯದ ಸಾಮಾನ್ಯ ಆರೈಕೆಗೆ ಮಾತ್ರ ಪಾವತಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "इमारत के ढांचे और इमारत के मेंटेनेंस का सारा खर्च मकान-मालिक देगा; किराएदार सिर्फ फ्लैट की रोज़मर्रा की देखभाल का खर्च देगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -554,10 +754,14 @@
     "category": "maintenance",
     "risky_text": "Any increase in society maintenance charges during the tenancy shall be paid by the tenant.",
     "plain_meaning": "If the society raises its fee, you pay the extra.",
+    "plain_meaning_kn": "ಸೊಸೈಟಿ ಶುಲ್ಕವನ್ನು ಹೆಚ್ಚಿಸಿದರೆ, ಹೆಚ್ಚುವರಿ ಹಣವನ್ನು ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "अगर सोसाइटी अपना शुल्क बढ़ाती है, तो बढ़ी हुई रकम आप देते हैं।",
     "why_risky": "The tenant then carries a cost that changes without his control.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Increases in society maintenance charges are the landlord's liability for the term of the agreement.",
+    "safer_text_kn": "ಒಪ್ಪಂದದ ಅವಧಿಯಲ್ಲಿ ಸೊಸೈಟಿಯ ನಿರ್ವಹಣಾ ಶುಲ್ಕ ಹೆಚ್ಚಾದರೆ, ಅದರ ಖರ್ಚನ್ನು ಮನೆಮಾಲೀಕರೇ ಭರಿಸಬೇಕು.",
+    "safer_text_hi": "समझौते की अवधि में सोसाइटी का मेंटेनेंस शुल्क बढ़ता है, तो उसका खर्च मकान-मालिक उठाएगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -565,10 +769,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall maintain the garden, terrace and common areas of the building.",
     "plain_meaning": "You look after the garden and shared areas of the building.",
+    "plain_meaning_kn": "ಕಟ್ಟಡದ ತೋಟ ಮತ್ತು ಎಲ್ಲರೂ ಬಳಸುವ ಜಾಗಗಳನ್ನು ನೀವು ನೋಡಿಕೊಳ್ಳುತ್ತೀರಿ.",
+    "plain_meaning_hi": "इमारत के बगीचे और सबके इस्तेमाल वाली जगहों की देखभाल आप करते हैं।",
     "why_risky": "Common-area upkeep belongs to the owner or society, not one tenant.",
     "risk_level": "Low",
     "law_reference": "Model Tenancy Act 2021, s.15(2) (common facilities as agreed)",
     "safer_text": "Common areas are maintained by the landlord or society, and the tenant keeps only the rented flat.",
+    "safer_text_kn": "ಎಲ್ಲರೂ ಬಳಸುವ ಜಾಗಗಳನ್ನು ಮನೆಮಾಲೀಕರು ಅಥವಾ ಸೊಸೈಟಿ ನೋಡಿಕೊಳ್ಳುತ್ತಾರೆ, ಮತ್ತು ಬಾಡಿಗೆದಾರರು ಬಾಡಿಗೆಗೆ ಪಡೆದ ಫ್ಲಾಟ್‌ನ್ನಷ್ಟೇ ನೋಡಿಕೊಳ್ಳುತ್ತಾರೆ.",
+    "safer_text_hi": "सबके इस्तेमाल वाली जगहों की देखभाल मकान-मालिक या सोसाइटी करेगी, और किराएदार सिर्फ किराए पर लिए गए फ्लैट की देखभाल करेगा।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -576,10 +784,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall bear the cost of replacing water pumps, motors, and other common equipment when they fail.",
     "plain_meaning": "If the building's pump or motor breaks, you pay to replace it.",
+    "plain_meaning_kn": "ಕಟ್ಟಡದ ಪಂಪ್ ಅಥವಾ ಮೋಟಾರ್ ಕೆಟ್ಟರೆ, ಅದನ್ನು ಬದಲಾಯಿಸುವ ಖರ್ಚನ್ನು ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "अगर इमारत का पंप या मोटर खराब हो जाए, तो उसे बदलने का खर्च आप देते हैं।",
     "why_risky": "Equipment shared by the building is a capital cost of the owner.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47(1)",
     "safer_text": "Repair or replacement of common equipment is the landlord's cost.",
+    "safer_text_kn": "ಎಲ್ಲರೂ ಬಳಸುವ ಉಪಕರಣಗಳ ದುರಸ್ತಿ ಅಥವಾ ಬದಲಾವಣೆಯ ಖರ್ಚನ್ನು ಮನೆಮಾಲೀಕರು ಪಾವತಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "सबके इस्तेमाल के उपकरणों की मरम्मत या उन्हें बदलने का खर्च मकान-मालिक देगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -587,10 +799,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall pay for annual servicing of the air conditioners, geysers and other fittings in the flat.",
     "plain_meaning": "You pay to service the appliances that came with the flat.",
+    "plain_meaning_kn": "ಫ್ಲಾಟ್ ಜೊತೆಗೆ ನೀಡಿದ ಉಪಕರಣಗಳ ಸರ್ವಿಸ್ ಖರ್ಚನ್ನು ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "फ्लैट के साथ मिले उपकरणों की सर्विस का खर्च आप देते हैं।",
     "why_risky": "Servicing landlord-owned appliances is upkeep that the owner should bear.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "The landlord services and maintains the appliances provided; the tenant reports faults promptly.",
+    "safer_text_kn": "ಮನೆಮಾಲೀಕರು ನೀಡಿದ ಉಪಕರಣಗಳ ಸರ್ವಿಸ್ ಮತ್ತು ನಿರ್ವಹಣೆಯನ್ನು ಮಾಡಿಸುತ್ತಾರೆ; ಬಾಡಿಗೆದಾರರು ಸಮಸ್ಯೆ ಕಂಡುಬಂದರೆ ತಕ್ಷಣ ತಿಳಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "मकान-मालिक दिए गए उपकरणों की सर्विस और देखभाल करेगा; किराएदार कोई खराबी होने पर तुरंत बताएगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -598,10 +814,14 @@
     "category": "maintenance",
     "risky_text": "If the flat is not maintained to the landlord's satisfaction, the landlord may arrange maintenance and deduct the cost from the deposit.",
     "plain_meaning": "If the landlord is not satisfied with your upkeep, he can charge your deposit.",
+    "plain_meaning_kn": "ನೀವು ಫ್ಲಾಟ್ ಅನ್ನು ಸರಿಯಾಗಿ ನೋಡಿಕೊಳ್ಳುತ್ತಿಲ್ಲ ಎಂದು ಮನೆಮಾಲೀಕರಿಗೆ ಅನಿಸಿದರೆ, ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ಹಣ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "plain_meaning_hi": "अगर मकान-मालिक को लगे कि आप फ्लैट की ठीक से देखभाल नहीं कर रहे हैं, तो वह आपकी जमा रकम से पैसे काट सकता है।",
     "why_risky": "A subjective standard lets the landlord charge for ordinary living conditions.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.15(3) (deduction only for agreed repairs)",
     "safer_text": "Maintenance costs may be deducted only for repairs agreed in writing and supported by invoices.",
+    "safer_text_kn": "ಬರಹದಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡಿರುವ ಮತ್ತು ಬಿಲ್‌ಗಳಿಂದ ಸಾಬೀತಾಗಿರುವ ದುರಸ್ತಿ ಖರ್ಚುಗಳನ್ನಷ್ಟೇ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "सिर्फ उन मरम्मत खर्चों की रकम काटी जा सकती है जिन पर लिखित में सहमति हुई हो और जिनके बिल हों।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -609,10 +829,14 @@
     "category": "maintenance",
     "risky_text": "The tenant shall pay a monthly maintenance fee of Rs. 3,000 directly to the landlord, over and above the society charges.",
     "plain_meaning": "You pay the landlord an extra monthly fee on top of the society bill.",
+    "plain_meaning_kn": "ಸೊಸೈಟಿಯ ಬಿಲ್ ಜೊತೆಗೆ, ಪ್ರತಿ ತಿಂಗಳು ಮನೆಮಾಲೀಕರಿಗೆ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕವನ್ನೂ ನೀವು ಪಾವತಿಸುತ್ತೀರಿ.",
+    "plain_meaning_hi": "सोसाइटी के बिल के ऊपर, हर महीने मकान-मालिक को अलग से अतिरिक्त रकम आप देते हैं।",
     "why_risky": "A second maintenance fee with no defined service is an extra charge on the tenant.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "No separate maintenance fee applies; any such charge is included in the rent.",
+    "safer_text_kn": "ಪ್ರತ್ಯೇಕ ನಿರ್ವಹಣಾ ಶುಲ್ಕ ಇರುವುದಿಲ್ಲ; ಅಂತಹ ಯಾವುದೇ ಶುಲ್ಕ ಬಾಡಿಗೆಯಲ್ಲೇ ಸೇರಿರುತ್ತದೆ.",
+    "safer_text_hi": "अलग से कोई मेंटेनेंस शुल्क नहीं लगेगा; ऐसा कोई भी शुल्क किराए में शामिल होगा।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -620,10 +844,14 @@
     "category": "repairs",
     "risky_text": "The tenant shall bear the cost of all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
     "plain_meaning": "You pay for every repair, even major structural and plumbing work.",
+    "plain_meaning_kn": "ಕಟ್ಟಡದ ಮುಖ್ಯ ಭಾಗಗಳು ಮತ್ತು ಪೈಪ್‌ಗಳ ದೊಡ್ಡ ದುರಸ್ತಿ ಸೇರಿದಂತೆ, ಪ್ರತಿಯೊಂದು ದುರಸ್ತಿಯ ಖರ್ಚನ್ನೂ ನೀವೇ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "हर मरम्मत का खर्च आपको देना होगा, यहाँ तक कि इमारत के ढाँचे और पाइपों की बड़ी मरम्मत का भी।",
     "why_risky": "Major repairs can cost more than months of rent and are the owner's duty by law.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in good and tenantable repair)",
     "safer_text": "The landlord carries out structural, waterproofing and major plumbing and electrical repairs; the tenant does minor day-to-day repairs.",
+    "safer_text_kn": "ಕಟ್ಟಡದ ಮುಖ್ಯ ಭಾಗಗಳು, ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್, ಪೈಪ್‌ಗಳು ಮತ್ತು ವಿದ್ಯುತ್‌ನ ದೊಡ್ಡ ದುರಸ್ತಿಗಳನ್ನು ಮನೆ ಮಾಲೀಕರು ಮಾಡಿಸುತ್ತಾರೆ; ದಿನನಿತ್ಯದ ಸಣ್ಣಪುಟ್ಟ ದುರಸ್ತಿಗಳನ್ನು ಬಾಡಿಗೆದಾರರು ಮಾಡುತ್ತಾರೆ.",
+    "safer_text_hi": "इमारत के ढाँचे, वॉटरप्रूफिंग, पाइप और बिजली की बड़ी मरम्मत मकान मालिक करवाते हैं; रोज़मर्रा की छोटी-मोटी मरम्मत किराएदार करता है।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -631,10 +859,14 @@
     "category": "repairs",
     "risky_text": "Any repair costing up to Rs. 10,000 shall be done by the tenant without reimbursement.",
     "plain_meaning": "You pay for any repair under ten thousand rupees and get nothing back.",
+    "plain_meaning_kn": "ten thousand rupees ಗಿಂತ ಕಡಿಮೆ ಖರ್ಚಿನ ಯಾವುದೇ ದುರಸ್ತಿಯನ್ನು ನೀವೇ ಮಾಡಿಸಬೇಕು, ಅದಕ್ಕೆ ಕೊಟ್ಟ ಹಣವೂ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "ten thousand rupees से कम खर्च वाली किसी भी मरम्मत का पैसा आपको देना होगा और वह वापस भी नहीं मिलेगा।",
     "why_risky": "A high threshold pushes most real repairs onto the tenant.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.48 and Schedule V Part B (tenant's day-to-day repairs)",
     "safer_text": "The tenant pays for minor day-to-day repairs up to Rs. 1,000 each; larger repairs are the landlord's cost.",
+    "safer_text_kn": "ಪ್ರತಿ ಸಣ್ಣ ದಿನನಿತ್ಯದ ದುರಸ್ತಿಗೆ ಬಾಡಿಗೆದಾರರು Rs. 1,000 ವರೆಗೆ ಕೊಡುತ್ತಾರೆ; ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಖರ್ಚಿನ ದುರಸ್ತಿಗಳನ್ನು ಮನೆ ಮಾಲೀಕರು ಮಾಡಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "रोज़मर्रा की हर छोटी मरम्मत के लिए किराएदार Rs. 1,000 तक देता है; इससे बड़ी मरम्मत का खर्च मकान मालिक उठाते हैं।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -642,10 +874,14 @@
     "category": "repairs",
     "risky_text": "The tenant shall not carry out any repair without the landlord's prior written permission, even for urgent leaks.",
     "plain_meaning": "You cannot fix even an urgent leak without written permission first.",
+    "plain_meaning_kn": "ತುರ್ತಾಗಿ ಸೋರುತ್ತಿದ್ದರೂ, ಮೊದಲು ಬರವಣಿಗೆಯಲ್ಲಿ ಅನುಮತಿ ಪಡೆಯದೆ ನೀವು ಅದನ್ನು ಸರಿಪಡಿಸುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "तुरंत ठीक करने की ज़रूरत हो, तब भी पहले लिखित अनुमति लिए बिना आप रिसाव ठीक नहीं कर सकते।",
     "why_risky": "Waiting for permission in an emergency can cause more damage and disputes.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.47(2) (tenant may repair after notice and deduct cost)",
     "safer_text": "The tenant may carry out urgent repairs after informing the landlord, and recover reasonable costs from the rent.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರಿಗೆ ತಿಳಿಸಿದ ನಂತರ ಬಾಡಿಗೆದಾರರು ತುರ್ತು ದುರಸ್ತಿ ಮಾಡಿಸಬಹುದು ಮತ್ತು ಅದರ ಸಮಂಜಸ ಖರ್ಚನ್ನು ಬಾಡಿಗೆಯಿಂದ ವಾಪಸ್ ಪಡೆಯಬಹುದು.",
+    "safer_text_hi": "मकान मालिक को बताने के बाद किराएदार ज़रूरी मरम्मत करवा सकता है और उसका उचित खर्च किराए से वापस ले सकता है।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -653,10 +889,14 @@
     "category": "repairs",
     "risky_text": "If the landlord fails to repair, the tenant may not deduct the cost from rent and must recover it separately.",
     "plain_meaning": "Even if the landlord ignores repairs, you cannot take the cost from your rent.",
+    "plain_meaning_kn": "ಮನೆ ಮಾಲೀಕರು ದುರಸ್ತಿ ಮಾಡದೆ ಇದ್ದರೂ, ಅದರ ಖರ್ಚನ್ನು ಬಾಡಿಗೆಯಿಂದ ಕಡಿತಗೊಳಿಸುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "मकान मालिक मरम्मत को नज़रअंदाज़ करें, तब भी आप उसका खर्च किराए से नहीं घटा सकते।",
     "why_risky": "This removes the main practical remedy a tenant has to get repairs done.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.47(2); Model Tenancy Act 2021, s.15(4) (deduction from rent)",
     "safer_text": "If the landlord does not repair after written notice, the tenant may repair and deduct the cost from the next rent.",
+    "safer_text_kn": "ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸಿದ ನಂತರವೂ ಮನೆ ಮಾಲೀಕರು ದುರಸ್ತಿ ಮಾಡಿಸದಿದ್ದರೆ, ಬಾಡಿಗೆದಾರರು ಅದನ್ನು ಮಾಡಿಸಿ ಅದರ ಖರ್ಚನ್ನು ಮುಂದಿನ ಬಾಡಿಗೆಯಿಂದ ಕಡಿತಗೊಳಿಸಬಹುದು.",
+    "safer_text_hi": "लिखित सूचना देने के बाद भी मकान मालिक मरम्मत न करवाएँ, तो किराएदार मरम्मत करवा सकता है और उसका खर्च अगले महीने के किराए से घटा सकता है।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -664,10 +904,14 @@
     "category": "repairs",
     "risky_text": "The tenant shall replace old fittings such as taps, fans and lights with new ones of the same brand at handover.",
     "plain_meaning": "You must replace worn-out fittings with new ones when you leave.",
+    "plain_meaning_kn": "ಮನೆ ಬಿಡುವಾಗ ಹಳೆಯದಾಗಿ ಸವೆದ ಫಿಟ್ಟಿಂಗ್‌ಗಳ ಬದಲು ಹೊಸದನ್ನು ಹಾಕಬೇಕು.",
+    "plain_meaning_hi": "घर छोड़ते समय घिसी हुई फिटिंग्स की जगह नई फिटिंग्स लगानी होंगी।",
     "why_risky": "Replacing worn fittings is maintenance for the owner, not damage by the tenant.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "The tenant returns the fittings in the condition received, fair wear and tear excepted.",
+    "safer_text_kn": "ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತವನ್ನು ಹೊರತುಪಡಿಸಿ, ಪಡೆದಿದ್ದ ಅದೇ ಸ್ಥಿತಿಯಲ್ಲಿ ಬಾಡಿಗೆದಾರರು ಫಿಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹಿಂದಿರುಗಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "सामान्य इस्तेमाल से होने वाली टूट-फूट को छोड़कर, किराएदार फिटिंग्स उसी हालत में लौटाता है जिस हालत में उन्हें लिया था।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -675,10 +919,14 @@
     "category": "repairs",
     "risky_text": "Damage caused by water leakage from the floor above shall be repaired by the tenant.",
     "plain_meaning": "If water leaks in from the flat above, you pay for the repairs.",
+    "plain_meaning_kn": "ಮೇಲಿನ ಫ್ಲಾಟ್‌ನಿಂದ ನೀರು ಸೋರಿ ಬಂದರೂ, ದುರಸ್ತಿ ಖರ್ಚನ್ನು ನೀವೇ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "ऊपर वाले फ्लैट से पानी रिसकर आए, तब भी मरम्मत का खर्च आपको देना होगा।",
     "why_risky": "Leakage from another flat is a building fault, not the tenant's responsibility.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.47(1)",
     "safer_text": "The landlord attends to leakage and building defects; the tenant reports them in writing.",
+    "safer_text_kn": "ನೀರು ಸೋರುವಿಕೆ ಮತ್ತು ಕಟ್ಟಡದ ದೋಷಗಳನ್ನು ಮನೆ ಮಾಲೀಕರು ಸರಿಪಡಿಸುತ್ತಾರೆ; ಬಾಡಿಗೆದಾರರು ಅವುಗಳ ಬಗ್ಗೆ ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "मकान मालिक पानी के रिसाव और इमारत की कमियों को ठीक करवाते हैं; किराएदार इसकी जानकारी लिखित में देता है।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -686,10 +934,14 @@
     "category": "repairs",
     "risky_text": "The tenant shall pay for repairs of any appliance in the flat, including the refrigerator and washing machine provided by the landlord.",
     "plain_meaning": "You fix the landlord's fridge and washing machine at your cost.",
+    "plain_meaning_kn": "ಮನೆ ಮಾಲೀಕರು ಕೊಟ್ಟ ಫ್ರಿಜ್ ಮತ್ತು ವಾಷಿಂಗ್ ಮಷೀನ್‌ಗಳನ್ನು ನಿಮ್ಮ ಖರ್ಚಿನಲ್ಲಿ ಸರಿಪಡಿಸಬೇಕು.",
+    "plain_meaning_hi": "मकान मालिक के दिए फ्रिज और वॉशिंग मशीन को अपने खर्च पर ठीक करवाना होगा।",
     "why_risky": "Appliances given with the flat are the owner's property and upkeep.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "The landlord repairs or replaces provided appliances that fail through normal use.",
+    "safer_text_kn": "ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಮನೆ ಮಾಲೀಕರು ಒದಗಿಸಿದ ಉಪಕರಣಗಳು ಕೆಟ್ಟರೆ, ಮನೆ ಮಾಲೀಕರು ಅವನ್ನು ಸರಿಪಡಿಸುತ್ತಾರೆ ಅಥವಾ ಬದಲಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "सामान्य इस्तेमाल से मकान मालिक के दिए उपकरण खराब हों, तो मकान मालिक उन्हें ठीक करवाते हैं या बदलते हैं।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -697,10 +949,14 @@
     "category": "repairs",
     "risky_text": "The tenant shall deposit a repair fund of Rs. 20,000 at the start of the tenancy, to be used at the landlord's discretion.",
     "plain_meaning": "You pay a repair fund up front and the landlord decides how to spend it.",
+    "plain_meaning_kn": "ದುರಸ್ತಿ ನಿಧಿಗೆ ಮೊದಲೇ ಹಣ ಕೊಡಬೇಕು, ಅದನ್ನು ಹೇಗೆ ಖರ್ಚು ಮಾಡಬೇಕೆಂದು ಮನೆ ಮಾಲೀಕರು ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+    "plain_meaning_hi": "मरम्मत के लिए पहले से पैसा देना होगा और उसे कैसे खर्च करना है, यह मकान मालिक तय करेंगे।",
     "why_risky": "An extra fund with no accounting is a second deposit in disguise.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.16(2)",
     "safer_text": "No repair fund applies; repairs are paid for by the party responsible under the agreement, with receipts.",
+    "safer_text_kn": "ದುರಸ್ತಿ ನಿಧಿ ಇರುವುದಿಲ್ಲ; ಒಪ್ಪಂದದ ಪ್ರಕಾರ ಯಾರ ಜವಾಬ್ದಾರಿಯಿದೆಯೋ ಅವರೇ ರಸೀದಿಗಳೊಂದಿಗೆ ದುರಸ್ತಿ ಖರ್ಚು ಕೊಡುತ್ತಾರೆ.",
+    "safer_text_hi": "मरम्मत के लिए कोई अलग पैसा नहीं लिया जाएगा; समझौते के मुताबिक जिसकी ज़िम्मेदारी होगी, वही रसीदों के साथ मरम्मत का खर्च देगा।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -708,10 +964,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord or his agent may enter the flat at any time without notice to inspect it or to show it to prospective tenants or buyers.",
     "plain_meaning": "The landlord can walk in whenever he likes, even to show the flat to others.",
+    "plain_meaning_kn": "ಮಾಲೀಕರು ತಮಗೆ ಬೇಕಾದಾಗಲೆಲ್ಲಾ, ಫ್ಲಾಟ್ ಅನ್ನು ಇತರರಿಗೆ ತೋರಿಸಲು ಕೂಡ ಒಳಗೆ ಬರಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक जब चाहे अंदर आ सकता है, दूसरों को फ्लैट दिखाने के लिए भी।",
     "why_risky": "No-notice entry removes the tenant's privacy and quiet enjoyment of his home.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.17(1) (entry after 24 hours written notice)",
     "safer_text": "The landlord may enter only after 24 hours written notice, at a reasonable time, except in an emergency.",
+    "safer_text_kn": "ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಹೊರತುಪಡಿಸಿ, 24 ಗಂಟೆಗಳ ಮುಂಚಿತ ಲಿಖಿತ ಸೂಚನೆ ನೀಡಿ, ಸೂಕ್ತ ಸಮಯದಲ್ಲಷ್ಟೇ ಮಾಲೀಕರು ಒಳಗೆ ಬರಬಹುದು.",
+    "safer_text_hi": "आपात स्थिति को छोड़कर, मकान मालिक 24 घंटे पहले लिखित सूचना देकर और सही समय पर ही अंदर आ सकता है।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -719,10 +979,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord shall keep a set of keys to the flat and may use it whenever necessary.",
     "plain_meaning": "The landlord keeps your keys and can use them any time he thinks it is needed.",
+    "plain_meaning_kn": "ಮಾಲೀಕರು ನಿಮ್ಮ ಕೀಲಿಗಳನ್ನು ತಮ್ಮ ಬಳಿ ಇಟ್ಟುಕೊಂಡು, ಅಗತ್ಯವೆಂದು ಅನಿಸಿದಾಗ ಯಾವಾಗ ಬೇಕಾದರೂ ಬಳಸಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक आपकी चाबियाँ अपने पास रखता है और ज़रूरत समझने पर कभी भी उनका इस्तेमाल कर सकता है।",
     "why_risky": "Keeping keys allows entry without the tenant's knowledge or consent.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.17",
     "safer_text": "The tenant holds all keys; the landlord may keep a spare only with written consent and use it only in an emergency.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರ ಬಳಿ ಎಲ್ಲ ಕೀಲಿಗಳೂ ಇರುತ್ತವೆ; ಲಿಖಿತ ಒಪ್ಪಿಗೆ ಇದ್ದರೆ ಮಾತ್ರ ಮಾಲೀಕರು ಒಂದು ಹೆಚ್ಚುವರಿ ಕೀಲಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಬಹುದು ಮತ್ತು ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಮಾತ್ರ ಬಳಸಬಹುದು.",
+    "safer_text_hi": "सभी चाबियाँ किरायेदार के पास रहेंगी; मकान मालिक लिखित सहमति से ही एक अतिरिक्त चाबी रख सकता है और उसका इस्तेमाल सिर्फ़ आपात स्थिति में कर सकता है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -730,10 +994,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord may conduct inspections every week to check that the flat is being maintained properly.",
     "plain_meaning": "The landlord inspects your home every week.",
+    "plain_meaning_kn": "ಮಾಲೀಕರು ಪ್ರತಿ ವಾರ ನಿಮ್ಮ ಮನೆ ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+    "plain_meaning_hi": "मकान मालिक हर हफ़्ते आपके घर की जाँच करता है।",
     "why_risky": "Weekly inspections disturb the tenant and are used to justify deductions later.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.17(1)(b) (inspection after notice)",
     "safer_text": "The landlord may inspect the flat twice a year, with 24 hours notice, at a time agreed with the tenant.",
+    "safer_text_kn": "ಮಾಲೀಕರು ವರ್ಷಕ್ಕೆ ಎರಡು ಬಾರಿ, 24 ಗಂಟೆಗಳ ಮುಂಚಿತ ಸೂಚನೆ ನೀಡಿ, ಬಾಡಿಗೆದಾರರ ಜೊತೆ ಒಪ್ಪಿಕೊಂಡ ಸಮಯದಲ್ಲಿ ಫ್ಲಾಟ್ ಪರಿಶೀಲಿಸಬಹುದು.",
+    "safer_text_hi": "मकान मालिक साल में दो बार, 24 घंटे पहले सूचना देकर, किरायेदार के साथ तय किए गए समय पर फ्लैट की जाँच कर सकता है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -741,10 +1009,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord may enter the flat during the tenant's absence and move or remove furniture provided by him.",
     "plain_meaning": "The landlord can come in while you are out and take away the furniture.",
+    "plain_meaning_kn": "ನೀವು ಹೊರಗೆ ಹೋದಾಗ ಮಾಲೀಕರು ಒಳಗೆ ಬಂದು ಪೀಠೋಪಕರಣಗಳನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗಬಹುದು.",
+    "plain_meaning_hi": "आपके बाहर होने पर मकान मालिक अंदर आकर फर्नीचर ले जा सकता है।",
     "why_risky": "Entry without the tenant present creates disputes over missing items and damage.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.17(2) (no entry before sunrise or after sunset)",
     "safer_text": "Entry takes place only when the tenant or his representative is present, at a time agreed in writing.",
+    "safer_text_kn": "ಬಾಡಿಗೆದಾರರು ಅಥವಾ ಅವರ ಪ್ರತಿನಿಧಿ ಹಾಜರಿರುವಾಗ ಮಾತ್ರ ಒಳಗೆ ಬರಬಹುದು; ಸಮಯವನ್ನು ಲಿಖಿತವಾಗಿ ಒಪ್ಪಿಕೊಂಡಿರಬೇಕು.",
+    "safer_text_hi": "अंदर आना तभी होगा जब किरायेदार या उनका प्रतिनिधि मौजूद हो, और समय लिखित रूप से तय किया गया हो।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -752,10 +1024,14 @@
     "category": "landlord-entry",
     "risky_text": "The tenant shall keep the flat open for inspection by the landlord's agents between 9 am and 9 pm on any day.",
     "plain_meaning": "Your flat must be open to the landlord's agents all day, every day.",
+    "plain_meaning_kn": "ನಿಮ್ಮ ಫ್ಲಾಟ್ ಪ್ರತಿದಿನ, ಇಡೀ ದಿನ ಮಾಲೀಕರ ಏಜೆಂಟ್‌ಗಳಿಗಾಗಿ ತೆರೆದಿರಬೇಕು.",
+    "plain_meaning_hi": "आपका फ्लैट हर दिन, पूरे दिन मकान मालिक के एजेंटों के लिए खुला रहना चाहिए।",
     "why_risky": "An open-door rule gives the landlord and strangers constant access.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.17",
     "safer_text": "Visits are by appointment with 24 hours notice, and the tenant may refuse a time that does not suit.",
+    "safer_text_kn": "24 ಗಂಟೆಗಳ ಮುಂಚಿತ ಸೂಚನೆ ನೀಡಿ, ಸಮಯ ನಿಗದಿಪಡಿಸಿ ಮಾತ್ರ ಭೇಟಿಗೆ ಬರಬಹುದು; ತಮಗೆ ಸರಿಹೊಂದದ ಸಮಯವನ್ನು ಬಾಡಿಗೆದಾರರು ನಿರಾಕರಿಸಬಹುದು.",
+    "safer_text_hi": "मुलाक़ात 24 घंटे पहले सूचना देकर और समय तय करके ही होगी; किरायेदार ऐसे समय से मना कर सकता है जो उसके लिए ठीक न हो।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -763,10 +1039,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord may enter the flat at any time in the last two months of the tenancy to show it to new tenants.",
     "plain_meaning": "In your last two months, the landlord can bring strangers in whenever he wants.",
+    "plain_meaning_kn": "ನಿಮ್ಮ ಕೊನೆಯ ಎರಡು ತಿಂಗಳುಗಳಲ್ಲಿ, ಮಾಲೀಕರು ತಮಗೆ ಬೇಕಾದಾಗಲೆಲ್ಲಾ ಅಪರಿಚಿತರನ್ನು ಕರೆದುಕೊಂಡು ಬರಬಹುದು.",
+    "plain_meaning_hi": "आख़िरी दो महीनों में मकान मालिक जब चाहे अजनबियों को ला सकता है।",
     "why_risky": "Constant showings during the notice period disturb the tenant and his belongings.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.17(1)(c) (reasonable cause, with notice)",
     "safer_text": "Showings take place with 24 hours notice, at agreed times, and no more than twice a week.",
+    "safer_text_kn": "ಫ್ಲಾಟ್ ತೋರಿಸಲು 24 ಗಂಟೆಗಳ ಮುಂಚಿತ ಸೂಚನೆ ನೀಡಿ, ಒಪ್ಪಿಕೊಂಡ ಸಮಯದಲ್ಲಿ ಮಾತ್ರ ಬರಬಹುದು ಮತ್ತು ವಾರಕ್ಕೆ ಎರಡು ಬಾರಿಗಿಂತ ಹೆಚ್ಚು ಬರಬಾರದು.",
+    "safer_text_hi": "फ्लैट दिखाने के लिए 24 घंटे पहले सूचना देकर, तय किए गए समय पर ही आया जा सकता है और हफ़्ते में दो बार से ज़्यादा नहीं।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -774,10 +1054,14 @@
     "category": "landlord-entry",
     "risky_text": "The landlord may enter without notice if he suspects the tenant is breaching any term of the agreement.",
     "plain_meaning": "If the landlord suspects a breach, he can come in without telling you.",
+    "plain_meaning_kn": "ಮಾಲೀಕರಿಗೆ ನಿಯಮ ಉಲ್ಲಂಘನೆಯಾಗಿದೆ ಎಂದು ಅನುಮಾನ ಬಂದರೆ, ನಿಮಗೆ ತಿಳಿಸದೆ ಒಳಗೆ ಬರಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक को नियम तोड़ने का शक हो, तो वह आपको बताए बिना अंदर आ सकता है।",
     "why_risky": "A suspicion is not an emergency, and this clause gives the landlord an open door.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.17 (notice required except in emergencies)",
     "safer_text": "Entry without notice is allowed only in a genuine emergency such as fire, flood or gas leak.",
+    "safer_text_kn": "ಬೆಂಕಿ, ಪ್ರವಾಹ ಅಥವಾ ಗ್ಯಾಸ್ ಸೋರಿಕೆಯಂತಹ ನಿಜವಾದ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಮಾತ್ರ ಮುಂಚಿತ ಸೂಚನೆ ಇಲ್ಲದೆ ಒಳಗೆ ಬರಬಹುದು.",
+    "safer_text_hi": "बिना सूचना अंदर आना सिर्फ़ आग, बाढ़ या गैस लीक जैसी असली आपात स्थिति में ही हो सकता है।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -785,10 +1069,14 @@
     "category": "landlord-entry",
     "risky_text": "The tenant shall not change the locks or add a security door without the landlord's consent, and any new lock must give the landlord a key.",
     "plain_meaning": "You cannot secure your own home without handing the landlord a key.",
+    "plain_meaning_kn": "ಮಾಲೀಕರಿಗೆ ಒಂದು ಕೀಲಿ ಕೊಡದೆ ನಿಮ್ಮ ಮನೆಯನ್ನು ನೀವು ಸುರಕ್ಷಿತವಾಗಿ ಬೀಗ ಹಾಕುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "मकान मालिक को चाबी दिए बिना आप अपने घर को सुरक्षित रखने के लिए ताला नहीं लगा सकते।",
     "why_risky": "This preserves the landlord's uncontrolled access to the tenant's home.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "The tenant may fit an additional lock with the landlord's consent and keep the only key during the tenancy.",
+    "safer_text_kn": "ಮಾಲೀಕರ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ಬಾಡಿಗೆದಾರರು ಹೆಚ್ಚುವರಿ ಬೀಗ ಹಾಕಬಹುದು ಮತ್ತು ಬಾಡಿಗೆ ಅವಧಿಯಲ್ಲಿ ಅದರ ಏಕೈಕ ಕೀಲಿಯನ್ನು ತಮ್ಮ ಬಳಿ ಇಟ್ಟುಕೊಳ್ಳಬಹುದು.",
+    "safer_text_hi": "किरायेदार मकान मालिक की सहमति से एक अतिरिक्त ताला लगा सकता है और किराये के दौरान उसकी इकलौती चाबी अपने पास रख सकता है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -796,10 +1084,14 @@
     "category": "subletting",
     "risky_text": "The tenant shall not sublet the flat or any part of it, or take in any paying guest, without the landlord's prior written consent.",
     "plain_meaning": "You need the landlord's written permission to sublet or take a paying guest.",
+    "plain_meaning_kn": "ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡಲು ಅಥವಾ ಪೇಯಿಂಗ್ ಗೆಸ್ಟ್ ಇರಿಸಿಕೊಳ್ಳಲು ಮನೆ ಮಾಲೀಕರಿಂದ ಬರವಣಿಗೆಯ ಅನುಮತಿ ಬೇಕು.",
+    "plain_meaning_hi": "किसी और को किराये पर देने या पेइंग गेस्ट रखने के लिए मकान मालिक की लिखित अनुमति चाहिए।",
     "why_risky": "This is the normal rule in law, but the risk is that consent may be refused without reason.",
     "risk_level": "Low",
     "law_reference": "Karnataka Rent Act 1999, s.32(2) (no subletting without written consent); Model Tenancy Act 2021, s.7(1)",
     "safer_text": "The tenant may sublet part of the flat with written consent, which shall not be refused without a reasonable ground.",
+    "safer_text_kn": "ಬರವಣಿಗೆಯ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ಬಾಡಿಗೆದಾರರು ಮನೆಯ ಒಂದು ಭಾಗವನ್ನು ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡಬಹುದು; ಅದಕ್ಕೆ ಸರಿಯಾದ ಕಾರಣವಿಲ್ಲದೆ ಒಪ್ಪಿಗೆ ನಿರಾಕರಿಸಬಾರದು.",
+    "safer_text_hi": "किरायेदार लिखित सहमति से फ्लैट का एक हिस्सा किराये पर दे सकता है; बिना किसी सही वजह के सहमति से मना नहीं किया जाएगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -807,10 +1099,14 @@
     "category": "subletting",
     "risky_text": "Any subletting, even with consent, shall attract an additional charge of 25% of the monthly rent.",
     "plain_meaning": "If you are allowed to sublet, you pay 25% extra rent for it.",
+    "plain_meaning_kn": "ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡಲು ಅನುಮತಿ ಸಿಕ್ಕರೆ, ಅದಕ್ಕಾಗಿ 25% ಹೆಚ್ಚುವರಿ ಬಾಡಿಗೆ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "अगर आपको किसी और को किराये पर देने की अनुमति मिलती है, तो इसके लिए 25% अतिरिक्त किराया देना होगा।",
     "why_risky": "An extra charge for consented subletting has no basis in law and prices out shared living.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.32(3) (no premium for consent to sublet)",
     "safer_text": "No extra charge applies for subletting carried out with the landlord's written consent.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರ ಬರವಣಿಗೆಯ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಟ್ಟರೆ ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "मकान मालिक की लिखित सहमति से किसी और को किराये पर देने पर कोई अतिरिक्त शुल्क नहीं लगेगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -818,10 +1114,14 @@
     "category": "subletting",
     "risky_text": "The tenant shall not share the flat with any person other than the persons named in this agreement, including family members who arrive later.",
     "plain_meaning": "Only the people named on the agreement may live in the flat, even your family.",
+    "plain_meaning_kn": "ಒಪ್ಪಂದದಲ್ಲಿ ಹೆಸರು ಇರುವವರು ಮಾತ್ರ ಮನೆಯಲ್ಲಿ ವಾಸಿಸಬಹುದು, ನಿಮ್ಮ ಕುಟುಂಬದವರೂ ಸೇರಿ.",
+    "plain_meaning_hi": "फ्लैट में सिर्फ़ वही लोग रह सकते हैं जिनके नाम समझौते में हैं, आपके परिवार वाले भी नहीं।",
     "why_risky": "A strict occupancy list can be used to evict tenants whose family situation changes.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.16 (tenant's duties, no occupancy cap)",
     "safer_text": "The named tenant may house immediate family, and other occupants require only written intimation.",
+    "safer_text_kn": "ಒಪ್ಪಂದದಲ್ಲಿ ಹೆಸರು ಇರುವ ಬಾಡಿಗೆದಾರರು ತಮ್ಮ ಹತ್ತಿರದ ಕುಟುಂಬದವರನ್ನು ಇರಿಸಿಕೊಳ್ಳಬಹುದು; ಇತರರು ವಾಸಿಸುವ ಬಗ್ಗೆ ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸಿದರೆ ಸಾಕು.",
+    "safer_text_hi": "समझौते में नाम वाला किरायेदार अपने करीबी परिवार वालों को रख सकता है; दूसरे लोगों के रहने की बात लिखित में बताना ही काफ़ी है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -829,10 +1129,14 @@
     "category": "subletting",
     "risky_text": "The landlord may terminate the tenancy immediately and forfeit the deposit if any guest stays more than three nights.",
     "plain_meaning": "A guest who stays four nights can cost you the flat and the deposit.",
+    "plain_meaning_kn": "ನಾಲ್ಕು ರಾತ್ರಿ ಉಳಿಯುವ ಅತಿಥಿಯಿಂದ ನೀವು ಮನೆ ಮತ್ತು ಠೇವಣಿ ಎರಡನ್ನೂ ಕಳೆದುಕೊಳ್ಳಬಹುದು.",
+    "plain_meaning_hi": "चार रात रुकने वाला मेहमान आपको फ्लैट और जमा रकम, दोनों गंवा सकता है।",
     "why_risky": "Treating a short family visit as subletting is disproportionate and unclear.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.21(2)(c) (eviction for parting with possession without consent)",
     "safer_text": "Guests may stay up to two weeks; longer stays need only written intimation to the landlord.",
+    "safer_text_kn": "ಅತಿಥಿಗಳು ಎರಡು ವಾರಗಳವರೆಗೆ ಉಳಿಯಬಹುದು; ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನ ಉಳಿಯುವುದಾದರೆ ಮನೆ ಮಾಲೀಕರಿಗೆ ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸಿದರೆ ಸಾಕು.",
+    "safer_text_hi": "मेहमान दो हफ़्ते तक रुक सकते हैं; इससे ज़्यादा रुकने पर मकान मालिक को लिखित में बताना ही काफ़ी है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -840,10 +1144,14 @@
     "category": "subletting",
     "risky_text": "The tenant may sublet the flat freely but shall remain responsible for rent and damage, and the landlord may refuse to refund the deposit if the subtenant causes damage.",
     "plain_meaning": "You can sublet, but you pay for any damage your subtenant causes.",
+    "plain_meaning_kn": "ನೀವು ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡಬಹುದು, ಆದರೆ ಅವರು ಮಾಡುವ ಯಾವುದೇ ಹಾನಿಗೆ ನೀವೇ ಹಣ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "आप किसी और को किराये पर दे सकते हैं, लेकिन उनके किए किसी भी नुकसान का पैसा आपको देना होगा।",
     "why_risky": "This is broadly fair, but a blanket deposit forfeiture for another person's damage is not.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "The tenant remains liable for rent and for damage caused by subtenants, limited to documented repair costs.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಮತ್ತು ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಟ್ಟವರು ಮಾಡಿದ ಹಾನಿಗೆ ಬಾಡಿಗೆದಾರರೇ ಹೊಣೆ; ಹಾನಿಯ ದುರಸ್ತಿ ವೆಚ್ಚದ ದಾಖಲೆಯಿರುವ ಮೊತ್ತದವರೆಗೆ ಮಾತ್ರ.",
+    "safer_text_hi": "किराये और किसी और को किराये पर दिए गए व्यक्ति से हुए नुकसान के लिए किरायेदार ज़िम्मेदार रहेगा; यह ज़िम्मेदारी मरम्मत के दर्ज किए गए खर्च तक ही होगी।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -851,10 +1159,14 @@
     "category": "subletting",
     "risky_text": "The landlord's consent to subletting may be withdrawn at any time, and the subtenant must leave within seven days.",
     "plain_meaning": "Permission to sublet can be cancelled at any time, and your subtenant must leave in a week.",
+    "plain_meaning_kn": "ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡುವ ಅನುಮತಿಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದು ಮಾಡಬಹುದು, ಮತ್ತು ಅವರು ಒಂದು ವಾರದೊಳಗೆ ಹೊರಹೋಗಬೇಕು.",
+    "plain_meaning_hi": "किसी और को किराये पर देने की अनुमति कभी भी रद्द की जा सकती है, और उस व्यक्ति को एक हफ़्ते में जाना होगा।",
     "why_risky": "Withdrawal without cause leaves the tenant and subtenant with no security.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Consent to sublet may be withdrawn only for a reasonable cause, with one month notice.",
+    "safer_text_kn": "ಸರಿಯಾದ ಕಾರಣವಿದ್ದಾಗ ಮಾತ್ರ ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡುವ ಒಪ್ಪಿಗೆಯನ್ನು ರದ್ದು ಮಾಡಬಹುದು; ಅದಕ್ಕೆ ಒಂದು ತಿಂಗಳ ಮುಂಚಿತ ನೋಟಿಸ್ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "किसी और को किराये पर देने की सहमति सिर्फ़ सही वजह होने पर ही वापस ली जा सकती है; इसके लिए एक महीने का नोटिस देना होगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -862,10 +1174,14 @@
     "category": "subletting",
     "risky_text": "The tenant shall pay a non-refundable subletting fee of Rs. 10,000 for each subtenant.",
     "plain_meaning": "You pay ten thousand rupees for each person you sublet to.",
+    "plain_meaning_kn": "ನೀವು ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡುವ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ten thousand rupees ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "जिस व्यक्ति को आप किराये पर देते हैं, उसके लिए आपको ten thousand rupees देने होंगे।",
     "why_risky": "A fee for consent to sublet is the kind of premium the Karnataka Act prohibits.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.32(3)",
     "safer_text": "No fee is payable for consent to sublet; consent is recorded in a simple written note.",
+    "safer_text_kn": "ಬೇರೆಯವರಿಗೆ ಬಾಡಿಗೆಗೆ ಕೊಡಲು ಒಪ್ಪಿಗೆ ಪಡೆಯಲು ಯಾವುದೇ ಶುಲ್ಕ ಕೊಡಬೇಕಿಲ್ಲ; ಒಪ್ಪಿಗೆಯನ್ನು ಸರಳವಾದ ಬರವಣಿಗೆಯ ಟಿಪ್ಪಣಿಯಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "किसी और को किराये पर देने की सहमति के लिए कोई शुल्क नहीं देना होगा; सहमति को एक साधारण लिखित नोट में दर्ज किया जाएगा।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -873,10 +1189,14 @@
     "category": "subletting",
     "risky_text": "The tenant shall not list the flat or any room in it on short-stay platforms such as Airbnb at any time.",
     "plain_meaning": "You may never list the flat or a room on short-stay sites.",
+    "plain_meaning_kn": "ನೀವು ಮನೆಯನ್ನು ಅಥವಾ ಒಂದು ಕೋಣೆಯನ್ನು ಕಡಿಮೆ ದಿನಗಳ ವಾಸಕ್ಕೆ ಬಾಡಿಗೆ ಕೊಡುವ ಸೈಟ್‌ಗಳಲ್ಲಿ ಎಂದಿಗೂ ಪಟ್ಟಿ ಮಾಡಬಾರದು.",
+    "plain_meaning_hi": "आप फ्लैट या किसी कमरे को कम समय के लिए किराये पर देने वाली साइटों पर कभी सूचीबद्ध नहीं कर सकते।",
     "why_risky": "This is a reasonable restriction, but it should allow consented short stays.",
     "risk_level": "Low",
     "law_reference": "Model Tenancy Act 2021, s.7(1)",
     "safer_text": "Short stays are allowed only with the landlord's written consent and within society rules.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರ ಬರವಣಿಗೆಯ ಒಪ್ಪಿಗೆ ಇದ್ದರೆ ಮತ್ತು ಸೊಸೈಟಿಯ ನಿಯಮಗಳ ಒಳಗೆ ಇದ್ದರೆ ಮಾತ್ರ ಕಡಿಮೆ ದಿನಗಳ ವಾಸಕ್ಕೆ ಬಾಡಿಗೆ ಕೊಡಬಹುದು.",
+    "safer_text_hi": "कम समय के लिए किराये पर देना तभी ठीक है जब मकान मालिक की लिखित सहमति हो और सोसाइटी के नियमों के अंदर हो।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -884,10 +1204,14 @@
     "category": "pets",
     "risky_text": "Pets of any kind are strictly prohibited, and keeping a pet is a material breach of this agreement.",
     "plain_meaning": "You cannot keep any pet, and having one breaks the agreement.",
+    "plain_meaning_kn": "ನೀವು ಯಾವುದೇ ಸಾಕುಪ್ರಾಣಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳುವಂತಿಲ್ಲ; ಇಟ್ಟರೆ ಒಪ್ಪಂದ ಮುರಿದಂತಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "आप कोई पालतू जानवर नहीं रख सकते; ऐसा करना समझौते को तोड़ना होगा।",
     "why_risky": "A total ban is stricter than most society rules and can lead to eviction for a small pet.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Small pets are allowed with the landlord's written consent and subject to society rules.",
+    "safer_text_kn": "ಮನೆಯ ಮಾಲೀಕರಿಂದ ಬರವಣಿಗೆಯ ಒಪ್ಪಿಗೆ ಇದ್ದರೆ ಮತ್ತು ಸೊಸೈಟಿ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಿದರೆ, ಸಣ್ಣ ಸಾಕುಪ್ರಾಣಿಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳಬಹುದು.",
+    "safer_text_hi": "मकान मालिक की लिखित सहमति से और सोसाइटी के नियमों के अनुसार छोटे पालतू जानवर रखे जा सकते हैं।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -895,10 +1219,14 @@
     "category": "pets",
     "risky_text": "The tenant shall pay a non-refundable pet deposit of Rs. 15,000, which will not be adjusted against rent or damage.",
     "plain_meaning": "You pay fifteen thousand rupees for a pet and never get it back.",
+    "plain_meaning_kn": "ಸಾಕುಪ್ರಾಣಿಗಾಗಿ ನೀವು fifteen thousand rupees ಕೊಡಬೇಕು, ಅದನ್ನು ಎಂದಿಗೂ ಹಿಂದಿರುಗಿಸುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "पालतू जानवर के लिए आपको fifteen thousand rupees देने होंगे और वे कभी वापस नहीं मिलेंगे।",
     "why_risky": "A non-refundable pet charge is an extra fee unrelated to any actual damage.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "A refundable pet deposit of up to one month rent may be held against documented pet damage only.",
+    "safer_text_kn": "ಸಾಕುಪ್ರಾಣಿಯಿಂದ ಆಗಿರುವ ದಾಖಲೆ ಇರುವ ಹಾನಿಗೆ ಮಾತ್ರ ಬಳಸಲು, ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯವರೆಗಿನ ಮರುಪಾವತಿಸಬಹುದಾದ ಠೇವಣಿ ಇಡಬಹುದು.",
+    "safer_text_hi": "पालतू जानवर से हुए दर्ज नुकसान के लिए ही, एक महीने के किराए तक की वापस मिलने वाली जमा राशि रखी जा सकती है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -906,10 +1234,14 @@
     "category": "pets",
     "risky_text": "If the tenant keeps a pet, the entire security deposit is forfeited at move-out, regardless of the condition of the flat.",
     "plain_meaning": "Keeping a pet costs you the whole deposit, whatever the flat looks like.",
+    "plain_meaning_kn": "ಫ್ಲಾಟ್ ಹೇಗಿದ್ದರೂ, ಸಾಕುಪ್ರಾಣಿಯನ್ನು ಇಟ್ಟುಕೊಂಡರೆ ನಿಮ್ಮ ಠೇವಣಿ ಪೂರ್ತಿ ಹೋಗುತ್ತದೆ.",
+    "plain_meaning_hi": "फ्लैट की हालत कैसी भी हो, पालतू जानवर रखने पर आपकी पूरी जमा राशि चली जाएगी।",
     "why_risky": "Forfeiting the full deposit for a permitted pet is far more than any real damage.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47 (wear and tear excepted); no basis for automatic forfeiture",
     "safer_text": "Pet-related deductions are limited to documented damage beyond normal wear and tear.",
+    "safer_text_kn": "ಸಾಕುಪ್ರಾಣಿಯಿಂದ ಆದ, ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಮತ್ತು ದಾಖಲೆ ಇರುವ ಹಾನಿಗೆ ಮಾತ್ರ ಹಣ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "पालतू जानवर से हुए, सामान्य इस्तेमाल से होने वाली टूट-फूट से ज़्यादा नुकसान का रिकॉर्ड होने पर ही पैसे काटे जा सकते हैं।",
     "source_url": "https://www.reddit.com/r/bangalorerentals/comments/1oozh9j/need_advice_landlord_deducted_one_month_rent_24k/"
   },
   {
@@ -917,10 +1249,14 @@
     "category": "pets",
     "risky_text": "The tenant shall not allow any pet to enter the common areas, lift or garden of the building.",
     "plain_meaning": "Your pet cannot use the lift, garden or any shared space.",
+    "plain_meaning_kn": "ನಿಮ್ಮ ಸಾಕುಪ್ರಾಣಿ ಲಿಫ್ಟ್, ತೋಟ ಅಥವಾ ಹಂಚಿಕೊಂಡು ಬಳಸುವ ಯಾವುದೇ ಜಾಗಕ್ಕೆ ಹೋಗುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "आपका पालतू जानवर लिफ्ट, बगीचे या किसी भी साझा जगह का इस्तेमाल नहीं कर सकता।",
     "why_risky": "This restriction can make pet ownership practically impossible in a flat.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Pets may use common areas on a leash, following society rules on timings and cleanliness.",
+    "safer_text_kn": "ಸೊಸೈಟಿಯ ಸಮಯ ಮತ್ತು ಸ್ವಚ್ಛತೆಯ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಿ, ಸಾಕುಪ್ರಾಣಿಗಳನ್ನು ಸಾಮಾನ್ಯ ಜಾಗಗಳಲ್ಲಿ ಪಟ್ಟಿಯೊಂದಿಗೆ ಕರೆದುಕೊಂಡು ಹೋಗಬಹುದು.",
+    "safer_text_hi": "सोसाइटी के समय और सफ़ाई के नियमों का पालन करते हुए, पालतू जानवरों को पट्टे पर बाँधकर साझा जगहों पर ले जाया जा सकता है।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -928,10 +1264,14 @@
     "category": "pets",
     "risky_text": "The landlord may evict the tenant with 15 days notice if a neighbour complains about a pet.",
     "plain_meaning": "One neighbour complaint about your pet can get you evicted in two weeks.",
+    "plain_meaning_kn": "ನೆರೆಹೊರೆಯವರಿಂದ ನಿಮ್ಮ ಸಾಕುಪ್ರಾಣಿಯ ಬಗ್ಗೆ ಒಂದೇ ಒಂದು ದೂರು ಬಂದರೂ, ಎರಡು ವಾರಗಳಲ್ಲಿ ನಿಮ್ಮನ್ನು ಮನೆಯಿಂದ ಹೊರಹಾಕಬಹುದು.",
+    "plain_meaning_hi": "पड़ोसी की आपके पालतू जानवर के बारे में एक शिकायत पर भी, आपको दो हफ़्तों में घर से निकाला जा सकता है।",
     "why_risky": "A single complaint is a low standard for eviction, and 15 days is too short to move.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.21(2) (eviction only on stated grounds)",
     "safer_text": "Pet complaints are first addressed by a written warning and a reasonable period to correct the problem.",
+    "safer_text_kn": "ಸಾಕುಪ್ರಾಣಿಯ ಬಗ್ಗೆ ದೂರು ಬಂದರೆ, ಮೊದಲು ಬರವಣಿಗೆಯಲ್ಲಿ ಎಚ್ಚರಿಕೆ ನೀಡಿ ಸಮಸ್ಯೆ ಸರಿಪಡಿಸಲು ಸಮಂಜಸವಾದ ಸಮಯ ಕೊಡಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "पालतू जानवर के बारे में शिकायत आने पर, पहले लिखित चेतावनी दी जाती है और समस्या ठीक करने के लिए उचित समय दिया जाता है।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -939,10 +1279,14 @@
     "category": "pets",
     "risky_text": "The tenant shall be responsible for all pest control in the flat if a pet is kept.",
     "plain_meaning": "With a pet, you pay for all pest control yourself.",
+    "plain_meaning_kn": "ಸಾಕುಪ್ರಾಣಿ ಇದ್ದರೆ, ಕೀಟ ನಿಯಂತ್ರಣದ ಸಂಪೂರ್ಣ ವೆಚ್ಚವನ್ನು ನೀವೇ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "पालतू जानवर होने पर, कीट नियंत्रण का पूरा खर्च आपको ही देना होगा।",
     "why_risky": "Pest control is building upkeep that the owner usually shares.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Routine pest control is shared between the landlord and tenant as per the society's schedule.",
+    "safer_text_kn": "ಸೊಸೈಟಿಯ ವೇಳಾಪಟ್ಟಿಯ ಪ್ರಕಾರ, ನಿಯಮಿತ ಕೀಟ ನಿಯಂತ್ರಣದ ವೆಚ್ಚವನ್ನು ಮನೆಯ ಮಾಲೀಕರು ಮತ್ತು ಬಾಡಿಗೆದಾರರು ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ.",
+    "safer_text_hi": "सोसाइटी के तय समय के अनुसार, नियमित कीट नियंत्रण का खर्च मकान मालिक और किराएदार मिलकर उठाते हैं।",
     "source_url": "https://www.claurivo.com/blog/painting-and-repainting-charges-in-indian-rent-agreements"
   },
   {
@@ -950,10 +1294,14 @@
     "category": "pets",
     "risky_text": "The tenant shall not keep a pet even temporarily, including a pet belonging to a visiting family member.",
     "plain_meaning": "Even a visiting relative's pet is not allowed.",
+    "plain_meaning_kn": "ಭೇಟಿಗೆ ಬರುವ ಸಂಬಂಧಿಯ ಸಾಕುಪ್ರಾಣಿಗೂ ಅನುಮತಿ ಇಲ್ಲ.",
+    "plain_meaning_hi": "मिलने आने वाले रिश्तेदार का पालतू जानवर भी नहीं ला सकते।",
     "why_risky": "A rule this strict catches ordinary family visits and creates easy breaches.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Short visits with a pet are allowed with prior intimation to the landlord.",
+    "safer_text_kn": "ಮನೆಯ ಮಾಲೀಕರಿಗೆ ಮೊದಲೇ ತಿಳಿಸಿದರೆ, ಸಾಕುಪ್ರಾಣಿಯೊಂದಿಗೆ ಸ್ವಲ್ಪ ಸಮಯದ ಭೇಟಿಗೆ ಅನುಮತಿ ಇದೆ.",
+    "safer_text_hi": "मकान मालिक को पहले से बताने पर, पालतू जानवर के साथ थोड़े समय के लिए आना-जाना किया जा सकता है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -961,10 +1309,14 @@
     "category": "pets",
     "risky_text": "Any pet kept by the tenant must be removed within 24 hours of a written objection by the landlord.",
     "plain_meaning": "If the landlord objects, your pet must leave within a day.",
+    "plain_meaning_kn": "ಮನೆಯ ಮಾಲೀಕರು ಆಕ್ಷೇಪಿಸಿದರೆ, ನಿಮ್ಮ ಸಾಕುಪ್ರಾಣಿ ಒಂದು ದಿನದೊಳಗೆ ಹೊರಹೋಗಬೇಕು.",
+    "plain_meaning_hi": "मकान मालिक को एतराज़ हो तो, आपके पालतू जानवर को एक दिन के अंदर जाना होगा।",
     "why_risky": "A 24-hour deadline is unrealistic and can force a tenant to give up an animal abruptly.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "A landlord objection is discussed in writing and takes effect only with 30 days notice.",
+    "safer_text_kn": "ಮನೆಯ ಮಾಲೀಕರ ಆಕ್ಷೇಪದ ಬಗ್ಗೆ ಬರವಣಿಗೆಯಲ್ಲಿ ಚರ್ಚಿಸಲಾಗುತ್ತದೆ ಮತ್ತು 30 days notice ನಂತರವೇ ಅದು ಜಾರಿಗೆ ಬರುತ್ತದೆ.",
+    "safer_text_hi": "मकान मालिक की आपत्ति पर लिखित में बात की जाएगी और वह 30 days notice के बाद ही लागू होगी।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -972,10 +1324,14 @@
     "category": "guests",
     "risky_text": "Guests and visitors are permitted only between 8 am and 8 pm, and no guest may stay overnight.",
     "plain_meaning": "Visitors are allowed only during the day and can never stay the night.",
+    "plain_meaning_kn": "ಅತಿಥಿಗಳು ಹಗಲಿನಲ್ಲಷ್ಟೇ ಬರಬಹುದು, ರಾತ್ರಿ ಉಳಿಯಲು ಎಂದಿಗೂ ಅನುಮತಿ ಇಲ್ಲ.",
+    "plain_meaning_hi": "मेहमान सिर्फ दिन में आ सकते हैं और रात में कभी नहीं रुक सकते।",
     "why_risky": "This rule interferes with normal family life and is often used to justify complaints.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Guests are welcome at reasonable hours, and family may stay overnight with intimation.",
+    "safer_text_kn": "ಅತಿಥಿಗಳು ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ ಬರಬಹುದು, ಮತ್ತು ಕುಟುಂಬದವರು ಮುಂಚಿತವಾಗಿ ತಿಳಿಸಿ ರಾತ್ರಿ ಉಳಿಯಬಹುದು.",
+    "safer_text_hi": "मेहमान सही समय पर आ सकते हैं, और परिवार के लोग पहले से बताकर रात में रुक सकते हैं।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -983,10 +1339,14 @@
     "category": "guests",
     "risky_text": "The tenant shall inform the landlord in writing at least 48 hours before any guest arrives, with the guest's identity proof.",
     "plain_meaning": "Every guest needs 48 hours notice and must show ID to the landlord.",
+    "plain_meaning_kn": "ಪ್ರತಿ ಅತಿಥಿ ಬರುವ 48 ಗಂಟೆ ಮೊದಲು ತಿಳಿಸಬೇಕು ಮತ್ತು ಮನೆ ಮಾಲೀಕರಿಗೆ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಬೇಕು.",
+    "plain_meaning_hi": "हर मेहमान के आने से 48 घंटे पहले बताना होगा और मकान मालिक को पहचान पत्र दिखाना होगा।",
     "why_risky": "This level of control over visitors is unreasonable for a family home.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "The tenant informs the landlord about guests staying more than a week; no ID is shared.",
+    "safer_text_kn": "ಒಂದು ವಾರಕ್ಕಿಂತ ಹೆಚ್ಚು ದಿನ ಉಳಿಯುವ ಅತಿಥಿಗಳ ಬಗ್ಗೆ ಬಾಡಿಗೆದಾರರು ಮನೆ ಮಾಲೀಕರಿಗೆ ತಿಳಿಸುತ್ತಾರೆ; ಗುರುತಿನ ಚೀಟಿ ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ.",
+    "safer_text_hi": "एक हफ़्ते से ज़्यादा रुकने वाले मेहमानों के बारे में किरायेदार मकान मालिक को बताता है; पहचान पत्र साझा नहीं किया जाता।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -994,10 +1354,14 @@
     "category": "guests",
     "risky_text": "Any guest who stays for more than five days shall be treated as a subtenant and shall attract additional rent of Rs. 5,000 per month.",
     "plain_meaning": "A guest staying five days counts as a subtenant and costs extra rent.",
+    "plain_meaning_kn": "ಐದು ದಿನ ಉಳಿಯುವ ಅತಿಥಿಯನ್ನು ಉಪ-ಬಾಡಿಗೆದಾರ ಎಂದು ಪರಿಗಣಿಸಿ, ಹೆಚ್ಚುವರಿ ಬಾಡಿಗೆ ವಿಧಿಸಲಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "पाँच दिन रुकने वाले मेहमान को सब-किरायेदार माना जाएगा और उससे ज़्यादा किराया लिया जाएगा।",
     "why_risky": "Treating a family visit as subletting creates a false breach and an extra charge.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.32 (subletting needs consent and an agreement, not a visit)",
     "safer_text": "Guests staying up to four weeks are not subtenants and attract no extra charge.",
+    "safer_text_kn": "ನಾಲ್ಕು ವಾರಗಳವರೆಗೆ ಉಳಿಯುವ ಅತಿಥಿಗಳನ್ನು ಉಪ-ಬಾಡಿಗೆದಾರರೆಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ ಮತ್ತು ಹೆಚ್ಚುವರಿ ಹಣವನ್ನೂ ವಿಧಿಸುವುದಿಲ್ಲ.",
+    "safer_text_hi": "चार हफ़्ते तक रुकने वाले मेहमानों को सब-किरायेदार नहीं माना जाएगा और उनसे कोई अतिरिक्त पैसा नहीं लिया जाएगा।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1005,10 +1369,14 @@
     "category": "guests",
     "risky_text": "The landlord may refuse entry to any guest at the main gate of the building at his discretion.",
     "plain_meaning": "The landlord can turn your guests away at the gate.",
+    "plain_meaning_kn": "ಮನೆ ಮಾಲೀಕರು ನಿಮ್ಮ ಅತಿಥಿಗಳನ್ನು ಗೇಟಿನಲ್ಲೇ ತಡೆಯಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक आपके मेहमानों को गेट पर ही रोक सकता है।",
     "why_risky": "This blocks the tenant's social life and is a form of control over the home.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Guests are admitted by the tenant; the landlord or society may act only on a genuine security concern.",
+    "safer_text_kn": "ಅತಿಥಿಗಳಿಗೆ ಒಳಗೆ ಬರಲು ಬಾಡಿಗೆದಾರರು ಅವಕಾಶ ನೀಡುತ್ತಾರೆ; ನಿಜವಾದ ಭದ್ರತಾ ಆತಂಕ ಇದ್ದರೆ ಮಾತ್ರ ಮನೆ ಮಾಲೀಕರು ಅಥವಾ ಸೊಸೈಟಿ ಕ್ರಮ ಕೈಗೊಳ್ಳಬಹುದು.",
+    "safer_text_hi": "मेहमानों को अंदर आने देने का फ़ैसला किरायेदार करता है; मकान मालिक या सोसाइटी सिर्फ़ सुरक्षा की किसी असली चिंता पर ही कदम उठा सकते हैं।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -1016,10 +1384,14 @@
     "category": "guests",
     "risky_text": "The tenant shall be responsible for any damage or nuisance caused by any guest, whether or not the tenant was present.",
     "plain_meaning": "You pay for any damage your guests cause, even if you were not there.",
+    "plain_meaning_kn": "ನೀವು ಅಲ್ಲಿ ಇಲ್ಲದಿದ್ದರೂ, ನಿಮ್ಮ ಅತಿಥಿಗಳು ಮಾಡಿದ ಯಾವುದೇ ಹಾನಿಗೆ ನೀವೇ ಹಣ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "आप वहाँ न हों तब भी आपके मेहमानों से हुए किसी भी नुकसान का पैसा आपको देना होगा।",
     "why_risky": "This is largely fair, but a strict liability without proof makes any claim easy.",
     "risk_level": "Low",
     "law_reference": "Model Tenancy Act 2021, s.16(a) (tenant not to damage premises)",
     "safer_text": "The tenant is responsible for damage caused by guests, limited to documented repair costs.",
+    "safer_text_kn": "ಅತಿಥಿಗಳು ಮಾಡಿದ ಹಾನಿಗೆ ಬಾಡಿಗೆದಾರರು ಜವಾಬ್ದಾರರು; ದಾಖಲೆ ಇರುವ ದುರಸ್ತಿ ವೆಚ್ಚದಷ್ಟಕ್ಕೆ ಮಾತ್ರ ಹಣ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "मेहमानों से हुए नुकसान की ज़िम्मेदारी किरायेदार की है; उसे सिर्फ़ मरम्मत के दर्ज किए गए खर्च के बराबर ही देना होगा।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -1027,10 +1399,14 @@
     "category": "guests",
     "risky_text": "Parties, gatherings and events are strictly prohibited in the flat, and a breach attracts a fine of Rs. 10,000.",
     "plain_meaning": "No parties at all, or you pay a ten thousand rupee fine.",
+    "plain_meaning_kn": "ಯಾವುದೇ ಪಾರ್ಟಿ ಮಾಡಬಾರದು, ಇಲ್ಲದಿದ್ದರೆ ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ದಂಡ ಕೊಡಬೇಕು.",
+    "plain_meaning_hi": "कोई पार्टी नहीं कर सकते, वरना दस हज़ार रुपये का जुर्माना देना होगा।",
     "why_risky": "A blanket ban with a heavy fine goes beyond normal noise rules.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Gatherings are allowed within society noise rules, with advance intimation for larger events.",
+    "safer_text_kn": "ಸೊಸೈಟಿಯ ಶಬ್ದದ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಿ ಕೂಟಗಳನ್ನು ಮಾಡಬಹುದು; ದೊಡ್ಡ ಕಾರ್ಯಕ್ರಮಗಳಿದ್ದರೆ ಮುಂಚಿತವಾಗಿ ತಿಳಿಸಬೇಕು.",
+    "safer_text_hi": "सोसाइटी के शोर के नियमों के अंदर रहकर मिलना-जुलना कर सकते हैं; बड़े कार्यक्रमों के लिए पहले से बताना होगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -1038,10 +1414,14 @@
     "category": "guests",
     "risky_text": "The landlord shall be entitled to ask any guest to leave the premises if he considers the guest undesirable.",
     "plain_meaning": "The landlord can ask any guest he dislikes to leave.",
+    "plain_meaning_kn": "ಮನೆ ಮಾಲೀಕರಿಗೆ ಇಷ್ಟವಿಲ್ಲದ ಯಾವುದೇ ಅತಿಥಿಗೆ ಅವರು ಹೊರಹೋಗುವಂತೆ ಹೇಳಬಹುದು.",
+    "plain_meaning_hi": "मकान मालिक किसी भी ऐसे मेहमान को जाने के लिए कह सकता है जो उसे पसंद न हो।",
     "why_risky": "A subjective power over visitors intrudes directly on the tenant's home.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "The landlord may raise a concern in writing, and the tenant decides on the guest.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರು ತಮ್ಮ ಆತಂಕವನ್ನು ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸಬಹುದು, ಮತ್ತು ಅತಿಥಿಯನ್ನು ಇರಿಸಿಕೊಳ್ಳಬೇಕೇ ಎಂಬುದನ್ನು ಬಾಡಿಗೆದಾರರು ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+    "safer_text_hi": "मकान मालिक अपनी चिंता लिखकर बता सकता है, और मेहमान को रखना है या नहीं, यह किरायेदार तय करता है।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1049,10 +1429,14 @@
     "category": "guests",
     "risky_text": "The tenant shall not allow any relative to move into the flat for more than one month, even in a medical emergency.",
     "plain_meaning": "No relative can stay longer than a month, even when you are caring for them.",
+    "plain_meaning_kn": "ನೀವು ಅವರ ಆರೈಕೆ ಮಾಡುತ್ತಿದ್ದರೂ, ಯಾವುದೇ ಸಂಬಂಧಿಕರು ಒಂದು ತಿಂಗಳಿಗಿಂತ ಹೆಚ್ಚು ಉಳಿಯುವಂತಿಲ್ಲ.",
+    "plain_meaning_hi": "आप उनकी देखभाल कर रहे हों तब भी कोई रिश्तेदार एक महीने से ज़्यादा नहीं रुक सकता।",
     "why_risky": "This rule ignores real family needs such as care during illness.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Relatives may stay for up to three months with written intimation to the landlord.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರಿಗೆ ಬರವಣಿಗೆಯಲ್ಲಿ ತಿಳಿಸಿ, ಸಂಬಂಧಿಕರು ಮೂರು ತಿಂಗಳವರೆಗೆ ಉಳಿಯಬಹುದು.",
+    "safer_text_hi": "मकान मालिक को लिखकर बताने पर रिश्तेदार तीन महीने तक रुक सकते हैं।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -1060,10 +1444,14 @@
     "category": "broker-fees",
     "risky_text": "The tenant shall pay brokerage of one month rent to the landlord's agent, plus 18% GST, before the agreement is signed.",
     "plain_meaning": "You pay the broker a full month's rent plus GST before you sign.",
+    "plain_meaning_kn": "ಸೈನ್ ಮಾಡುವ ಮೊದಲು ನೀವು ಬ್ರೋಕರ್‌ಗೆ ಒಂದು ತಿಂಗಳ ಪೂರ್ಣ ಬಾಡಿಗೆಯ ಜೊತೆಗೆ GST ಕೊಡುತ್ತೀರಿ.",
+    "plain_meaning_hi": "साइन करने से पहले आप ब्रोकर को एक महीने का पूरा किराया और GST देते हैं।",
     "why_risky": "The fee is high, is often not disclosed at the start, and is rarely receipted.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Brokerage shall not exceed half of one month's rent, be agreed in writing in advance, and be receipted.",
+    "safer_text_kn": "ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆಯ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬಾರದು, ಅದನ್ನು ಮುಂಚಿತವಾಗಿ ಬರವಣಿಗೆಯಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡಿರಬೇಕು ಮತ್ತು ರಸೀದಿ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "ब्रोकर का कमीशन एक महीने के किराये के आधे से ज़्यादा नहीं होगा, पहले से लिखित में तय होगा और उसकी रसीद दी जाएगी।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1071,10 +1459,14 @@
     "category": "broker-fees",
     "risky_text": "The tenant shall pay a non-refundable 'documentation charge' of Rs. 5,000 to the agent in cash.",
     "plain_meaning": "You pay the agent five thousand rupees cash for paperwork, and never get it back.",
+    "plain_meaning_kn": "ಕಾಗದಪತ್ರಗಳಿಗಾಗಿ ನೀವು ಏಜೆಂಟ್‌ಗೆ ನಗದಾಗಿ five thousand rupees ಕೊಡುತ್ತೀರಿ, ಮತ್ತು ಆ ಹಣ ನಿಮಗೆ ಮತ್ತೆ ಸಿಗುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "कागज़ी काम के लिए आप एजेंट को नकद five thousand rupees देते हैं, और वह पैसा आपको वापस नहीं मिलता।",
     "why_risky": "Cash documentation charges are extra fees with no receipt and no legal basis.",
     "risk_level": "Medium",
     "law_reference": "Karnataka Rent Act 1999, s.16(2) (written receipt for money paid)",
     "safer_text": "Any documentation cost is itemised and receipted, or the tenant may prepare the agreement himself.",
+    "safer_text_kn": "ಕಾಗದಪತ್ರಗಳ ಖರ್ಚಿನ ವಿವರವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಕೊಡಬೇಕು ಮತ್ತು ರಸೀದಿ ನೀಡಬೇಕು, ಇಲ್ಲವಾದರೆ ಬಾಡಿಗೆದಾರರು ಒಪ್ಪಂದವನ್ನು ತಾವೇ ತಯಾರಿಸಬಹುದು.",
+    "safer_text_hi": "कागज़ी काम का खर्च अलग-अलग बताया जाए और उसकी रसीद दी जाए, या किरायेदार खुद एग्रीमेंट तैयार कर सकता है।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -1082,10 +1474,14 @@
     "category": "broker-fees",
     "risky_text": "If the tenant does not complete the tenancy, the brokerage shall be forfeited and paid again on the next attempt.",
     "plain_meaning": "If a deal falls through, you lose the brokerage and pay it again.",
+    "plain_meaning_kn": "ಒಪ್ಪಂದ ಆಗದಿದ್ದರೆ, ನೀವು ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ ಮತ್ತು ಅದನ್ನು ಮತ್ತೆ ಕೊಡಬೇಕಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "अगर सौदा नहीं हो पाता, तो आपका ब्रोकर कमीशन डूब जाता है और आपको फिर से देना पड़ता है।",
     "why_risky": "Paying twice for the same service is unfair, especially when the landlord backs out.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Brokerage is payable only when the tenancy agreement is signed, and only once.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಮಾಡಿದಾಗ ಮಾತ್ರ, ಅದೂ ಒಂದೇ ಬಾರಿ, ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "ब्रोकर कमीशन तभी देना होगा जब किराये के एग्रीमेंट पर साइन हो, और वह भी सिर्फ़ एक बार।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1093,10 +1489,14 @@
     "category": "broker-fees",
     "risky_text": "The tenant shall pay the broker's fee for both the landlord and the tenant, as the landlord refuses to pay his share.",
     "plain_meaning": "You pay the broker for the landlord as well as for yourself.",
+    "plain_meaning_kn": "ನೀವು ನಿಮಗಾಗಿ ಮಾತ್ರವಲ್ಲ, ಮನೆ ಮಾಲೀಕರ ಪರವಾಗಿಯೂ ಬ್ರೋಕರ್‌ಗೆ ಹಣ ಕೊಡುತ್ತೀರಿ.",
+    "plain_meaning_hi": "आप ब्रोकर को अपने लिए भी और मकान मालिक की तरफ़ से भी पैसे देते हैं।",
     "why_risky": "Doubling the fee for one tenant is a hidden cost on top of the deposit.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Each party pays his own share of the brokerage, as agreed in writing before the visit.",
+    "safer_text_kn": "ಮನೆ ನೋಡಲು ಹೋಗುವ ಮೊದಲು ಬರವಣಿಗೆಯಲ್ಲಿ ಒಪ್ಪಿಕೊಂಡಂತೆ, ಪ್ರತಿಯೊಬ್ಬರೂ ಬ್ರೋಕರ್ ಕಮಿಷನ್‌ನ ತಮ್ಮ ಪಾಲನ್ನು ತಾವೇ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "घर देखने जाने से पहले लिखित में तय किया जाए कि हर पक्ष ब्रोकर कमीशन में अपना हिस्सा खुद देगा।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -1104,10 +1504,14 @@
     "category": "broker-fees",
     "risky_text": "The agent may deduct his brokerage from the security deposit at the end of the tenancy without asking the tenant.",
     "plain_meaning": "The agent can take his fee straight out of your deposit.",
+    "plain_meaning_kn": "ಏಜೆಂಟ್ ತನ್ನ ಫೀಸ್ ಅನ್ನು ನಿಮ್ಮ ಡಿಪಾಸಿಟ್‌ನಿಂದ ನೇರವಾಗಿ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.",
+    "plain_meaning_hi": "एजेंट अपनी फीस सीधे आपके डिपॉज़िट से काट सकता है।",
     "why_risky": "The deposit is not the agent's to touch, and a deduction at move-out is easy to hide.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.11(2) (deductions limited to tenant's liability)",
     "safer_text": "Brokerage is paid at signing and is never deducted from the security deposit.",
+    "safer_text_kn": "ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಅನ್ನು ಸಹಿ ಮಾಡುವಾಗಲೇ ಕೊಡಬೇಕು; ಅದನ್ನು ಎಂದಿಗೂ ಭದ್ರತಾ ಡಿಪಾಸಿಟ್‌ನಿಂದ ಕಡಿತ ಮಾಡಬಾರದು.",
+    "safer_text_hi": "ब्रोकर कमीशन साइन करते समय दिया जाएगा और उसे कभी भी सिक्योरिटी डिपॉज़िट से नहीं काटा जाएगा।",
     "source_url": "https://mohua.gov.in/static/uploads/2025/11/0e6aea16d11ed1a622f1de43ff3710b4.pdf"
   },
   {
@@ -1115,10 +1519,14 @@
     "category": "broker-fees",
     "risky_text": "The tenant shall pay a 'visit charge' of Rs. 500 for every flat shown by the agent, whether or not it is taken.",
     "plain_meaning": "You pay five hundred rupees for each flat the agent shows you.",
+    "plain_meaning_kn": "ಏಜೆಂಟ್ ನಿಮಗೆ ತೋರಿಸುವ ಪ್ರತಿಯೊಂದು ಫ್ಲ್ಯಾಟ್‌ಗೂ ನೀವು five hundred rupees ಕೊಡುತ್ತೀರಿ.",
+    "plain_meaning_hi": "एजेंट आपको जो भी फ्लैट दिखाता है, उसके लिए आप five hundred rupees देते हैं।",
     "why_risky": "Charging per visit turns a free service into a bill the tenant did not expect.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Flat visits are free, and brokerage is payable only if a tenancy is concluded.",
+    "safer_text_kn": "ಫ್ಲ್ಯಾಟ್ ನೋಡಲು ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ; ಬಾಡಿಗೆ ಒಪ್ಪಂದವಾದರೆ ಮಾತ್ರ ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಕೊಡಬೇಕು.",
+    "safer_text_hi": "फ्लैट देखने का कोई शुल्क नहीं है; किराये का सौदा होने पर ही ब्रोकर कमीशन देना होगा।",
     "source_url": "https://www.toletforrent.com/rent-agreement/bangalore"
   },
   {
@@ -1126,10 +1534,14 @@
     "category": "broker-fees",
     "risky_text": "The landlord may recover his brokerage from the tenant if the tenant leaves within the lock-in period.",
     "plain_meaning": "Leaving early means paying back the landlord's broker fee.",
+    "plain_meaning_kn": "ಬೇಗ ಮನೆ ಬಿಟ್ಟರೆ, ಮನೆ ಮಾಲೀಕರ ಬ್ರೋಕರ್ ಫೀಸ್ ಅನ್ನು ನೀವು ಹಿಂತಿರುಗಿ ಕೊಡಬೇಕಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "अगर आप जल्दी घर छोड़ते हैं, तो आपको मकान मालिक के ब्रोकर की फीस वापस देनी पड़ती है।",
     "why_risky": "The landlord's cost of finding a tenant is not the tenant's debt.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Brokerage paid by the landlord is not recoverable from the tenant at any time.",
+    "safer_text_kn": "ಮನೆ ಮಾಲೀಕರು ಕೊಟ್ಟ ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಅನ್ನು ಯಾವುದೇ ಸಮಯದಲ್ಲೂ ಬಾಡಿಗೆದಾರರಿಂದ ವಸೂಲಿ ಮಾಡಬಾರದು.",
+    "safer_text_hi": "मकान मालिक ने जो ब्रोकर कमीशन दिया है, वह किसी भी समय किरायेदार से वापस नहीं लिया जाएगा।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -1137,10 +1549,14 @@
     "category": "broker-fees",
     "risky_text": "The tenant shall pay an 'agreement renewal fee' of Rs. 2,000 to the agent every 11 months.",
     "plain_meaning": "Every eleven months the agent charges you two thousand rupees to renew the paper.",
+    "plain_meaning_kn": "ಪ್ರತಿ ಹನ್ನೊಂದು ತಿಂಗಳಿಗೊಮ್ಮೆ, ಒಪ್ಪಂದದ ಕಾಗದವನ್ನು ನವೀಕರಿಸಲು ಏಜೆಂಟ್ ನಿಮಗೆ two thousand rupees ಶುಲ್ಕ ವಿಧಿಸುತ್ತಾರೆ.",
+    "plain_meaning_hi": "हर ग्यारह महीने में एग्रीमेंट के कागज़ को रिन्यू करने के लिए एजेंट आपसे two thousand rupees लेता है।",
     "why_risky": "A renewal fee for a document the parties can sign themselves is an extra charge.",
     "risk_level": "Low",
     "law_reference": "None found",
     "safer_text": "Renewal of the agreement is done by the landlord and tenant directly, at no agent fee.",
+    "safer_text_kn": "ಒಪ್ಪಂದವನ್ನು ಮನೆ ಮಾಲೀಕರು ಮತ್ತು ಬಾಡಿಗೆದಾರರು ನೇರವಾಗಿ ನವೀಕರಿಸುತ್ತಾರೆ; ಏಜೆಂಟ್‌ಗೆ ಯಾವುದೇ ಫೀಸ್ ಇರುವುದಿಲ್ಲ.",
+    "safer_text_hi": "एग्रीमेंट को मकान मालिक और किरायेदार सीधे रिन्यू करेंगे; एजेंट की कोई फीस नहीं होगी।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1148,10 +1564,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The landlord may deduct any amount from the deposit for 'general wear and tear and repainting' at his discretion.",
     "plain_meaning": "The landlord can deduct whatever he decides for wear and tear.",
+    "plain_meaning_kn": "ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕೂ ಮನೆಮಾಲೀಕ ತಾನು ನಿರ್ಧರಿಸಿದಷ್ಟು ಹಣವನ್ನು ಕಡಿತ ಮಾಡಬಹುದು.",
+    "plain_meaning_hi": "सामान्य इस्तेमाल से होने वाली टूट-फूट के लिए भी मकान मालिक अपनी मर्ज़ी से जितनी चाहे रकम काट सकता है।",
     "why_risky": "Normal wear and tear is not the tenant's liability, and discretion means no proof.",
     "risk_level": "High",
     "law_reference": "Karnataka Rent Act 1999, s.47 (wear and tear excepted); Model Tenancy Act 2021, s.15(1)",
     "safer_text": "No deduction applies for normal wear and tear; deductions need written evidence and photos.",
+    "safer_text_kn": "ಸಾಮಾನ್ಯ ಬಳಕೆಯಿಂದ ಆಗುವ ಸವೆತಕ್ಕೆ ಯಾವುದೇ ಹಣ ಕಡಿತವಾಗುವುದಿಲ್ಲ; ಕಡಿತ ಮಾಡಲು ಲಿಖಿತ ಸಾಕ್ಷಿ ಮತ್ತು ಫೋಟೋಗಳು ಬೇಕು.",
+    "safer_text_hi": "सामान्य इस्तेमाल से होने वाली टूट-फूट के लिए कोई रकम नहीं काटी जाएगी; रकम काटने के लिए लिखित सबूत और तस्वीरें ज़रूरी हैं।",
     "source_url": "https://dpal.karnataka.gov.in/storage/pdf-files/ao2001/34%20of%202001%20(E).pdf"
   },
   {
@@ -1159,10 +1579,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The landlord shall give no itemised statement of deductions and no receipts for the amounts retained.",
     "plain_meaning": "You are not told what was deducted or given receipts.",
+    "plain_meaning_kn": "ಏನು ಕಡಿತ ಮಾಡಲಾಗಿದೆ ಎಂದು ನಿಮಗೆ ಹೇಳುವುದಿಲ್ಲ ಅಥವಾ ರಸೀದಿಗಳನ್ನೂ ಕೊಡುವುದಿಲ್ಲ.",
+    "plain_meaning_hi": "आपको यह नहीं बताया जाता कि क्या रकम काटी गई है और रसीदें भी नहीं दी जातीं।",
     "why_risky": "Without an itemised statement the tenant cannot check or challenge any deduction.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "The landlord shall provide an itemised statement with receipts within 15 days of handover.",
+    "safer_text_kn": "ಮನೆ ಹಸ್ತಾಂತರಿಸಿದ 15 ದಿನಗಳೊಳಗೆ, ಕಡಿತಗಳ ವಿವರ ಮತ್ತು ರಸೀದಿಗಳನ್ನು ಮನೆಮಾಲೀಕರು ಕೊಡಬೇಕು.",
+    "safer_text_hi": "घर सौंपने के 15 दिनों के भीतर मकान मालिक को काटी गई रकम का पूरा ब्यौरा और रसीदें देनी होंगी।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   },
   {
@@ -1170,10 +1594,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "Deductions shall be made for damage found at any inspection within 90 days after the tenant leaves.",
     "plain_meaning": "The landlord has three months to find damage and charge your deposit.",
+    "plain_meaning_kn": "ಹಾನಿ ಕಂಡುಹಿಡಿದು ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ಹಣ ಕಡಿತ ಮಾಡಲು ಮನೆಮಾಲೀಕರಿಗೆ ಮೂರು ತಿಂಗಳಿರುತ್ತವೆ.",
+    "plain_meaning_hi": "मकान मालिक के पास नुकसान ढूँढ़कर आपकी जमा रकम से पैसे काटने के लिए तीन महीने हैं।",
     "why_risky": "Damage found long after handover may have been caused by cleaners or the next tenant.",
     "risk_level": "Medium",
     "law_reference": "Model Tenancy Act 2021, s.11(2) (refund on taking over possession)",
     "safer_text": "Deductions are recorded in the joint handover inspection, and the balance is refunded within 15 days.",
+    "safer_text_kn": "ಮನೆ ಹಸ್ತಾಂತರಿಸುವಾಗ ಇಬ್ಬರೂ ಸೇರಿ ಪರಿಶೀಲಿಸಿ, ಕಡಿತಗಳನ್ನು ದಾಖಲಿಸುತ್ತಾರೆ; ಉಳಿದ ಹಣವನ್ನು 15 ದಿನಗಳೊಳಗೆ ಹಿಂದಿರುಗಿಸಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "घर सौंपते समय दोनों मिलकर जाँच करेंगे और काटी जाने वाली रकम दर्ज करेंगे; बची हुई रकम 15 दिनों के भीतर लौटा दी जाएगी।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -1181,10 +1609,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The landlord may retain the deposit if the tenant does not return all keys, including copies given to family.",
     "plain_meaning": "Missing any key, even a copy, can cost you the whole deposit.",
+    "plain_meaning_kn": "ನಕಲಿ ಕೀಲಿಯೂ ಸೇರಿದಂತೆ ಯಾವುದೇ ಕೀಲಿ ಕಳೆದುಹೋದರೆ, ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಠೇವಣಿ ಹೋಗಬಹುದು.",
+    "plain_meaning_hi": "एक नकली चाबी भी खो जाए, तो आपकी पूरी जमा रकम जा सकती है।",
     "why_risky": "The cost of a new lock is small, so full forfeiture is disproportionate.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "If a key is not returned, the tenant pays the actual cost of changing the lock.",
+    "safer_text_kn": "ಕೀಲಿಯನ್ನು ಹಿಂದಿರುಗಿಸದಿದ್ದರೆ, ಬೀಗ ಬದಲಾಯಿಸಲು ನಿಜವಾಗಿ ಖರ್ಚಾದ ಹಣವನ್ನು ಬಾಡಿಗೆದಾರರು ಪಾವತಿಸಬೇಕು.",
+    "safer_text_hi": "अगर चाबी वापस नहीं की जाती है, तो ताला बदलने में जितना असल में खर्च आएगा, उतना किरायेदार को देना होगा।",
     "source_url": "https://www.business-standard.com/finance/personal-finance/from-lock-ins-to-rent-hikes-rental-clauses-that-can-trip-up-tenants-125072200869_1.html"
   },
   {
@@ -1192,10 +1624,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The deposit shall be adjusted against the landlord's legal costs if any dispute arises, whatever the outcome.",
     "plain_meaning": "If there is any dispute, your deposit pays the landlord's legal bills.",
+    "plain_meaning_kn": "ಯಾವುದೇ ವಿವಾದವಾದರೆ, ಮನೆಮಾಲೀಕರ ಕಾನೂನು ಖರ್ಚುಗಳನ್ನು ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ಪಾವತಿಸಲಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "कोई भी विवाद होने पर, मकान मालिक के कानूनी खर्च आपकी जमा रकम से दिए जाते हैं।",
     "why_risky": "This discourages the tenant from raising any complaint and shifts all dispute costs onto him.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "Each party bears its own legal costs, and costs follow the decision of the court or Rent Authority.",
+    "safer_text_kn": "ಪ್ರತಿಯೊಬ್ಬರೂ ತಮ್ಮದೇ ಕಾನೂನು ಖರ್ಚುಗಳನ್ನು ಭರಿಸುತ್ತಾರೆ; ಖರ್ಚುಗಳ ಬಗ್ಗೆ ನ್ಯಾಯಾಲಯ ಅಥವಾ Rent Authority ನೀಡುವ ನಿರ್ಧಾರವೇ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    "safer_text_hi": "हर पक्ष अपने कानूनी खर्च खुद उठाएगा, और खर्चों के बारे में अदालत या Rent Authority का फैसला लागू होगा।",
     "source_url": "https://www.nobroker.in/rental-agreement/guides/karnataka-rent-control-act/"
   },
   {
@@ -1203,10 +1639,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The landlord may deduct for missing furniture and fittings at the price of new items, without depreciation.",
     "plain_meaning": "Missing or old furniture is charged at the price of brand new items.",
+    "plain_meaning_kn": "ಕಾಣೆಯಾದ ಅಥವಾ ಹಳೆಯ ಪೀಠೋಪಕರಣಗಳಿಗೆ ಹೊಸ ವಸ್ತುಗಳ ಬೆಲೆಯನ್ನೇ ವಿಧಿಸಲಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "गुम या पुराने फर्नीचर के लिए बिल्कुल नए सामान की कीमत ली जाती है।",
     "why_risky": "Charging new prices for used items inflates deductions well beyond the real loss.",
     "risk_level": "Medium",
     "law_reference": "None found",
     "safer_text": "Missing or damaged items are charged at their depreciated value, as recorded in the move-in inventory.",
+    "safer_text_kn": "ಕಾಣೆಯಾದ ಅಥವಾ ಹಾನಿಗೊಂಡ ವಸ್ತುಗಳಿಗೆ, ಮನೆಗೆ ಬರುವಾಗ ಮಾಡಿದ ವಸ್ತುಗಳ ಪಟ್ಟಿಯಲ್ಲಿ ದಾಖಲಿಸಿರುವಂತೆ, ಅವುಗಳ ಮೌಲ್ಯ ಕಡಿಮೆಯಾದ ನಂತರದ ಬೆಲೆಯನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ.",
+    "safer_text_hi": "गुम या खराब हुई चीज़ों के लिए, घर में आते समय बनाई गई सामान की सूची में दर्ज उनके घटी हुई कीमत के हिसाब से पैसे लिए जाएँगे।",
     "source_url": "https://timesofindia.indiatimes.com/business/india-business/want-a-conflict-free-rent-agreement-know-these-clauses-for-landlords-and-tenants/articleshow/108588499.cms"
   },
   {
@@ -1214,10 +1654,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The balance deposit shall be paid by cheque only after the landlord's accountant certifies the accounts, with no time limit.",
     "plain_meaning": "Your deposit comes whenever the landlord's accountant certifies it, with no deadline.",
+    "plain_meaning_kn": "ಮನೆಮಾಲೀಕರ ಅಕೌಂಟೆಂಟ್ ಖಚಿತಪಡಿಸಿದಾಗ ಮಾತ್ರ ನಿಮ್ಮ ಠೇವಣಿ ಬರುತ್ತದೆ; ಅದಕ್ಕೆ ಯಾವುದೇ ಕೊನೆಯ ದಿನಾಂಕವಿಲ್ಲ.",
+    "plain_meaning_hi": "आपकी जमा रकम तभी मिलेगी जब मकान मालिक का अकाउंटेंट उसे मंज़ूरी दे, और इसकी कोई आखिरी तारीख नहीं है।",
     "why_risky": "No deadline means the refund can be delayed indefinitely.",
     "risk_level": "High",
     "law_reference": "Model Tenancy Act 2021, s.11(2)",
     "safer_text": "The balance shall be paid by bank transfer within 15 days of handover, whether or not accounts are certified.",
+    "safer_text_kn": "ಲೆಕ್ಕಪತ್ರಗಳಿಗೆ ಖಚಿತಪಡಿಸಿದ್ದರೂ ಇಲ್ಲದಿದ್ದರೂ, ಮನೆ ಹಸ್ತಾಂತರಿಸಿದ 15 ದಿನಗಳೊಳಗೆ ಉಳಿದ ಹಣವನ್ನು ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯ ಮೂಲಕ ಪಾವತಿಸಬೇಕು.",
+    "safer_text_hi": "हिसाब की पुष्टि हुई हो या नहीं, बची हुई रकम घर सौंपने के 15 दिनों के भीतर बैंक ट्रांसफर से देनी होगी।",
     "source_url": "https://www.hindustantimes.com/real-estate/real-estate-guide/bengaluru-tenant-shocked-by-rental-terms-30-days-rent-for-painting-security-deposit-refund-after-a-month-and-more-101788189814903.html"
   },
   {
@@ -1225,10 +1669,14 @@
     "category": "deductions-at-move-out",
     "risky_text": "The deposit may be used to pay society dues and utility arrears of the landlord, including those from before the tenancy.",
     "plain_meaning": "Your deposit pays the landlord's old society and utility bills.",
+    "plain_meaning_kn": "ಮನೆಮಾಲೀಕರ ಹಿಂದಿನ ಸೊಸೈಟಿ ಮತ್ತು ಯುಟಿಲಿಟಿ ಬಿಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಠೇವಣಿಯಿಂದ ಪಾವತಿಸಲಾಗುತ್ತದೆ.",
+    "plain_meaning_hi": "मकान मालिक के पुराने सोसायटी और यूटिलिटी बिल आपकी जमा रकम से दिए जाते हैं।",
     "why_risky": "Dues from before the tenancy are not the tenant's liability.",
     "risk_level": "High",
     "law_reference": "None found",
     "safer_text": "Only dues that arise during the tenancy and are documented may be deducted.",
+    "safer_text_kn": "ಬಾಡಿಗೆ ಅವಧಿಯಲ್ಲಿ ಉಂಟಾದ ಮತ್ತು ದಾಖಲೆಗಳಿರುವ ಬಾಕಿ ಹಣವನ್ನು ಮಾತ್ರ ಕಡಿತ ಮಾಡಬಹುದು.",
+    "safer_text_hi": "सिर्फ़ किराये के दौरान बने और दस्तावेज़ों में दर्ज बकाया पैसे ही काटे जा सकते हैं।",
     "source_url": "https://sangau.com/knowledge-hub/documentation/top-clauses-every-bangalore-rental-agreement-must-include"
   }
 ]

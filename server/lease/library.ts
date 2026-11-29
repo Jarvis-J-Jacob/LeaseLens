@@ -10,6 +10,8 @@ export type LibraryClause = {
   risk_level: string;
   law_reference: string;
   safer_text: string;
+  safer_text_kn: string;
+  safer_text_hi: string;
   source_url: string;
 };
 
@@ -78,10 +80,17 @@ export function matchClause(clause: string, category: unknown): LibraryClause | 
   return bestScore >= MIN_SHARED ? best : null;
 }
 
-/** Add category, library_id, law_reference and safer_text to a risky clause. */
+/** Add category, library_id, law_reference and safer_text (English, Kannada, Hindi) to a risky clause. */
 export function enrichWithLibrary<T extends { clause: string; category?: unknown }>(
   item: T
-): T & { category: string; library_id: string; law_reference: string; safer_text: string } {
+): T & {
+  category: string;
+  library_id: string;
+  law_reference: string;
+  safer_text: string;
+  safer_text_kn: string;
+  safer_text_hi: string;
+} {
   const category = normalizeCategory(item.category);
   const entry = matchClause(item.clause, category);
   return {
@@ -90,5 +99,7 @@ export function enrichWithLibrary<T extends { clause: string; category?: unknown
     library_id: entry?.id ?? "",
     law_reference: entry?.law_reference ?? "",
     safer_text: entry?.safer_text ?? "",
+    safer_text_kn: entry?.safer_text_kn ?? "",
+    safer_text_hi: entry?.safer_text_hi ?? "",
   };
 }

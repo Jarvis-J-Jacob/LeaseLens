@@ -16,6 +16,7 @@ Live app: https://leaselens-dxennkzs.manus.space
 - **Risk cards.** One card for each risky clause, sorted from High to Low risk. Each card has a Copy button.
 - **Clause library in each card.** Each risky clause gets a category. The app finds the best entry in the 112-clause library, then shows "What the law says" (with a note when the law is the model law or no law applies) and "Fairer wording" with a Copy button. The counter agreement uses the same fairer wording.
 - **Court cases in each card.** When 2 or more residential cases in the saved case list share the clause category, the card adds "What courts decided" with the real count ("In 4 of 5 home rental cases about painting charges, the court ordered a refund."), a "See the cases" list (case name, court, year, outcome, source link) and the line "Past cases do not decide your case."
+- **Clause library in Kannada and Hindi.** Every library clause has its plain meaning and fairer wording in Kannada and Hindi (saved in `server/lease/clauses.json`, no AI call at run time). When the user picks ಕನ್ನಡ or हिन्दी, the law, court-case and fairer-wording sections switch language, and Copy copies the selected language. The counter agreement stays in English, with one line in the selected language that says so.
 - **Copy all questions.** One tap makes one WhatsApp-ready message with every question.
 - **Three languages.** English, Kannada and Hindi. The clause text stays in the original language.
 - **Saved sample.** The "Try a sample agreement" button opens a full result in about 0.1 seconds, in all 3 languages, with no AI request.
@@ -114,6 +115,7 @@ Never commit the `.env` file. Commit only `.env.example`.
 ## Notes
 
 - LeaseLens gives information, not legal advice.
+- Kannada and Hindi text is machine translated. A native speaker has not checked it yet.
 - The code follows ASD-STE100 Simplified Technical English in all user-facing text.
 - Photos are not stored on the server. The move-in report stays in the browser local storage.
 - The AI routes have a limit of 10 requests for each IP in one minute. The sample flows do not count.
