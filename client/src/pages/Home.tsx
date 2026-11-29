@@ -4,6 +4,7 @@ import CounterAgreement from "@/components/CounterAgreement";
 import FurnitureResult from "@/components/FurnitureResult";
 import FurnitureScan from "@/components/FurnitureScan";
 import MoveOut from "@/components/MoveOut";
+import Ratings from "@/pages/Ratings";
 import RiskCard from "@/components/RiskCard";
 import ScoreSeal from "@/components/ScoreSeal";
 import {
@@ -33,7 +34,7 @@ import {
 } from "@/lib/furniture";
 import { trpc } from "@/lib/trpc";
 
-type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter" | "moveOut";
+type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter" | "moveOut" | "ratings";
 
 const AI_ERROR = "Something went wrong. Please try again.";
 const SLOW_ERROR_MS = 40_000;
@@ -473,15 +474,19 @@ export default function Home() {
               {busySample ? "Loading the sample..." : "Try a sample agreement"}
             </button>
 
-            <div className="mt-5 rounded-md border border-dashed border-line bg-sheet px-4 py-3">
-              <p className="text-[13px] font-semibold text-ink">
-                Coming soon: Trusted landlords in Bangalore
-              </p>
-              <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
-                We rate landlords and PGs from real move-out reports. Pick a flat by trust, not only by
-                price.
-              </p>
-            </div>
+            <button
+              type="button"
+              onClick={() => setView("ratings")}
+              className="mt-5 w-full rounded-md border border-dashed border-line bg-sheet px-4 py-3 text-left"
+            >
+              <span className="block text-[13px] font-semibold text-ink">
+                Check a PG before you sign
+              </span>
+              <span className="mt-1 block text-[12px] leading-relaxed text-ink-soft">
+                Ratings from real move-out reports: the stars, the deposit that came back and the damage
+                that was already there.
+              </span>
+            </button>
 
             <p className="mt-6 text-xs leading-relaxed text-ink-soft">
               Your agreement is not saved. Each check is one AI request.
@@ -658,6 +663,7 @@ export default function Home() {
             onStartSample={startSampleMoveIn}
           />
         )}
+        {view === "ratings" && <Ratings onBack={() => setView("input")} />}
         {view === "counter" && (
           <CounterAgreement
             language={language}
