@@ -609,7 +609,12 @@ export default function Home() {
 
             <div className="mt-5 space-y-3 px-5">
               {shownRisks.map((item, index) => (
-                <RiskCard key={`${index}-${item.clause.slice(0, 24)}`} item={item} rank={index + 1} />
+                <RiskCard
+                  key={`${index}-${item.clause.slice(0, 24)}`}
+                  item={item}
+                  rank={index + 1}
+                  language={language}
+                />
               ))}
             </div>
             </div>
@@ -655,6 +660,7 @@ export default function Home() {
         )}
         {view === "counter" && (
           <CounterAgreement
+            language={language}
             rows={rows}
             changes={changes}
             photos={photos.map(photo => photo.preview)}

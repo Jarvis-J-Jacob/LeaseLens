@@ -37,3 +37,27 @@ describe("clause library", () => {
     expect(sharedWordCount("The tenant shall pay painting charge", "painting charge of rent")).toBe(2);
   });
 });
+
+describe("clause library translations", () => {
+  const FIELDS = ["plain_meaning_kn", "plain_meaning_hi", "safer_text_kn", "safer_text_hi"] as const;
+  const kannada = /[\u0C80-\u0CFF]/;
+  const devanagari = /[\u0900-\u097F]/;
+
+  it("gives every clause all 4 translated fields, none empty", () => {
+    for (const clause of LIBRARY) {
+      for (const field of FIELDS) {
+        const value = String(clause[field] ?? "").trim();
+        expect(value.length, `${clause.id} ${field}`).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it("writes Kannada fields in Kannada script and Hindi fields in Devanagari", () => {
+    for (const clause of LIBRARY) {
+      expect(kannada.test(clause.plain_meaning_kn), clause.id).toBe(true);
+      expect(kannada.test(clause.safer_text_kn), clause.id).toBe(true);
+      expect(devanagari.test(clause.plain_meaning_hi), clause.id).toBe(true);
+      expect(devanagari.test(clause.safer_text_hi), clause.id).toBe(true);
+    }
+  });
+});

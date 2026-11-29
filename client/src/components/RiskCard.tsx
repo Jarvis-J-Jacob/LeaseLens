@@ -3,28 +3,31 @@ import { Check, Copy } from "lucide-react";
 import {
   caseCategoryLabel,
   copyText,
-  outcomeLabel,
   riskColor,
   riskTag,
+  type Language,
   type RiskItem,
 } from "@/lib/lease";
+import { cardText, categoryWord } from "@/lib/cardText";
 
 type Props = {
   item: RiskItem;
   rank: number;
+  language: Language;
 };
 
-const MODEL_LAW_NOTE = "This is a model law. It is not in force in Karnataka yet.";
-const NO_LAW_LINE = "No rent law covers this clause. You can still ask for a change.";
-
 /** One risky clause, shown as an annotated page from the agreement. */
-export default function RiskCard({ item, rank }: Props) {
+export default function RiskCard({ item, rank, language }: Props) {
   const [copied, setCopied] = useState(false);
   const [copiedWording, setCopiedWording] = useState(false);
   const [showCases, setShowCases] = useState(false);
   const color = riskColor(item.risk);
   const law = item.law_reference?.trim() ?? "";
-  const safer = item.safer_text?.trim() ?? "";
+  const saferEn = item.safer_text?.trim() ?? "";
+  const safer =
+    language === "kn" ? item.safer_text_kn?.trim() || saferEn : language === "hi" ? item.safer_text_hi?.trim() || saferEn : saferEn;
+  const text = cardText(language);
+  const categoryLabel = categoryWord(language, item.category, caseCategoryLabel(item.category));
   const isModelLaw = /model tenancy act/i.test(law);
   const casesTotal = item.cases_total ?? 0;
   const casesRefund = item.cases_refund ?? 0;
@@ -76,27 +79,24 @@ export default function RiskCard({ item, rank }: Props) {
         </div>
         {law && (
           <div>
-            <p className="field-label">What the law says</p>
-            <p className="mt-0.5">{law === "None found" ? NO_LAW_LINE : law}</p>
+            <p className="field-label">{text.lawTitle}</p>
+            <p className="mt-0.5">{law === "None found" ? text.noLaw : law}</p>
             {isModelLaw && (
-              <p className="mt-1 text-xs leading-relaxed text-ink-soft">{MODEL_LAW_NOTE}</p>
+              <p className="mt-1 text-xs leading-relaxed text-ink-soft">{text.modelNote}</p>
             )}
           </div>
         )}
         {showCaseSection && (
           <div>
-            <p className="field-label">What courts decided</p>
-            <p className="mt-0.5">
-              In {casesRefund} of {casesTotal} home rental cases about{" "}
-              {caseCategoryLabel(item.category)}, the court ordered a refund.
-            </p>
+            <p className="field-label">{text.courtsTitle}</p>
+            <p className="mt-0.5">{text.caseSentence(casesRefund, casesTotal, categoryLabel)}</p>
             <button
               type="button"
               onClick={() => setShowCases(value => !value)}
               aria-expanded={showCases}
               className="mt-1 inline-flex min-h-11 items-center text-sm font-medium text-teal underline underline-offset-4"
             >
-              {showCases ? "Hide the cases" : "See the cases"}
+              {showCases ? text.hideCases : text.seeCases}
             </button>
             {showCases && (
               <ul className="mt-1 space-y-2 border-l-2 border-line pl-3">
@@ -105,7 +105,7 @@ export default function RiskCard({ item, rank }: Props) {
                     <span className="font-medium text-ink">{entry.name}</span>
                     <span className="text-ink-soft">
                       {" "}
-                      · {entry.court}, {entry.year} · {outcomeLabel(entry.outcome)}
+                      · {entry.court}, {entry.year} · {text.outcome[entry.outcome]}
                     </span>
                     <a
                       href={entry.source_url}
@@ -113,21 +113,19 @@ export default function RiskCard({ item, rank }: Props) {
                       rel="noopener noreferrer"
                       className="ml-1 whitespace-nowrap text-teal underline underline-offset-2"
                     >
-                      Source
+                      {text.source}
                     </a>
                   </li>
                 ))}
               </ul>
             )}
-            <p className="mt-2 text-xs leading-relaxed text-ink-soft">
-              Past cases do not decide your case.
-            </p>
+            <p className="mt-2 text-xs leading-relaxed text-ink-soft">{text.pastCases}</p>
           </div>
         )}
         {safer && (
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
-              <p className="field-label">Fairer wording</p>
+              <p className="field-label">{text.fairerTitle}</p>
               <p className="mt-1 text-[0.9375rem] leading-relaxed text-teal-deep">{safer}</p>
             </div>
             <button
