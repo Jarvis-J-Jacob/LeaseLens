@@ -7,49 +7,77 @@
       "risk": "High",
       "meaning": "The tenant must stay 11 months. If they leave earlier, they lose the entire security deposit.",
       "why_it_matters": "The tenant could lose the full deposit (Rs. 3,50,000), far more than two months' rent, if they leave early.",
-      "ask_landlord": "Can we change the clause so I only forfeit a proportionate part of the deposit if I leave early, instead of the full deposit?"
+      "ask_landlord": "Can we change the clause so I only forfeit a proportionate part of the deposit if I leave early, instead of the full deposit?",
+      "category": "lock-in",
+      "library_id": "LL-BLR-009",
+      "law_reference": "Karnataka Rent Act 1999, s.27(2) (eviction only on stated grounds); no statutory lock-in",
+      "safer_text": "Lock-in period: 6 months. If the tenant leaves earlier, he pays rent for the unexpired lock-in period only, and the deposit is not forfeited."
     },
     {
       "clause": "The rent increases by 10% every 6 months during the tenancy and during any renewal of this agreement.",
       "risk": "High",
       "meaning": "Rent goes up 10% twice a year (every six months) while you live here and at renewal.",
       "why_it_matters": "Frequent increases can more than double expected costs; two 10% rises in a year raise rent about 21%, costing thousands extra (e.g. Rs. 35,000×21% ≈ Rs. 7,350/month).",
-      "ask_landlord": "Could we limit rent increases to once a year and keep increases to a maximum of 5–10% per year?"
+      "ask_landlord": "Could we limit rent increases to once a year and keep increases to a maximum of 5–10% per year?",
+      "category": "rent-increase",
+      "library_id": "LL-BLR-041",
+      "law_reference": "Karnataka Rent Act 1999, s.9(1) (rent increase only for agreed improvement cost, capped at 10% a year)",
+      "safer_text": "Rent may be revised once in 12 months, by 5% to 10% at most, by written agreement."
     },
     {
       "clause": "The tenant pays a security deposit of Rs. 3,50,000, which is equal to 10 months of rent, before taking possession of the flat.",
       "risk": "High",
       "meaning": "Tenant must pay Rs. 3,50,000 up front as deposit, equal to ten months' rent.",
       "why_it_matters": "A 10-month deposit is excessive compared with local practice and ties up Rs. 3,50,000 that the tenant cannot use.",
-      "ask_landlord": "Can we reduce the deposit to 2–3 months' rent, which is common practice for unfurnished flats in Bengaluru?"
+      "ask_landlord": "Can we reduce the deposit to 2–3 months' rent, which is common practice for unfurnished flats in Bengaluru?",
+      "category": "deposit",
+      "library_id": "LL-BLR-001",
+      "law_reference": "Model Tenancy Act 2021, s.11(1)(a) (model law, not yet in force in Karnataka)",
+      "safer_text": "The tenant shall pay a refundable, interest-free security deposit equal to two months rent before taking possession."
     },
     {
       "clause": "The landlord or the landlord's agent may enter the flat at any time without notice, to inspect the flat or to show the flat to other people.",
       "risk": "High",
       "meaning": "The landlord can enter the flat anytime without telling the tenant first.",
       "why_it_matters": "No-notice entry removes the tenant's right to quiet enjoyment and can cause privacy and safety problems.",
-      "ask_landlord": "Please state that landlord will give prior notice and come only at reasonable hours, except for real emergencies."
+      "ask_landlord": "Please state that landlord will give prior notice and come only at reasonable hours, except for real emergencies.",
+      "category": "landlord-entry",
+      "library_id": "LL-BLR-065",
+      "law_reference": "Model Tenancy Act 2021, s.17(1) (entry after 24 hours written notice)",
+      "safer_text": "The landlord may enter only after 24 hours written notice, at a reasonable time, except in an emergency."
     },
     {
       "clause": "The tenant pays for all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
       "risk": "High",
       "meaning": "The tenant must pay for every repair, even major structural or system repairs.",
       "why_it_matters": "Major repairs can cost more than two months' rent (e.g. structural or waterproofing work can be Rs. 50,000+).",
-      "ask_landlord": "Can we make the landlord responsible for structural, waterproofing, plumbing mains and major wiring repairs instead of the tenant?"
+      "ask_landlord": "Can we make the landlord responsible for structural, waterproofing, plumbing mains and major wiring repairs instead of the tenant?",
+      "category": "repairs",
+      "library_id": "LL-BLR-057",
+      "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in good and tenantable repair)",
+      "safer_text": "The landlord carries out structural, waterproofing and major plumbing and electrical repairs; the tenant does minor day-to-day repairs."
     },
     {
       "clause": "The tenant pays a painting charge of one month of rent (Rs. 35,000). The landlord deducts this amount from the security deposit at the end of the tenancy, in addition to any damage charges.",
       "risk": "Medium",
       "meaning": "Landlord will take Rs. 35,000 from the deposit for painting, and may also deduct for other damages.",
       "why_it_matters": "This costs one month rent (Rs. 35,000) and could be charged even if painting wasn't necessary, increasing tenant's final cost.",
-      "ask_landlord": "Can the painting charge be clarified as a fixed deduction from the deposit only if painting is needed, and not be extra to damage charges?"
+      "ask_landlord": "Can the painting charge be clarified as a fixed deduction from the deposit only if painting is needed, and not be extra to damage charges?",
+      "category": "painting-charges",
+      "library_id": "LL-BLR-025",
+      "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in tenantable repair, wear and tear excepted)",
+      "safer_text": "No fixed painting charge applies. The tenant pays only for damage beyond normal wear and tear, proved with photos and a quote."
     },
     {
       "clause": "The landlord can keep the security deposit for 60 days after the tenant leaves the flat, to check for damage.",
       "risk": "Low",
       "meaning": "The landlord may hold the deposit for 60 days after tenancy ends before returning it.",
       "why_it_matters": "A 60-day hold delays access to the deposit (Rs. 3,50,000) and may be longer than common practice (often 30 days).",
-      "ask_landlord": "Could you return the deposit within 30 days after checkout instead of keeping it for 60 days?"
+      "ask_landlord": "Could you return the deposit within 30 days after checkout instead of keeping it for 60 days?",
+      "category": "deductions-at-move-out",
+      "library_id": "LL-BLR-107",
+      "law_reference": "Model Tenancy Act 2021, s.11(2) (refund on taking over possession)",
+      "safer_text": "Deductions are recorded in the joint handover inspection, and the balance is refunded within 15 days."
     }
   ],
   "translations": {

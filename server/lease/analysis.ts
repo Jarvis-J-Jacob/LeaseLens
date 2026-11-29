@@ -1,4 +1,5 @@
 import { invokeLLM, type InvokeResult } from "../_core/llm";
+import { enrichWithLibrary, RISK_CATEGORIES } from "./library";
 
 /** Low-cost reasoning model with strict JSON-schema output. */
 const MODEL = "gpt-5-mini";
@@ -14,6 +15,14 @@ export type RiskItem = {
   meaning: string;
   why_it_matters: string;
   ask_landlord: string;
+  /** One of the 14 library categories, or "other". */
+  category?: string;
+  /** Library entry id, or "" when no entry matches. */
+  library_id?: string;
+  /** Law section from the library, or "" when no entry matches. */
+  law_reference?: string;
+  /** Fairer wording from the library, or "" when no entry matches. */
+  safer_text?: string;
 };
 
 export type Analysis = {
@@ -50,8 +59,9 @@ const ANALYSIS_SCHEMA = {
           meaning: { type: "string" },
           why_it_matters: { type: "string" },
           ask_landlord: { type: "string" },
+          category: { type: "string", enum: RISK_CATEGORIES },
         },
-        required: ["clause", "risk", "meaning", "why_it_matters", "ask_landlord"],
+        required: ["clause", "risk", "meaning", "why_it_matters", "ask_landlord", "category"],
         additionalProperties: false,
       },
     },
@@ -100,6 +110,8 @@ For each risky clause, return these fields:
 - meaning: what the clause means, in 1 or 2 short sentences.
 - why_it_matters: the possible cost or problem for the tenant, in 1 sentence. Give a rupee amount when the rent is in the text.
 - ask_landlord: 1 polite sentence that the tenant can say to the landlord to change the clause.
+- category: the topic of the clause. Use exactly one of these words: ${RISK_CATEGORIES.join(", ")}.
+  Use "other" when no category fits.
 
 Compare each clause with common practice in Bangalore:
 - Security deposit: 2 to 3 months of rent is common for unfurnished flats. 5 to 10 months is high.
@@ -178,13 +190,16 @@ function validateAnalysis(value: unknown): Analysis {
   if (!data || !Array.isArray(data.risks)) throw new Error("Invalid analysis shape");
   const risks: RiskItem[] = data.risks
     .filter(item => item && typeof item.clause === "string" && item.clause.trim().length > 0)
-    .map(item => ({
-      clause: String(item.clause).trim(),
-      risk: asRiskLevel(item.risk),
-      meaning: String(item.meaning ?? "").trim(),
-      why_it_matters: String(item.why_it_matters ?? "").trim(),
-      ask_landlord: String(item.ask_landlord ?? "").trim(),
-    }));
+    .map(item =>
+      enrichWithLibrary({
+        clause: String(item.clause).trim(),
+        risk: asRiskLevel(item.risk),
+        meaning: String(item.meaning ?? "").trim(),
+        why_it_matters: String(item.why_it_matters ?? "").trim(),
+        ask_landlord: String(item.ask_landlord ?? "").trim(),
+        category: item.category,
+      })
+    );
   const score = Math.max(10, Math.min(95, Math.round(Number(data.lease_score ?? 50))));
   return {
     lease_score: Number.isFinite(score) ? score : 50,

@@ -12,6 +12,14 @@ export type RiskItem = {
   meaning: string;
   why_it_matters: string;
   ask_landlord: string;
+  /** One of the 14 library categories, or "other". */
+  category?: string;
+  /** Library entry id, or "" when no entry matches. */
+  library_id?: string;
+  /** Law section from the library, or "" when no entry matches. */
+  law_reference?: string;
+  /** Fairer wording from the library, or "" when no entry matches. */
+  safer_text?: string;
 };
 
 export type Analysis = {

@@ -158,7 +158,9 @@ export const appRouter = router({
     counterClauses: publicProcedure
       .input(
         z.object({
-          risks: z.array(z.object({ clause: z.string(), risk: z.string() })).max(30),
+          risks: z
+            .array(z.object({ clause: z.string(), risk: z.string(), safer_text: z.string().max(2000).optional() }))
+            .max(30),
           sample: z.boolean(),
         })
       )
@@ -168,7 +170,7 @@ export const appRouter = router({
           const items = input.risks.map(risk => ({
             clause: risk.clause,
             risk: risk.risk,
-            fairer: byClause.get(risk.clause) ?? "",
+            fairer: risk.safer_text?.trim() || (byClause.get(risk.clause) ?? ""),
           }));
           if (items.every(item => item.fairer)) return { items };
         }
