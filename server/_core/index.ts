@@ -11,6 +11,10 @@ import { serveStatic, setupVite } from "./vite";
 async function startServer() {
   const app = express();
   app.set("trust proxy", true);
+  // TEMP: count the proxies in front of the live app. Remove after one request.
+  app.get("/api/ip-test", (req, res) => {
+    res.json({ ips: req.ips, ip: req.ip, xff: req.headers["x-forwarded-for"] ?? null, socket: req.socket.remoteAddress });
+  });
   const server = createServer(app);
   // Configure body parser with larger size limit for file uploads
   app.use(express.json({ limit: "50mb" }));
