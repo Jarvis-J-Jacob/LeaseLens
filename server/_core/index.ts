@@ -8,9 +8,13 @@ import { appRouter } from "../routers";
 import { createContext } from "./context";
 import { serveStatic, setupVite } from "./vite";
 
+import { TRUSTED_PROXY_HOPS } from "./ip";
+
 async function startServer() {
   const app = express();
-  app.set("trust proxy", true);
+  // The live app has 2 proxies (a CDN and the platform router). Do not use "true": that trusts
+  // a fake X-Forwarded-For header. See server/_core/ip.ts.
+  app.set("trust proxy", TRUSTED_PROXY_HOPS);
   const server = createServer(app);
   // Configure body parser with larger size limit for file uploads
   app.use(express.json({ limit: "50mb" }));

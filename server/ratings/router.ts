@@ -15,6 +15,7 @@ import {
   type PlaceSummary,
 } from "./logic";
 import { hashIp } from "./ip";
+import { getClientIp } from "../_core/ip";
 import { verifyRatingToken } from "./token";
 
 type PlaceRow = {
@@ -39,11 +40,6 @@ function placeValues(place: { name: string; type: string; area: string }) {
   return { name: place.name, type: place.type as "PG" | "co-living" | "property manager", area: place.area };
 }
 
-/** The same IP reading as rateLimit in server/routers.ts. */
-function clientIpOf(ctx: { req: { ip?: string; headers: Record<string, unknown> } }): string {
-  const forwarded = String(ctx.req.headers["x-forwarded-for"] ?? "");
-  return ctx.req.ip || forwarded.split(",")[0].trim() || "unknown";
-}
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -92,7 +88,7 @@ export const placesRouter = router({
       if (!checked.ok) bad(checked.error);
       const db = await getDb();
       if (!db) throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "DB_UNAVAILABLE" });
-      const ipHash = hashIp(clientIpOf(ctx));
+      const ipHash = hashIp(getClientIp(ctx.req));
       const since = new Date(Date.now() - DAY_MS);
       const today = await db
         .select({ id: places.id })
@@ -133,7 +129,7 @@ export const placesRouter = router({
       const db = await getDb();
       if (!db) throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "DB_UNAVAILABLE" });
 
-      const ipHash = hashIp(clientIpOf(ctx));
+      const ipHash = hashIp(getClientIp(ctx.req));
       const since = new Date(Date.now() - DAY_MS);
       const fromIp = await db
         .select({ id: ratings.id })
@@ -190,7 +186,7 @@ export const placesRouter = router({
     .mutation(async ({ input, ctx }) => {
       const db = await getDb();
       if (!db) throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "DB_UNAVAILABLE" });
-      const ipHash = hashIp(clientIpOf(ctx));
+      const ipHash = hashIp(getClientIp(ctx.req));
       const since = new Date(Date.now() - DAY_MS);
       const today = await db
         .select({ id: placeFlags.id })
