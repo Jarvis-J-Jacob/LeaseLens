@@ -13,6 +13,7 @@ import {
 import sampleData from "./lease/sampleData.json";
 import { isSampleAgreement, SAMPLE_AGREEMENT } from "./lease/sample";
 import { compareMoveOut, counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
+import { placesRouter } from "./ratings/router";
 import sampleFurniture from "./lease/sampleFurniture.json";
 import sampleMoveOut from "./lease/sampleMoveOut.json";
 import type { SavedFurniture } from "./lease/furniture";
@@ -55,6 +56,7 @@ const analysisSchema = z.object({
 });
 
 export const appRouter = router({
+  places: placesRouter,
   // if you need to use socket.io, read and register route in server/_core/index.ts, all api should start with '/api/' so that the gateway can route correctly
   system: systemRouter,
   auth: router({

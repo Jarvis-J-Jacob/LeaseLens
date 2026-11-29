@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Camera, MessageCircle } from "lucide-react";
 import { trpc } from "@/lib/trpc";
+import RatingCard from "@/components/RatingCard";
 import {
   photoToDataUrl,
   type MoveInReport,
@@ -69,6 +70,11 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [items, setItems] = useState<Item[] | null>(null);
+  const [ratingReportId] = useState(
+    () =>
+      report?.reportId ??
+      `LL-MO-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`
+  );
   const [before, setBefore] = useState<string[]>(report ? report.photos.slice(0, 4) : []);
   const fileInput = useRef<HTMLInputElement | null>(null);
   const beforeInput = useRef<HTMLInputElement | null>(null);
@@ -311,6 +317,11 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
           >
             <MessageCircle className="h-4 w-4" /> Share deposit report
           </button>
+          <RatingCard
+            reportId={ratingReportId}
+            newDamageCount={items.filter(item => item.status === "New damage").length}
+            alreadyThereCount={items.filter(item => item.status === "Already there").length}
+          />
         </div>
       )}
     </section>

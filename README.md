@@ -24,6 +24,7 @@ Live app: https://leaselens-dxennkzs.manus.space
 - **Furniture scan.** Reads the furniture list (for example Annexure A) from the agreement. The user can add, edit and remove items. The user adds up to 10 photos, with the camera on phones. A vision model reports the item, the count, the condition and the visible issues for each photo. A table shows Missing, Damaged and OK for each item, and the photo of each damaged item.
 - **Counter agreement.** Three parts: the proposed changes with High and Medium risk tags, the move-in condition report with the photos, and the tenant protection clause. The PDF has the date, the time, a report ID (`LL-2026-4F7K`) and a time stamp on each photo. The user can download the PDF or share the text on WhatsApp.
 - **Deposit Shield (move-out check).** The user adds new photos of the same items. LeaseLens compares each move-in photo with its move-out photo and tags each item as "Already there", "New damage" or "No change". A summary shows how many issues were already there, and the user can share a deposit report on WhatsApp.
+- **PG and co-living ratings.** After a move-out check, a card asks "Is this a PG or a co-living flat? Rate it." The user picks a business (a PG, a co-living brand or a property manager) or adds one (name, type, area), gives 1 to 5 stars and says how much deposit came back. The counts of new damage and of damage that was already there come from the move-out check and cannot be changed. A rating needs a move-out report; one report gives one rating; one browser gives 5 ratings in one day. The "Check a PG before you sign" screen searches by name or area and shows the average stars, the number of ratings, how many tenants got the full deposit back and the share of damage that was already there. A place shows its numbers after 3 ratings. Photos, report details and private people are never public. A "Report this place" link saves a flag and keeps the place visible.
 
 ## Tech stack
 
@@ -64,6 +65,8 @@ pnpm start    # Run the production build
 pnpm test     # Run the tests
 pnpm tsx scripts/build-sample.ts   # Make the saved sample result again
 pnpm tsx scripts/smoke.ts          # Test analyze and translate against a running server
+pnpm db:migrate                    # Make the database tables (places, ratings, placeFlags)
+pnpm tsx scripts/seed-places.ts    # Add the 3 sample places with sample ratings (one time)
 ```
 
 ### Environment variables
@@ -76,11 +79,22 @@ pnpm tsx scripts/smoke.ts          # Test analyze and translate against a runnin
 | `MANUS_JWT_SECRET` | Secret that signs the session cookie |
 | `MANUS_OAUTH_API_URL` | Manus OAuth portal URL (not used by LeaseLens) |
 | `OWNER_OPEN_ID` | Manus user ID of the owner (not used by LeaseLens) |
-| `DATABASE_URL` | Database URL. LeaseLens keeps no database |
+| `DATABASE_URL` | MySQL URL of the Manus managed database (for the PG and co-living ratings). Leave it empty for the agreement check only |
 | `PORT` | Server port. The default is 3000 |
 | `NODE_ENV` | `development` or `production` |
 
 Never commit the `.env` file. Commit only `.env.example`.
+
+## Database setup
+The ratings use the Manus platform database (MySQL) through Drizzle. The tables are in `drizzle/schema.ts`:
+`places` (name, type, area, sample flag), `ratings` (one row for each move-out report; `reportId` is unique) and
+`placeFlags` (the "Report this place" flags).
+
+1. Set `DATABASE_URL` in `.env` to the MySQL URL of the database. Do not commit it.
+2. Run `pnpm db:migrate`. The migrations are in `drizzle/`.
+3. Run `pnpm tsx scripts/seed-places.ts` one time. It adds the 3 sample places, marked "Sample data". The script skips a place that already exists, so it never overwrites real ratings.
+
+To change a table, edit `drizzle/schema.ts`, then run `pnpm db:push` (generate and migrate).
 
 ## Project structure
 
@@ -102,6 +116,13 @@ Never commit the `.env` file. Commit only `.env.example`.
 | `server/lease/sample.ts` | The sample Bangalore rental agreement |
 | `server/lease/sampleData.json` | The saved sample result in 3 languages |
 | `server/routers.ts` | The `lease` tRPC procedures |
+| `server/ratings/logic.ts` | The rating rules: input checks, summary, daily limit |
+| `server/ratings/router.ts` | The `places` tRPC procedures (search, create, rate, flag) |
+| `drizzle/schema.ts` | The database tables: users, places, ratings, placeFlags |
+| `drizzle/0001_*.sql` | The migration that makes the ratings tables |
+| `scripts/seed-places.ts` | Adds the 3 sample places with sample ratings |
+| `client/src/components/RatingCard.tsx` | The rating card after a move-out check |
+| `client/src/pages/Ratings.tsx` | The "Check a PG before you sign" screen |
 | `scripts/build-sample.ts` | Makes the saved sample result |
 | `scripts/build-furniture-sample.ts` | Makes the saved sample furniture answer |
 | `scripts/smoke.ts` | Tests the main procedures |
