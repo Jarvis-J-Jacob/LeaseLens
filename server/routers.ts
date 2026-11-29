@@ -14,6 +14,7 @@ import sampleData from "./lease/sampleData.json";
 import { isSampleAgreement, SAMPLE_AGREEMENT } from "./lease/sample";
 import { compareMoveOut, counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
 import { placesRouter } from "./ratings/router";
+import { ratingTokenForCheck } from "./ratings/token";
 import sampleFurniture from "./lease/sampleFurniture.json";
 import sampleMoveOut from "./lease/sampleMoveOut.json";
 import type { SavedFurniture } from "./lease/furniture";
@@ -194,14 +195,23 @@ export const appRouter = router({
             .array(z.object({ item: z.string(), photo: imageDataUrl }))
             .max(10),
           sample: z.boolean(),
+          /** The report ID from the move-in report, when there is one. */
+          reportId: z.string().regex(/^[A-Za-z0-9-]{8,40}$/).optional(),
         })
       )
       .mutation(async ({ input, ctx }) => {
-        if (input.sample) return { items: sampleMoveOut.items };
+        if (input.sample) {
+          // Sample data cannot be rated: there is no rating token.
+          return { items: sampleMoveOut.items, ratingToken: null };
+        }
         if (input.photos.length === 0) throw new TRPCError({ code: "BAD_REQUEST", message: "NO_PHOTOS" });
         rateLimit(ctx);
         try {
-          return { items: await compareMoveOut(input.moveIn, input.photos) };
+          const items = await compareMoveOut(input.moveIn, input.photos);
+          const reportId =
+            input.reportId ??
+            `LL-MO-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+          return { items, ratingToken: ratingTokenForCheck({ sample: false, reportId, items }) };
         } catch (error) {
           console.error("[Lease] Move-out check failed:", error);
           throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "MOVEOUT_FAILED" });

@@ -18,12 +18,13 @@ const ERRORS: Record<string, string> = {
 };
 
 type Props = {
-  reportId: string;
+  /** The signed token from a real move-out check. A sample check has no token. */
+  token: string | null;
   newDamageCount: number;
   alreadyThereCount: number;
 };
 
-export default function RatingCard({ reportId, newDamageCount, alreadyThereCount }: Props) {
+export default function RatingCard({ token, newDamageCount, alreadyThereCount }: Props) {
   const utils = trpc.useUtils();
   const search = trpc.places.search.useQuery({ query: "" });
   const rate = trpc.places.rate.useMutation();
@@ -48,6 +49,7 @@ export default function RatingCard({ reportId, newDamageCount, alreadyThereCount
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
     setError("");
+    if (!token) return setError("Sample data cannot be rated. Run a move-out check with your photos.");
     if (!adding && placeId === null) return setError(ERRORS.PLACE_REQUIRED);
     if (stars < 1) return setError("Pick 1 to 5 stars.");
     if (!deposit) return setError("Pick how much deposit came back.");
@@ -57,9 +59,7 @@ export default function RatingCard({ reportId, newDamageCount, alreadyThereCount
         place: adding ? { name, type, area } : undefined,
         stars,
         depositReturned: deposit,
-        newDamageCount,
-        alreadyThereCount,
-        reportId,
+        token,
         browserId: getBrowserId(),
       });
       setSaved(true);
@@ -91,7 +91,11 @@ export default function RatingCard({ reportId, newDamageCount, alreadyThereCount
         private person. The public page shows only the stars and the counts.
       </p>
 
-      {saved ? (
+      {!token ? (
+        <p className="mt-3 rounded-md border border-line bg-white px-3 py-2 text-[13px] text-ink-soft">
+          Sample data cannot be rated. Run a move-out check with your own photos to give a rating.
+        </p>
+      ) : saved ? (
         <div className="mt-3">
           <p className="text-[14px] font-semibold text-teal-deep">Thank you. Your rating is saved.</p>
           <p className="mt-1 text-[12px] text-ink-soft">

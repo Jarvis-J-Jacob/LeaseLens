@@ -75,16 +75,18 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
       report?.reportId ??
       `LL-MO-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`
   );
+  const [ratingToken, setRatingToken] = useState<string | null>(null);
   const [before, setBefore] = useState<string[]>(report ? report.photos.slice(0, 4) : []);
   const fileInput = useRef<HTMLInputElement | null>(null);
   const beforeInput = useRef<HTMLInputElement | null>(null);
 
   async function onBeforeFiles(event: React.ChangeEvent<HTMLInputElement>) {
     const files = event.target.files;
+    const picked = files ? Array.from(files) : [];
     event.target.value = "";
-    if (!files || files.length === 0) return;
+    if (picked.length === 0) return;
     const added: string[] = [];
-    for (const file of Array.from(files).slice(0, 4)) {
+    for (const file of picked.slice(0, 4)) {
       try {
         added.push(await photoToDataUrl(file));
       } catch {
@@ -96,12 +98,13 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
 
   async function onFiles(event: React.ChangeEvent<HTMLInputElement>) {
     const files = event.target.files;
+    const picked = files ? Array.from(files) : [];
     event.target.value = "";
-    if (!files || files.length === 0) return;
+    if (picked.length === 0) return;
     setError("");
     const room = 10 - photos.length;
     const next: Photo[] = [];
-    for (const file of Array.from(files).slice(0, room)) {
+    for (const file of picked.slice(0, room)) {
       try {
         const dataUrl = await photoToDataUrl(file);
         next.push({ preview: dataUrl, dataUrl, takenAt: Date.now() });
@@ -139,20 +142,26 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
         photos: photos.map(photo => photo.dataUrl ?? "").filter(Boolean),
         moveIn,
         sample,
+        reportId: ratingReportId,
       };
       if (sample) {
         const data = await Promise.race([
           check.mutateAsync(payload),
-          new Promise<{ items: Item[] }>(resolve => window.setTimeout(() => resolve({ items: SAMPLE_ANSWER }), 15000)),
+          new Promise<{ items: Item[]; ratingToken: null }>(resolve =>
+            window.setTimeout(() => resolve({ items: SAMPLE_ANSWER, ratingToken: null }), 15000)
+          ),
         ]);
         setItems((data.items as Item[]).length > 0 ? (data.items as Item[]) : SAMPLE_ANSWER);
+        setRatingToken(null);
       } else {
         const data = await check.mutateAsync(payload);
         setItems(data.items as Item[]);
+        setRatingToken(data.ratingToken ?? null);
       }
     } catch (err) {
       if (sample) {
         setItems(SAMPLE_ANSWER);
+        setRatingToken(null);
       } else {
         const code = (err as { data?: { code?: string } } | null)?.data?.code;
         setError(
@@ -318,7 +327,7 @@ export default function MoveOut({ report, onBack, onStartSample }: Props) {
             <MessageCircle className="h-4 w-4" /> Share deposit report
           </button>
           <RatingCard
-            reportId={ratingReportId}
+            token={ratingToken}
             newDamageCount={items.filter(item => item.status === "New damage").length}
             alreadyThereCount={items.filter(item => item.status === "Already there").length}
           />

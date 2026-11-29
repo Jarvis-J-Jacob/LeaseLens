@@ -9,6 +9,8 @@ export type DepositResult = (typeof DEPOSIT_RESULTS)[number];
 export const MAX_TEXT = 80;
 export const MAX_COUNT = 50;
 export const DAILY_RATING_LIMIT = 5;
+export const DAILY_CREATE_LIMIT = 5;
+export const DAILY_FLAG_LIMIT = 10;
 /** A place needs this many ratings before we show its numbers. */
 export const MIN_RATINGS = 3;
 

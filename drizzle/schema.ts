@@ -37,6 +37,8 @@ export const places = mysqlTable("places", {
   area: varchar("area", { length: 80 }).notNull(),
   /** Demo data, shown with a "Sample data" mark. */
   isSample: boolean("isSample").default(false).notNull(),
+  /** HMAC-SHA256 hash of the IP address that added the place. Used for the daily limit only. */
+  ipHash: varchar("ipHash", { length: 64 }),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 });
 export type Place = typeof places.$inferSelect;
@@ -53,13 +55,19 @@ export const ratings = mysqlTable(
     placeId: int("placeId").notNull(),
     reportId: varchar("reportId", { length: 40 }).notNull().unique(),
     browserId: varchar("browserId", { length: 64 }).notNull(),
+    /** HMAC-SHA256 hash of the IP address. Used for the daily limit only. */
+    ipHash: varchar("ipHash", { length: 64 }),
     stars: int("stars").notNull(),
     depositReturned: mysqlEnum("depositReturned", ["full", "part", "none"]).notNull(),
     newDamageCount: int("newDamageCount").notNull().default(0),
     alreadyThereCount: int("alreadyThereCount").notNull().default(0),
     createdAt: timestamp("createdAt").defaultNow().notNull(),
   },
-  table => [index("idx_ratings_place").on(table.placeId), index("idx_ratings_browser").on(table.browserId)]
+  table => [
+    index("idx_ratings_place").on(table.placeId),
+    index("idx_ratings_browser").on(table.browserId),
+    index("idx_ratings_ip").on(table.ipHash),
+  ]
 );
 export type Rating = typeof ratings.$inferSelect;
 export type InsertRating = typeof ratings.$inferInsert;
@@ -69,6 +77,8 @@ export const placeFlags = mysqlTable("placeFlags", {
   id: int("id").autoincrement().primaryKey(),
   placeId: int("placeId").notNull(),
   reason: varchar("reason", { length: 200 }),
+  /** HMAC-SHA256 hash of the IP address. Used for the daily limit only. */
+  ipHash: varchar("ipHash", { length: 64 }),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 });
 export type PlaceFlag = typeof placeFlags.$inferSelect;

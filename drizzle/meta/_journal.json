@@ -15,6 +15,13 @@
       "when": 1795928842821,
       "tag": "0001_odd_zemo",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1795931742675,
+      "tag": "0002_blue_mysterio",
+      "breakpoints": true
     }
   ]
 }
