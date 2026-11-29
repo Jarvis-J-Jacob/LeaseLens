@@ -1,6 +1,13 @@
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
-import { copyText, riskColor, riskTag, type RiskItem } from "@/lib/lease";
+import {
+  caseCategoryLabel,
+  copyText,
+  outcomeLabel,
+  riskColor,
+  riskTag,
+  type RiskItem,
+} from "@/lib/lease";
 
 type Props = {
   item: RiskItem;
@@ -14,10 +21,15 @@ const NO_LAW_LINE = "No rent law covers this clause. You can still ask for a cha
 export default function RiskCard({ item, rank }: Props) {
   const [copied, setCopied] = useState(false);
   const [copiedWording, setCopiedWording] = useState(false);
+  const [showCases, setShowCases] = useState(false);
   const color = riskColor(item.risk);
   const law = item.law_reference?.trim() ?? "";
   const safer = item.safer_text?.trim() ?? "";
   const isModelLaw = /model tenancy act/i.test(law);
+  const casesTotal = item.cases_total ?? 0;
+  const casesRefund = item.cases_refund ?? 0;
+  const cases = item.cases ?? [];
+  const showCaseSection = casesTotal >= 2 && cases.length > 0;
 
   async function onCopy() {
     const ok = await copyText(item.ask_landlord);
@@ -69,6 +81,47 @@ export default function RiskCard({ item, rank }: Props) {
             {isModelLaw && (
               <p className="mt-1 text-xs leading-relaxed text-ink-soft">{MODEL_LAW_NOTE}</p>
             )}
+          </div>
+        )}
+        {showCaseSection && (
+          <div>
+            <p className="field-label">What courts decided</p>
+            <p className="mt-0.5">
+              In {casesRefund} of {casesTotal} home rental cases about{" "}
+              {caseCategoryLabel(item.category)}, the court ordered a refund.
+            </p>
+            <button
+              type="button"
+              onClick={() => setShowCases(value => !value)}
+              aria-expanded={showCases}
+              className="mt-1 inline-flex min-h-11 items-center text-sm font-medium text-teal underline underline-offset-4"
+            >
+              {showCases ? "Hide the cases" : "See the cases"}
+            </button>
+            {showCases && (
+              <ul className="mt-1 space-y-2 border-l-2 border-line pl-3">
+                {cases.map(entry => (
+                  <li key={entry.source_url} className="text-sm leading-snug">
+                    <span className="font-medium text-ink">{entry.name}</span>
+                    <span className="text-ink-soft">
+                      {" "}
+                      · {entry.court}, {entry.year} · {outcomeLabel(entry.outcome)}
+                    </span>
+                    <a
+                      href={entry.source_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-1 whitespace-nowrap text-teal underline underline-offset-2"
+                    >
+                      Source
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p className="mt-2 text-xs leading-relaxed text-ink-soft">
+              Past cases do not decide your case.
+            </p>
           </div>
         )}
         {safer && (

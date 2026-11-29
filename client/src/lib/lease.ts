@@ -20,6 +20,21 @@ export type RiskItem = {
   law_reference?: string;
   /** Fairer wording from the library, or "" when no entry matches. */
   safer_text?: string;
+  /** Number of residential cases in the same category (0 when fewer than 2). */
+  cases_total?: number;
+  /** Number of those cases where the court ordered a refund. */
+  cases_refund?: number;
+  /** The cases, newest first. */
+  cases?: CourtCase[];
+};
+
+/** One residential deposit case from the saved case list. */
+export type CourtCase = {
+  name: string;
+  court: string;
+  year: number;
+  outcome: "tenant won" | "landlord won" | "partly";
+  source_url: string;
 };
 
 export type Analysis = {
@@ -55,6 +70,36 @@ export function sortRisks(risks: RiskItem[]): RiskItem[] {
     .map((item, index) => ({ item, index }))
     .sort((a, b) => RISK_ORDER[a.item.risk] - RISK_ORDER[b.item.risk] || a.index - b.index)
     .map(entry => entry.item);
+}
+
+/** Words used in the court-case sentence for each library category. */
+export const CASE_CATEGORY_LABEL: Record<string, string> = {
+  deposit: "deposits",
+  "painting-charges": "painting charges",
+  "cleaning-charges": "cleaning charges",
+  repairs: "repairs",
+  maintenance: "maintenance charges",
+  "notice-period": "notice periods",
+  "deductions-at-move-out": "deposit deductions at move-out",
+  "landlord-entry": "landlord entry",
+  "lock-in": "lock-in periods",
+  "rent-increase": "rent increases",
+  subletting: "subletting",
+  pets: "pets",
+  guests: "guests",
+  "broker-fees": "broker fees",
+  other: "other topics",
+};
+
+export function caseCategoryLabel(category?: string): string {
+  return CASE_CATEGORY_LABEL[category ?? ""] ?? "rental deposit";
+}
+
+/** Short result words for the case list. */
+export function outcomeLabel(outcome: string): string {
+  if (outcome === "tenant won") return "Tenant won";
+  if (outcome === "landlord won") return "Landlord won";
+  return "Partly";
 }
 
 export type ScoreBand = {

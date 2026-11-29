@@ -11,7 +11,10 @@
       "category": "lock-in",
       "library_id": "LL-BLR-009",
       "law_reference": "Karnataka Rent Act 1999, s.27(2) (eviction only on stated grounds); no statutory lock-in",
-      "safer_text": "Lock-in period: 6 months. If the tenant leaves earlier, he pays rent for the unexpired lock-in period only, and the deposit is not forfeited."
+      "safer_text": "Lock-in period: 6 months. If the tenant leaves earlier, he pays rent for the unexpired lock-in period only, and the deposit is not forfeited.",
+      "cases_total": 0,
+      "cases_refund": 0,
+      "cases": []
     },
     {
       "clause": "The rent increases by 10% every 6 months during the tenancy and during any renewal of this agreement.",
@@ -22,7 +25,10 @@
       "category": "rent-increase",
       "library_id": "LL-BLR-041",
       "law_reference": "Karnataka Rent Act 1999, s.9(1) (rent increase only for agreed improvement cost, capped at 10% a year)",
-      "safer_text": "Rent may be revised once in 12 months, by 5% to 10% at most, by written agreement."
+      "safer_text": "Rent may be revised once in 12 months, by 5% to 10% at most, by written agreement.",
+      "cases_total": 0,
+      "cases_refund": 0,
+      "cases": []
     },
     {
       "clause": "The tenant pays a security deposit of Rs. 3,50,000, which is equal to 10 months of rent, before taking possession of the flat.",
@@ -33,7 +39,51 @@
       "category": "deposit",
       "library_id": "LL-BLR-001",
       "law_reference": "Model Tenancy Act 2021, s.11(1)(a) (model law, not yet in force in Karnataka)",
-      "safer_text": "The tenant shall pay a refundable, interest-free security deposit equal to two months rent before taking possession."
+      "safer_text": "The tenant shall pay a refundable, interest-free security deposit equal to two months rent before taking possession.",
+      "cases_total": 4,
+      "cases_refund": 1,
+      "cases": [
+        {
+          "name": "Priyaranjini vs Puttarangaiah G H",
+          "category": "deposit",
+          "court": "Bangalore District Court",
+          "year": 2026,
+          "city": "Bangalore",
+          "outcome": "landlord won",
+          "key_reason": "A tenant cannot keep possession until the deposit is refunded, so eviction was granted and the tenant was left to sue separately for the advance.",
+          "source_url": "https://indiankanoon.org/doc/48060642/"
+        },
+        {
+          "name": "Mr.Nasir Ahmed vs Mr.N.V.Prasad",
+          "category": "deposit",
+          "court": "Bangalore District Court",
+          "year": 2026,
+          "city": "Bangalore",
+          "outcome": "landlord won",
+          "key_reason": "The deposit was paid to the sub-lessor and not the owner, and the tenant never sued for its refund, so his injunction suit failed.",
+          "source_url": "https://indiankanoon.org/doc/195678675/"
+        },
+        {
+          "name": "Shwetha Keelara vs Syeda Shanaz",
+          "category": "deposit",
+          "court": "Bangalore District Court",
+          "year": 2025,
+          "city": "Bangalore",
+          "outcome": "landlord won",
+          "key_reason": "The agreement had expired, the tenant did not prove payment of the full deposit, and the landlord got possession plus rent and damages.",
+          "source_url": "https://indiankanoon.org/doc/169545078/"
+        },
+        {
+          "name": "Sri.B.Ramana vs Smt.Veena N.Manjunath",
+          "category": "deposit",
+          "court": "Bangalore District Court",
+          "year": 2023,
+          "city": "Bangalore",
+          "outcome": "partly",
+          "key_reason": "The arrears were not proved, so the Rs 4,00,000 deposit was decreed but made payable on return of vacant possession.",
+          "source_url": "https://indiankanoon.org/doc/8296236/"
+        }
+      ]
     },
     {
       "clause": "The landlord or the landlord's agent may enter the flat at any time without notice, to inspect the flat or to show the flat to other people.",
@@ -44,7 +94,10 @@
       "category": "landlord-entry",
       "library_id": "LL-BLR-065",
       "law_reference": "Model Tenancy Act 2021, s.17(1) (entry after 24 hours written notice)",
-      "safer_text": "The landlord may enter only after 24 hours written notice, at a reasonable time, except in an emergency."
+      "safer_text": "The landlord may enter only after 24 hours written notice, at a reasonable time, except in an emergency.",
+      "cases_total": 0,
+      "cases_refund": 0,
+      "cases": []
     },
     {
       "clause": "The tenant pays for all repairs in the flat, including structural repairs, waterproofing, plumbing lines and electrical wiring.",
@@ -55,7 +108,31 @@
       "category": "repairs",
       "library_id": "LL-BLR-057",
       "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in good and tenantable repair)",
-      "safer_text": "The landlord carries out structural, waterproofing and major plumbing and electrical repairs; the tenant does minor day-to-day repairs."
+      "safer_text": "The landlord carries out structural, waterproofing and major plumbing and electrical repairs; the tenant does minor day-to-day repairs.",
+      "cases_total": 2,
+      "cases_refund": 1,
+      "cases": [
+        {
+          "name": "Mohan Raj Alias Mohan Rangan vs Rajalakshmi K N",
+          "category": "repairs",
+          "court": "XL Additional City Civil and Sessions Judge, Bengaluru",
+          "year": 2024,
+          "city": "Bengaluru",
+          "outcome": "tenant won",
+          "key_reason": "The landlord's evidence was discarded for want of cross-examination, and she had no documents of refund or repair costs.",
+          "source_url": "https://indiankanoon.org/doc/69093239/"
+        },
+        {
+          "name": "Sheela Philip vs V.G. Ashokan",
+          "category": "repairs",
+          "court": "Kerala State Consumer Disputes Redressal Commission",
+          "year": 2012,
+          "city": "Thodupuzha, Kerala",
+          "outcome": "landlord won",
+          "key_reason": "The damage and arrears needed evidence and belonged to a rent control or civil court, so the consumer forum had no jurisdiction.",
+          "source_url": "https://indiankanoon.org/doc/103868638/"
+        }
+      ]
     },
     {
       "clause": "The tenant pays a painting charge of one month of rent (Rs. 35,000). The landlord deducts this amount from the security deposit at the end of the tenancy, in addition to any damage charges.",
@@ -66,7 +143,61 @@
       "category": "painting-charges",
       "library_id": "LL-BLR-025",
       "law_reference": "Karnataka Rent Act 1999, s.47(1) (landlord keeps premises in tenantable repair, wear and tear excepted)",
-      "safer_text": "No fixed painting charge applies. The tenant pays only for damage beyond normal wear and tear, proved with photos and a quote."
+      "safer_text": "No fixed painting charge applies. The tenant pays only for damage beyond normal wear and tear, proved with photos and a quote.",
+      "cases_total": 5,
+      "cases_refund": 4,
+      "cases": [
+        {
+          "name": "Niranjan H.R vs M. Pushpavathi",
+          "category": "painting-charges",
+          "court": "Court of Small Causes, Bengaluru",
+          "year": 2026,
+          "city": "Bengaluru",
+          "outcome": "tenant won",
+          "key_reason": "The landlord admitted the deposit but could not prove the paint and repair bills, so the balance was decreed with 6% interest.",
+          "source_url": "https://indiankanoon.org/doc/55077866/"
+        },
+        {
+          "name": "Sri. Krishnamurthy L vs State of Karnataka",
+          "category": "painting-charges",
+          "court": "Karnataka High Court",
+          "year": 2026,
+          "city": "Bengaluru",
+          "outcome": "landlord won",
+          "key_reason": "The dispute over the Rs 38,000 deduction was contractual, so the criminal complaint was quashed and the tenant was left to sue for recovery.",
+          "source_url": "https://indiankanoon.org/doc/195130457/"
+        },
+        {
+          "name": "Anil Khemchand Advani vs Roopa V",
+          "category": "painting-charges",
+          "court": "Bangalore District Court",
+          "year": 2025,
+          "city": "Bangalore",
+          "outcome": "tenant won",
+          "key_reason": "The landlord led no evidence or bills for the deduction, so the tenant was awarded Rs 1,16,017 with 12% interest.",
+          "source_url": "https://indiankanoon.org/doc/145005993/"
+        },
+        {
+          "name": "Yarramma vs Suganesh Nageshwaran",
+          "category": "painting-charges",
+          "court": "Bangalore District Court",
+          "year": 2024,
+          "city": "Bangalore",
+          "outcome": "partly",
+          "key_reason": "Repainting and electricity deductions were unproved, but three months' rent was allowed, so the tenant got Rs 3,90,000 with 9% interest.",
+          "source_url": "https://indiankanoon.org/doc/67428004/"
+        },
+        {
+          "name": "Mr. Pavan V. Mathad vs Smt. Chandramma",
+          "category": "painting-charges",
+          "court": "Court of Small Causes, Bengaluru",
+          "year": 2021,
+          "city": "Bengaluru",
+          "outcome": "partly",
+          "key_reason": "Only painting, one month's rent, cleaning and utility dues were allowed, so Rs 1,07,960 was refunded with 6% interest.",
+          "source_url": "https://indiankanoon.org/doc/169257533/"
+        }
+      ]
     },
     {
       "clause": "The landlord can keep the security deposit for 60 days after the tenant leaves the flat, to check for damage.",
@@ -77,7 +208,10 @@
       "category": "deductions-at-move-out",
       "library_id": "LL-BLR-107",
       "law_reference": "Model Tenancy Act 2021, s.11(2) (refund on taking over possession)",
-      "safer_text": "Deductions are recorded in the joint handover inspection, and the balance is refunded within 15 days."
+      "safer_text": "Deductions are recorded in the joint handover inspection, and the balance is refunded within 15 days.",
+      "cases_total": 0,
+      "cases_refund": 0,
+      "cases": []
     }
   ],
   "translations": {

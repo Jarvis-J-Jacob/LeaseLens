@@ -15,6 +15,7 @@ Live app: https://leaselens-dxennkzs.manus.space
 - **Lease Score.** A score from 0 to 100 in a circle. Red for 0 to 40, amber for 41 to 70, green for 71 to 100.
 - **Risk cards.** One card for each risky clause, sorted from High to Low risk. Each card has a Copy button.
 - **Clause library in each card.** Each risky clause gets a category. The app finds the best entry in the 112-clause library, then shows "What the law says" (with a note when the law is the model law or no law applies) and "Fairer wording" with a Copy button. The counter agreement uses the same fairer wording.
+- **Court cases in each card.** When 2 or more residential cases in the saved case list share the clause category, the card adds "What courts decided" with the real count ("In 4 of 5 home rental cases about painting charges, the court ordered a refund."), a "See the cases" list (case name, court, year, outcome, source link) and the line "Past cases do not decide your case."
 - **Copy all questions.** One tap makes one WhatsApp-ready message with every question.
 - **Three languages.** English, Kannada and Hindi. The clause text stays in the original language.
 - **Saved sample.** The "Try a sample agreement" button opens a full result in about 0.1 seconds, in all 3 languages, with no AI request.
