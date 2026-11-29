@@ -1,4 +1,8 @@
-import { jsPDF } from "jspdf";
+/** jsPDF and html2canvas are large. Load them only when the user makes the PDF. */
+async function loadJsPDF() {
+  const { jsPDF } = await import("jspdf");
+  return jsPDF;
+}
 
 export type FurnitureItem = { name: string; quantity: number };
 export type Condition = "Good" | "Fair" | "Damaged";
@@ -205,7 +209,8 @@ type DocInput = {
 
 /** Build the counter agreement as a PDF and start the download. */
 export async function downloadCounterPdf({ rows, changes, photos, reportId, createdAt, photoTimes }: DocInput) {
-  const doc = new jsPDF({ unit: "pt", format: "a4" });
+  const JsPDF = await loadJsPDF();
+  const doc = new JsPDF({ unit: "pt", format: "a4" });
   const margin = 48;
   const width = 595 - margin * 2;
   let y = 64;

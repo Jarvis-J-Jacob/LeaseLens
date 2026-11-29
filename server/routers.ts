@@ -14,6 +14,7 @@ import sampleData from "./lease/sampleData.json";
 import { isSampleAgreement, SAMPLE_AGREEMENT } from "./lease/sample";
 import { compareMoveOut, counterClauses, extractFurnitureList, scanFurniture } from "./lease/furniture";
 import { placesRouter } from "./ratings/router";
+import { getClientIp } from "./_core/ip";
 import { ratingTokenForCheck } from "./ratings/token";
 import sampleFurniture from "./lease/sampleFurniture.json";
 import sampleMoveOut from "./lease/sampleMoveOut.json";
@@ -30,8 +31,7 @@ const RATE_MAX = 10;
 const rateHits = new Map<string, number[]>();
 
 function rateLimit(ctx: { req: { ip?: string; headers: Record<string, unknown> } }) {
-  const forwarded = String(ctx.req.headers["x-forwarded-for"] ?? "");
-  const ip = ctx.req.ip || forwarded.split(",")[0].trim() || "unknown";
+  const ip = getClientIp(ctx.req);
   const now = Date.now();
   const hits = (rateHits.get(ip) ?? []).filter(time => now - time < RATE_WINDOW_MS);
   if (hits.length >= RATE_MAX) {

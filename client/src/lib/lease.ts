@@ -1,7 +1,12 @@
-import { GlobalWorkerOptions, getDocument } from "pdfjs-dist";
-import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-
-GlobalWorkerOptions.workerSrc = workerUrl;
+/** pdf.js is large. Load it only when the user uploads a PDF. */
+async function loadPdfjs() {
+  const [pdfjs, worker] = await Promise.all([
+    import("pdfjs-dist"),
+    import("pdfjs-dist/build/pdf.worker.min.mjs?url"),
+  ]);
+  pdfjs.GlobalWorkerOptions.workerSrc = worker.default;
+  return pdfjs;
+}
 
 export type RiskLevel = "High" | "Medium" | "Low";
 export type Language = "en" | "kn" | "hi";
@@ -156,6 +161,7 @@ export async function copyText(text: string): Promise<boolean> {
 /** Read all the text from a PDF file in the browser. */
 export async function extractPdfText(file: File): Promise<string> {
   const data = new Uint8Array(await file.arrayBuffer());
+  const { getDocument } = await loadPdfjs();
   const pdf = await getDocument({ data }).promise;
   const pages: string[] = [];
   for (let number = 1; number <= pdf.numPages; number++) {

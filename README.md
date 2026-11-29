@@ -140,3 +140,6 @@ To change a table, edit `drizzle/schema.ts`, then run `pnpm db:push` (generate a
 - The code follows ASD-STE100 Simplified Technical English in all user-facing text.
 - Photos are not stored on the server. The move-in report stays in the browser local storage.
 - The AI routes have a limit of 10 requests for each IP in one minute. The sample flows do not count.
+- Two proxies sit in front of the live app. The server trusts exactly 2 proxy hops (`app.set("trust proxy", 2)`). It reads the user IP with `getClientIp` in `server/_core/ip.ts`, which takes the second address from the right of `X-Forwarded-For`. A fake header does not change the IP. `server/_core/ip.test.ts` tests this.
+- The ratings routes use the same IP reader. They limit "rate" and "create" to 5 in a day for each IP, and "flag" to 10 in a day for each IP.
+- The PDF reader (pdfjs) and the PDF maker (jsPDF) load only when the user needs them. The first page loads about 490 kB of JavaScript instead of 1,330 kB.

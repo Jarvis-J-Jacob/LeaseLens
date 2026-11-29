@@ -37,10 +37,12 @@ import { trpc } from "@/lib/trpc";
 type View = "input" | "loading" | "result" | "furniture" | "furnitureResult" | "counter" | "moveOut" | "ratings";
 
 const AI_ERROR = "Something went wrong. Please try again.";
+const NO_INTERNET = "No internet connection. Check your connection and try again.";
 const SLOW_ERROR_MS = 40_000;
 
 /** Show the right message for a failed AI call. */
 function errorText(error: unknown): string {
+  if (typeof navigator !== "undefined" && !navigator.onLine) return NO_INTERNET;
   const code = (error as { data?: { code?: string } } | null)?.data?.code;
   if (code === "TOO_MANY_REQUESTS") return "Too many checks. Wait one minute.";
   return AI_ERROR;
@@ -94,6 +96,10 @@ export default function Home() {
       setError("This text is too short to be an agreement.");
       return;
     }
+    if (typeof navigator !== "undefined" && !navigator.onLine) {
+      setError(NO_INTERNET);
+      return;
+    }
     setError("");
     setView("loading");
     const timer = window.setTimeout(() => {
@@ -125,14 +131,21 @@ export default function Home() {
 
   async function loadSample() {
     setError("");
+    if (typeof navigator !== "undefined" && !navigator.onLine) {
+      setError(NO_INTERNET);
+      return;
+    }
     setBusySample(true);
     try {
-      const { text: sample } = await utils.lease.sampleText.fetch();
+      const { text: sample } = await Promise.race([
+        utils.lease.sampleText.fetch(),
+        new Promise<never>((_, reject) => window.setTimeout(() => reject(new Error("TIMEOUT")), 15000)),
+      ]);
       setText(sample);
       setFileNote("");
       runCheck(sample);
     } catch {
-      setError(AI_ERROR);
+      setError(typeof navigator !== "undefined" && !navigator.onLine ? NO_INTERNET : AI_ERROR);
     } finally {
       setBusySample(false);
     }
@@ -274,6 +287,10 @@ export default function Home() {
       {
         onSuccess: data => {
           const nextRows = compareList(furnitureList, data.items);
+          if (nextRows.length > 0 && nextRows.every(row => row.notSeen)) {
+            setFurnitureError("We found no furniture in these photos. Take a photo that shows the furniture.");
+            return;
+          }
           const id = reportId || makeReportId();
           const at = reportAt || Date.now();
           const times = photos.map(photo => photo.takenAt ?? at);
