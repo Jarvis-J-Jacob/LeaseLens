@@ -1,4 +1,5 @@
 import { invokeLLM, type InvokeResult } from "../_core/llm";
+import { enrichWithCases, type CourtCase } from "./cases";
 import { enrichWithLibrary, RISK_CATEGORIES } from "./library";
 
 /** Low-cost reasoning model with strict JSON-schema output. */
@@ -23,6 +24,12 @@ export type RiskItem = {
   law_reference?: string;
   /** Fairer wording from the library, or "" when no entry matches. */
   safer_text?: string;
+  /** Number of residential cases in the same category (0 when fewer than 2). */
+  cases_total?: number;
+  /** Number of those cases where the court ordered a refund. */
+  cases_refund?: number;
+  /** The cases, newest first. */
+  cases?: CourtCase[];
 };
 
 export type Analysis = {
@@ -191,14 +198,16 @@ function validateAnalysis(value: unknown): Analysis {
   const risks: RiskItem[] = data.risks
     .filter(item => item && typeof item.clause === "string" && item.clause.trim().length > 0)
     .map(item =>
-      enrichWithLibrary({
-        clause: String(item.clause).trim(),
-        risk: asRiskLevel(item.risk),
-        meaning: String(item.meaning ?? "").trim(),
-        why_it_matters: String(item.why_it_matters ?? "").trim(),
-        ask_landlord: String(item.ask_landlord ?? "").trim(),
-        category: item.category,
-      })
+      enrichWithCases(
+        enrichWithLibrary({
+          clause: String(item.clause).trim(),
+          risk: asRiskLevel(item.risk),
+          meaning: String(item.meaning ?? "").trim(),
+          why_it_matters: String(item.why_it_matters ?? "").trim(),
+          ask_landlord: String(item.ask_landlord ?? "").trim(),
+          category: item.category,
+        })
+      )
     );
   const score = Math.max(10, Math.min(95, Math.round(Number(data.lease_score ?? 50))));
   return {
